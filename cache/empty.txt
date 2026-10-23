@@ -1,0 +1,1 @@
+Downloaded texts, and a log of download progress, will be saved in this 'cache' subfolder.
