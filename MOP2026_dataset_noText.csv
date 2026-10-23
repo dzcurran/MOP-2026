@@ -1,0 +1,1632 @@
+instance_id,docket_id,domain,motion_entry_no,motion_page_count,motion_word_count,motion_party_role,motion_type,motion_pacer_doc_id,motion_plain_text,response_entry_no,response_page_count,response_party_role,response_word_count,response_pacer_doc_id,response_plain_text,ruling_entry_no,ruling
+0,4121650,contract,8,38,12718,plaintiff,Motion to Dismiss,0230190184,,12,38,defendant,12225,023037862,,20,partial
+1,4537210,contract,362,29,11649,defendant,Motion for Summary Judgment,19704823220,,373,22,plaintiff,7496,19704850979,,465,denied
+2,4232503,contract,1809,13,4053,other,Motion for Protective Order,05109722836,,1817,13,plaintiff,3305,05109739198,,1819,denied
+3,4121695,contract,39,20,5539,defendant,Motion for Summary Judgment,0230133706,,70,24,plaintiff,9505,0230305884,,100,partial
+4,4180568,contract,61,20,7637,defendant,Motion to Dismiss,035012846680,,80,21,plaintiff,8092,035012920550,,98,partial
+5,4217114,contract,6,5,625,defendant,Motion to Dismiss,0430450674,,9,5,plaintiff,1061,0430151508,,13,granted
+6,4316500,contract,180,30,10824,plaintiff,Motion for Sanctions,11502772558,,184,13,defendant,4496,11502785390,,196,granted
+7,4225883,contract,12,18,4851,defendant,Motion to Dismiss,04708430175,,22,19,plaintiff,6313,04708549495,,24,partial
+8,6550732,contract,43,8,2243,defendant,Motion to Compel,047018522216,,49,13,plaintiff,3434,047018570750,,170,denied
+9,6226159,contract,4,16,4691,defendant,Motion to Dismiss,181019081954,,6,17,plaintiff,4895,181019155530,,8,denied
+10,4216516,contract,64,7,1149,plaintiff,Motion for Leave to File,043092070,,65,6,defendant,1494,0430411990,,75,denied
+11,4377871,contract,11,2,361,plaintiff,Other Motion,161038708,,15,12,defendant,3288,1610165938,,17,denied
+12,4411449,contract,250,19,6673,defendant,Motion for Summary Judgment,19707154640,,275,25,plaintiff,8125,19707182822,,334,partial
+13,4216692,contract,26,6,981,plaintiff,Other Motion,043086012,,30,3,defendant,653,0430387761,,32,granted
+14,7304460,contract,38,3,680,plaintiff,Motion for Summary Judgment,031029366218,,46,12,defendant,2867,031029545912,,60,denied
+15,6320518,contract,78,16,4851,plaintiff,Motion to Compel,14702460094,,88,15,defendant,4075,14702468379,,97,partial
+16,4204543,contract,201,6,1727,defendant,Other Motion,04502157404,,204,3,plaintiff,616,04502166162,,,granted
+17,4285158,contract,43,4,687,defendant,Motion for Summary Judgment,09301528343,,46,3,plaintiff,456,09301069206,,58,granted
+18,5633587,contract,43,12,3260,plaintiff,Other Motion,01904398932,,45,6,defendant,1726,01904408407,,46,denied
+19,4377875,contract,37,3,468,defendant,Motion for Summary Judgment,161094796,,44,31,plaintiff,8952,1610220582,,55,granted
+20,4233570,contract,96,17,5346,plaintiff,Other Motion,051010380811,,101,18,other,5790,051010434344,,122,partial
+21,4216516,contract,121,7,1250,plaintiff,Other Motion,0430252549,,127,5,defendant,1270,0430241701,,186,denied
+22,4200460,contract,94,14,2602,defendant,Other Motion,041065470,,95,22,plaintiff,5190,041055533,,96,denied
+23,4242428,contract,24,5,952,defendant,Other Motion,05508080839,,27,5,plaintiff,680,05508113024,,29,granted
+24,4362674,contract,20,15,3997,defendant,Motion for Summary Judgment,1430668159,,23,5,plaintiff,1172,14301875287,,24,granted
+25,4221750,contract,48,8,2287,defendant,Motion for Reconsideration,0430146149,,54,10,plaintiff,2590,0430158356,,59,denied
+26,4355064,contract,134,2,497,defendant,Motion for Extension of Time,127026047856,,136,2,plaintiff,631,127026049425,,139,granted
+27,4124096,contract,9,44,12926,defendant,Motion to Stay,01707350,,11,2,plaintiff,421,0170782780,,12,denied
+28,4355512,contract,494,4,1866,plaintiff,Motion to Compel,127021514093,,501,2,defendant,440,127021540561,,536,partial
+29,4124986,contract,49,10,1532,plaintiff,Motion for Reconsideration,0170455434,,53,34,defendant,8039,0170459771,,58,granted
+30,4502102,contract,200,23,7370,plaintiff,Motion for Reconsideration,05108734212,,205,24,defendant,7189,05108797477,,215,denied
+31,7624066,contract,145,6,1801,defendant,Motion to Compel,19708630359,,153,13,plaintiff,4378,19708642616,,156,denied
+32,4280930,contract,158,4,894,plaintiff,Motion for Extension of Time,09502257906,,161,16,defendant,2297,09502257677,,,granted
+33,4241945,contract,212,4,731,defendant,Motion for Extension of Time,05509475834,,214,11,plaintiff,2192,05509481326,,216,partial
+34,4396800,contract,62,3,753,plaintiff,Other Motion,1790236637,,64,11,defendant,2049,1790236638,,65,granted
+35,5668934,contract,7,5,1186,plaintiff,Motion to Dismiss,179011873214,,9,14,defendant,3822,179012009458,,17,partial
+36,4364338,contract,27,17,5269,plaintiff,Other Motion,14701948166,,60,10,other,2978,14701962211,,69,granted
+37,4527116,contract,329,31,7657,plaintiff,Motion for Attorney Fees,14903594519,,340,29,plaintiff,7272,14903606134,,351,denied
+38,4221663,contract,30,7,1593,plaintiff,Motion to Compel,0430326846,,31,7,defendant,1758,043059608,,36,denied
+39,6320518,contract,54,23,6997,plaintiff,Motion to Compel,14702355293,,57,20,defendant,5483,14702367719,,77,granted
+40,4377612,contract,9,15,3989,defendant,Motion to Dismiss,1610163411,,10,10,plaintiff,2453,161039258,,15,denied
+41,4123694,contract,7,4,649,plaintiff,Motion to Remand,017038400,,11,6,defendant,1396,0170543547,,12,granted
+42,4228201,contract,82,3,473,plaintiff,Other Motion,047017674381,,84,4,defendant,890,047017723413,,88,granted
+43,6361469,contract,61,34,13479,defendant,Motion to Dismiss,035017495086,,63,31,plaintiff,12178,035017552311,,71,granted
+44,4226687,contract,239,15,6997,defendant,Other Motion,047017364285,,241,7,plaintiff,1950,047017378290,,243,partial
+45,4200642,contract,64,12,2918,other,Motion for Protective Order,0410228333,,69,13,plaintiff,2272,04101152561,,82,denied
+46,4291471,contract,109,12,2298,defendant,Motion in Limine,09704958763,,111,11,defendant,2028,09704971835,,116,denied
+47,4291881,contract,27,10,1338,defendant,Motion to Dismiss,09705477769,,31,4,plaintiff,960,09705531119,,33,denied
+48,4397534,contract,53,10,3010,defendant,Motion for Summary Judgment,17904710831,,82,15,plaintiff,4458,17901468054,,96,partial
+49,4619250,contract,32,5,1724,defendant,Motion to Compel,12504469569,,34,5,plaintiff,2079,12504477765,,37,denied
+50,4614919,contract,21,36,13335,other,Other Motion,05103069943,,22,15,plaintiff,3204,05103069944,,25,denied
+51,4132778,contract,53,5,1273,defendant,Motion for Summary Judgment,02505970332,,57,6,plaintiff,1382,02506113197,,64,granted
+52,4122516,contract,11,11,3247,plaintiff,Motion to Remand,0170247601,,27,30,defendant,6881,0170750691,,45,granted
+53,4236580,contract,52,24,9516,defendant,Motion to Dismiss,051015116277,,64,23,plaintiff,10601,051015191813,,93,partial
+54,4225120,contract,105,7,1514,plaintiff,Motion for Protective Order,04705496847,,106,4,defendant,931,04705498665,,110,denied
+55,4132421,contract,48,10,2905,plaintiff,Motion for Summary Judgment,02504442501,,59,29,defendant,10710,02504616751,,85,denied
+56,5962378,contract,13,13,5044,defendant,Motion to Dismiss,035011726045,,26,5,plaintiff,1415,035011771367,,32,granted
+57,4200979,contract,105,5,857,defendant,Other Motion,041086134,,113,6,plaintiff,1295,0410154933,,114,granted
+58,4276710,contract,101,2,394,defendant,Other Motion,09501715911,,102,2,plaintiff,361,0950518591,,106,granted
+59,4315954,contract,1,22,7562,other,Motion for Protective Order,11504946382,,8,31,plaintiff,10910,11504969172,,39,denied
+60,4123176,contract,35,2,368,plaintiff,Motion for Extension of Time,0170294464,,36,2,defendant,292,0170294316,,45,partial
+61,4364780,contract,7,11,2892,plaintiff,Other Motion,14902538610,,12,37,plaintiff,8887,14902558667,,39,denied
+62,4363950,contract,21,17,4959,defendant,Motion for Summary Judgment,1430344300,,26,49,plaintiff,14219,1430492122,,32,denied
+63,4399817,contract,13,36,8564,defendant,Motion for Summary Judgment,1810236595,,18,22,plaintiff,6657,1810222395,,21,granted
+64,4410965,contract,72,10,3710,plaintiff,Motion for Extension of Time,19704918442,,75,14,defendant,5698,19704926873,,80,denied
+65,5639798,contract,97,11,4013,plaintiff,Motion in Limine,05105597520,,129,9,defendant,2357,05105701555,,162,denied
+66,4411824,contract,41,15,4652,plaintiff,Motion to Compel,19707199632,,43,14,defendant,4963,19707213010,,56,partial
+67,4180630,contract,15,29,10128,defendant,Motion to Dismiss,035011508801,,18,31,plaintiff,13384,035011557185,,32,partial
+68,4225296,contract,304,4,775,defendant,Other Motion,04708517307,,307,6,plaintiff,1437,04708563619,,349,denied
+69,4299348,contract,17,2,351,defendant,Motion to Dismiss,10705601573,,21,3,plaintiff,546,10705612571,,56,denied
+70,4244088,contract,278,7,1767,plaintiff,Motion in Limine,059012418,,299,8,defendant,1907,059056389,,325,denied
+71,4235905,contract,10,14,4913,defendant,Motion to Dismiss,051013798720,,17,27,plaintiff,8437,051013895736,,23,denied
+72,6270407,contract,8,3,543,defendant,Motion to Stay,08303506159,,14,8,plaintiff,2570,08303520608,,18,granted
+73,4351416,contract,1138,2,594,plaintiff,Motion for Extension of Time,127020048248,,1139,2,defendant,899,127020064988,,1142,partial
+74,5349475,contract,24,3,568,defendant,Motion to Compel,08509276778,,27,11,plaintiff,3755,08509319828,,36,granted
+75,4288123,contract,131,3,466,defendant,Motion to Stay,0930147682,,135,2,plaintiff,357,09301027052,,138,denied
+76,4579926,contract,54,5,1435,defendant,Motion in Limine,09101426853,,55,3,plaintiff,580,09101431578,,71,denied
+77,4125475,contract,1,2,286,plaintiff,Motion to Remand,0170472241,,11,5,defendant,882,0170581202,,14,granted
+78,4177671,contract,1207,13,3386,plaintiff,Motion for Attorney Fees,035012873793,,1213,20,plaintiff,7672,035012901864,,1285,partial
+79,4232503,contract,2711,5,1091,defendant,Other Motion,051010814964,,2744,6,plaintiff,1012,051010871031,,2748,partial
+80,4242634,contract,184,18,3831,plaintiff,Motion to Dismiss,05508252673,,196,11,defendant,2394,05508286373,,216,partial
+81,4232503,contract,1350,11,3387,defendant,Motion for Reconsideration,05109236061,,1440,11,plaintiff,2732,05109304521,,1653,denied
+82,6364739,contract,9,23,4566,defendant,Motion for Summary Judgment,09709744433,,12,11,plaintiff,1448,09709787574,,17,granted
+83,7807773,contract,14,51,15034,defendant,Motion to Dismiss,04506770779,,16,29,plaintiff,8208,04506786804,,24,denied
+84,7592385,contract,10,20,5713,defendant,Motion for Summary Judgment,179031454029,,12,29,plaintiff,9098,179031830115,,24,granted
+85,4122606,contract,28,9,2704,defendant,Motion to Dismiss,0170308282,,31,3,plaintiff,351,0170794724,,34,denied
+86,4526890,contract,38,25,7029,defendant,Motion to Dismiss,14306280144,,49,22,plaintiff,6756,14306393816,,64,granted
+87,4231406,contract,5,7,1922,plaintiff,Motion to Remand,05102824956,,12,17,defendant,5010,05102824963,,40,denied
+88,5973830,contract,190,13,4987,plaintiff,Other Motion,035013290571,,217,17,plaintiff,4072,035013312079,,284,partial
+89,4228169,contract,81,10,2520,plaintiff,Motion to Dismiss,047016363470,,90,7,defendant,1742,047016463118,,94,denied
+90,4519380,contract,24,18,6792,defendant,Motion for Summary Judgment,11504543750,,36,15,plaintiff,5592,11504584268,,110,denied
+91,4380552,contract,31,6,1233,plaintiff,Motion to Strike,16105289,,35,6,defendant,1024,161011644,,39,partial
+92,4121532,contract,34,24,7650,plaintiff,Motion for Summary Judgment,0230179861,,44,39,defendant,10954,02306742,,70,denied
+93,5191336,contract,104,4,802,plaintiff,Other Motion,07305000746,,112,22,defendant,6877,07305153070,,115,granted
+94,4123160,contract,15,4,845,plaintiff,Other Motion,0170394649,,16,3,defendant,488,0170883813,,22,granted
+95,4122606,contract,28,9,2704,defendant,Motion to Dismiss,0170308282,,32,3,plaintiff,346,0170327441,,34,denied
+96,4132421,contract,54,22,8112,defendant,Motion for Summary Judgment,02504515280,,63,9,plaintiff,2590,02504642111,,85,granted
+97,4124437,contract,40,7,953,plaintiff,Motion to Strike,0170939850,,43,3,defendant,699,0170941237,,76,denied
+98,4200039,contract,178,4,978,plaintiff,Motion for Extension of Time,0410359309,,180,5,defendant,828,0410195401,,182,granted
+99,4204640,contract,5,3,649,defendant,Other Motion,04501746572,,6,2,plaintiff,158,0450723297,,8,denied
+100,4316455,contract,124,6,1557,defendant,Motion to Stay,11504478195,,126,8,plaintiff,2730,11504480827,,129,granted
+101,6122215,contract,178,13,3442,plaintiff,Motion for Leave to File,153017295931,,180,29,defendant,8478,153017335569,,181,granted
+102,4303775,contract,35,5,1008,plaintiff,Motion for Leave to File,1310410257,,39,12,defendant,2040,1310786038,,40,denied
+103,4122916,contract,47,5,1254,defendant,Motion for Protective Order,0170283845,,49,12,plaintiff,3533,0170358932,,51,denied
+104,4393231,contract,22,13,3392,defendant,Other Motion,179018730644,,32,27,plaintiff,7172,179018756715,,36,granted
+105,4121532,contract,51,10,2643,defendant,Motion for Protective Order,0230163992,,58,4,plaintiff,1004,0230166719,,69,denied
+106,4390501,contract,142,20,5368,defendant,Motion to Compel,17706064201,,157,11,plaintiff,2860,17706114351,,240,denied
+107,6169562,contract,111,4,1211,defendant,Other Motion,127021824285,,113,3,defendant,1383,127021847510,,114,denied
+108,4171351,contract,10,9,2818,defendant,Motion to Dismiss,03504399701,,17,8,plaintiff,3023,03504486209,,31,partial
+109,4414648,contract,10,11,1996,defendant,Motion to Dismiss,2070609561,,12,3,plaintiff,707,2070613747,,19,denied
+110,4232503,contract,1823,18,5221,defendant,Motion to Strike,05109744326,,1865,17,plaintiff,4715,05109814826,,1898,denied
+111,4313775,contract,22,44,15919,defendant,Motion for Summary Judgment,139032870,,28,17,plaintiff,5463,139034152,,39,granted
+112,4285104,contract,82,3,412,defendant,Other Motion,09301353528,,84,7,defendant,1300,0930649410,,88,partial
+113,6260426,contract,14,12,3934,defendant,Motion to Dismiss,025016685755,,19,19,plaintiff,6903,025016758399,,45,denied
+114,4122919,contract,13,5,912,defendant,Motion for Extension of Time,0170775047,,15,13,plaintiff,3879,0170776846,,16,granted
+115,4381307,contract,105,15,4428,defendant,Motion for Summary Judgment,16304009674,,133,12,defendant,3193,16304049386,,154,denied
+116,5185378,contract,27,23,6607,defendant,Motion in Limine,14702030883,,33,23,plaintiff,7438,14702038397,,54,denied
+117,4221663,contract,75,13,3578,defendant,Motion to Compel,043099107,,80,11,plaintiff,3235,0430101724,,121,granted
+118,4396460,contract,15,29,8051,defendant,Motion to Dismiss,17901142527,,17,8,plaintiff,2496,17904721258,,28,partial
+119,6205749,contract,38,3,1588,plaintiff,Other Motion,123013645875,,39,3,defendant,1404,123013673977,,,granted
+120,5307744,contract,11,13,3061,plaintiff,Motion for Summary Judgment,153015580951,,15,29,defendant,15476,153015625421,,22,denied
+121,4502390,contract,13,11,3075,defendant,Motion to Dismiss,051015176933,,16,14,plaintiff,4516,051015312023,,27,partial
+122,4398320,contract,72,3,753,defendant,Motion for Attorney Fees,179019270402,,73,4,plaintiff,909,179019303216,,78,granted
+123,6192527,contract,94,20,8061,plaintiff,Motion for Summary Judgment,051017992708,,107,16,defendant,6446,051018089435,,129,partial
+124,4502130,contract,177,27,10159,plaintiff,Motion for Summary Judgment,05109721528,,200,34,defendant,11791,05109820647,,246,granted
+125,6433267,contract,44,9,2488,plaintiff,Motion for Summary Judgment,047017998033,,59,20,defendant,5374,047018172927,,75,granted
+126,4217395,contract,24,13,3011,plaintiff,Motion for Extension of Time,0430518610,,26,33,defendant,6590,0430520848,,27,partial
+127,4410965,contract,50,8,2627,plaintiff,Motion for Extension of Time,19704753584,,52,11,defendant,4165,19704772288,,59,denied
+128,5465096,contract,74,6,1399,defendant,Other Motion,03905773544,,83,11,plaintiff,2441,03905808584,,105,denied
+129,4390501,contract,89,14,3992,defendant,Motion to Compel,17705879608,,98,11,plaintiff,2862,17705927951,,149,granted
+130,4380547,contract,52,11,2484,defendant,Motion to Dismiss,161047042,,56,13,plaintiff,3259,161050044,,72,denied
+131,4233858,contract,65,13,3795,defendant,Motion for Reconsideration,051010818847,,69,8,plaintiff,2024,051010871050,,77,partial
+132,4217507,contract,16,18,3272,plaintiff,Motion for Protective Order,0430294952,,17,28,defendant,6266,0430287049,,23,denied
+133,4122392,contract,26,3,368,plaintiff,Other Motion,0170657515,,29,3,defendant,476,0170657711,,30,denied
+134,4291471,contract,62,17,3628,defendant,Motion for Protective Order,09704559345,,67,16,plaintiff,3877,09704578301,,72,partial
+135,7815649,contract,22,10,3121,plaintiff,Motion for Leave to File,10302162822,,29,8,defendant,2401,10302167943,,32,granted
+136,7248145,contract,48,5,1322,plaintiff,Motion for Reconsideration,121010133221,,49,11,defendant,3474,121010156800,,51,denied
+137,4123079,contract,5,6,1804,defendant,Motion to Dismiss,0170517457,,12,20,plaintiff,4680,0170851248,,28,partial
+138,5488512,contract,71,2,521,defendant,Other Motion,181017494119,,76,2,plaintiff,515,181017532988,,84,denied
+139,4563536,contract,23,13,4399,defendant,Motion to Dismiss,16308857121,,24,17,plaintiff,4122,16308879377,,29,denied
+140,4410335,contract,86,15,6088,defendant,Motion for Attorney Fees,19703496030,,92,18,defendant,6141,19703517415,,107,partial
+141,4122956,contract,67,10,1979,defendant,Motion to Stay,017045632,,69,3,plaintiff,558,0170780307,,73,partial
+142,4179729,contract,269,17,5383,other,Other Motion,035012537007,,280,5,defendant,1829,035012584210,,319,denied
+143,4227564,contract,60,26,7962,plaintiff,Motion for Summary Judgment,047015393703,,67,21,defendant,7586,047015494541,,76,denied
+144,4225120,contract,89,5,989,plaintiff,Other Motion,04705302960,,90,5,other,1024,04705311112,,93,denied
+145,4291881,contract,9,27,7594,defendant,Motion to Dismiss,09705286087,,10,24,plaintiff,7397,09705294254,,12,partial
+146,4378206,contract,72,10,2156,defendant,Motion to Strike,1610274759,,75,7,plaintiff,1413,1610280821,,89,granted
+147,4378215,contract,70,7,1442,defendant,Other Motion,1610262174,,77,6,plaintiff,1176,1610269939,,88,partial
+148,4228169,contract,84,23,3606,defendant,Motion for Protective Order,047016384964,,87,12,plaintiff,3720,047016411495,,92,partial
+149,4353284,contract,7,4,1393,defendant,Other Motion,127013943860,,8,4,plaintiff,1478,127013969354,,11,granted
+150,4607734,contract,21,10,3543,plaintiff,Motion for Leave to File,051017715263,,27,13,defendant,3764,051017756802,,40,granted
+151,4411111,contract,30,6,1663,plaintiff,Motion to Remand,19705024869,,33,8,defendant,2762,19705055156,,34,denied
+152,7353576,contract,80,21,7727,defendant,Motion for Summary Judgment,047020321525,,93,22,plaintiff,6372,047020448144,,102,denied
+153,4396716,contract,7,27,6301,defendant,Motion to Dismiss,17903759226,,11,8,plaintiff,2213,17903759228,,16,granted
+154,4232503,contract,1969,13,3600,plaintiff,Other Motion,05109927391,,1974,10,defendant,2698,05109936513,,1985,granted
+155,4179235,contract,25,31,12220,defendant,Motion to Dismiss,03509510437,,32,33,plaintiff,13045,03509620000,,44,partial
+156,4346035,contract,179,2,879,plaintiff,Motion for Extension of Time,127015218931,,181,2,defendant,727,127015226343,,185,granted
+157,4233570,contract,106,13,3810,plaintiff,Motion to Compel,051010502001,,110,9,other,2957,051010523718,,119,denied
+158,4221446,contract,10,3,577,plaintiff,Motion to Remand,0430301904,,11,5,defendant,1008,0430305684,,14,granted
+159,4316500,contract,110,5,1562,plaintiff,Motion for Extension of Time,11502511378,,111,6,defendant,1535,11502515306,,167,denied
+160,4225296,contract,25,10,2408,plaintiff,Other Motion,04705136185,,33,6,defendant,1353,04705193741,,38,denied
+161,4610193,contract,38,5,1425,plaintiff,Other Motion,12504557786,,39,3,defendant,1014,12504558899,,40,granted
+162,5570884,contract,167,18,5518,plaintiff,Motion to Compel,01702543425,,175,19,defendant,5642,01702550356,,232,partial
+163,4560235,contract,45,23,7609,defendant,Motion to Dismiss,035016303248,,54,11,defendant,4507,035016358070,,63,denied
+164,4235905,contract,5,18,5132,plaintiff,Motion to Certify Class,051013650020,,11,18,defendant,6332,051013798740,,22,denied
+165,4316500,contract,120,17,6088,defendant,Other Motion,11502532808,,126,32,plaintiff,13632,11502558033,,162,denied
+166,4301893,contract,68,3,517,defendant,Motion in Limine,10502425130,,75,8,plaintiff,2010,10502453895,,84,granted
+167,4991752,contract,101,15,4355,defendant,Motion for Protective Order,04709515569,,103,17,plaintiff,4387,04709559340,,106,denied
+168,4182935,contract,33,5,1582,defendant,Motion to Stay,035014762761,,36,7,plaintiff,2157,035014789984,,41,denied
+169,4242634,contract,205,8,1439,other,Motion for Reconsideration,05508339445,,208,13,plaintiff,2506,05508362686,,216,denied
+170,4232503,contract,2904,10,2338,plaintiff,Other Motion,051011175916,,2944,6,defendant,1631,051011231777,,2957,granted
+171,4313107,contract,21,20,6186,defendant,Motion to Dismiss,12106393010,,40,26,plaintiff,7935,12106508306,,49,granted
+172,4228169,contract,49,7,1871,defendant,Motion to Dismiss,047016283558,,77,15,plaintiff,4177,047016332788,,94,denied
+173,6213336,contract,14,9,2966,defendant,Motion to Dismiss,19707690791,,17,4,plaintiff,1413,19707702981,,33,granted
+174,4396745,contract,42,8,1154,defendant,Motion to Dismiss,1790236459,,46,4,plaintiff,953,1790236461,,50,granted
+175,6049158,contract,73,5,1480,plaintiff,Motion to Remand,11505179188,,75,3,defendant,702,11505205721,,76,granted
+176,4225435,contract,12,8,2257,defendant,Motion to Dismiss,04706615832,,16,12,plaintiff,3494,04706666468,,23,granted
+177,4217035,contract,2,3,482,plaintiff,Other Motion,0430131988,,7,12,defendant,3788,0430134883,,25,denied
+178,4241429,contract,131,4,692,plaintiff,Motion for Attorney Fees,05508397294,,136,32,defendant,7483,05508434742,,141,granted
+179,4234558,contract,56,24,7838,plaintiff,Motion to Strike,051011848133,,74,20,defendant,6974,051011968616,,94,partial
+180,4606464,contract,194,10,2719,defendant,Motion to Strike,067020349727,,199,12,plaintiff,3676,067020526609,,204,denied
+181,4336820,contract,18,4,1174,plaintiff,Motion to Compel,12705047975,,19,4,defendant,1133,12705056144,,20,denied
+182,5488512,contract,132,3,804,defendant,Other Motion,181018086598,,133,3,plaintiff,555,181018091235,,134,denied
+183,4132421,contract,50,8,1986,plaintiff,Motion for Summary Judgment,02504467870,,59,29,defendant,10710,02504616751,,85,denied
+184,4243093,contract,54,10,2239,other,Motion for Reconsideration,05509910346,,55,29,plaintiff,6454,05509939138,,57,denied
+185,4301899,contract,95,3,727,plaintiff,Motion to Stay,10502285359,,103,4,defendant,676,10502302157,,105,granted
+186,4225296,contract,242,14,4555,defendant,Motion for Sanctions,04708117113,,251,9,other,2002,04708165948,,375,denied
+187,4233657,contract,7,20,6697,plaintiff,Motion to Remand,05109227585,,12,20,defendant,6408,05109289414,,42,granted
+188,4397083,contract,4,67,15713,defendant,Motion to Dismiss,1790237853,,6,11,plaintiff,3278,1790237854,,34,granted
+189,4807145,contract,58,4,877,other,Other Motion,14901499690,,59,7,defendant,1525,14901501812,,65,granted
+190,4181898,contract,48,34,13690,defendant,Motion to Dismiss,035013391990,,57,34,plaintiff,13442,035013461656,,80,partial
+191,4178316,contract,367,31,12595,plaintiff,Other Motion,035013824401,,368,21,other,5107,035013834946,,372,granted
+192,4178544,contract,89,4,957,defendant,Motion for Leave to File,03509883504,,90,3,plaintiff,1060,03509884927,,103,denied
+193,4537210,contract,434,9,2523,plaintiff,Other Motion,19704906482,,435,12,defendant,4353,19704907009,,447,granted
+194,8089067,contract,30,19,6774,plaintiff,Motion for Summary Judgment,035017413620,,31,28,defendant,8680,035017461199,,50,granted
+195,4178297,contract,239,31,12977,defendant,Other Motion,035012707880,,245,32,plaintiff,10056,035012780023,,264,denied
+196,4359789,contract,149,5,1266,plaintiff,Motion to Strike,14101108604,,151,3,defendant,538,14102894270,,153,denied
+197,4225296,contract,134,6,1308,plaintiff,Motion for Extension of Time,04705633668,,138,11,defendant,2990,04705652382,,142,denied
+198,4411650,contract,59,27,9999,plaintiff,Motion for Summary Judgment,19706610603,,77,25,defendant,9954,19706661799,,90,denied
+199,6727528,contract,258,7,852,defendant,Other Motion,047021652522,,263,9,plaintiff,2582,047021711328,,266,denied
+200,6224131,contract,37,3,1128,plaintiff,Other Motion,123013778805,,39,3,defendant,1460,123013803964,,,granted
+201,7259642,contract,129,14,3641,plaintiff,Motion to Compel,02102705660,,136,23,defendant,7613,02102708192,,141,denied
+202,5189898,contract,117,11,3127,defendant,Motion for Protective Order,10504609359,,119,14,plaintiff,4408,10504613640,,124,partial
+203,6160195,contract,36,14,4783,defendant,Motion to Strike,031027274022,,44,6,plaintiff,1048,031027483646,,67,granted
+204,4402469,contract,1110,7,1556,plaintiff,Motion for Reconsideration,18302739738,,1111,4,defendant,869,18302755726,,1115,granted
+205,4124426,contract,31,7,1086,plaintiff,Motion for Extension of Time,0170905080,,32,3,defendant,654,0170418302,,33,granted
+206,4123896,contract,4,3,568,plaintiff,Motion to Remand,0170170539,,6,13,defendant,2597,017034779,,9,denied
+207,4121532,contract,72,5,1043,defendant,Motion for Attorney Fees,023064047,,78,23,plaintiff,6765,0230200009,,93,granted
+208,4177671,contract,1196,33,13239,plaintiff,Motion for Attorney Fees,035012852468,,1211,7,plaintiff,2201,035012901660,,1285,partial
+209,4237157,contract,35,2,348,plaintiff,Other Motion,051016128435,,40,2,defendant,243,051016157318,,50,granted
+210,4301943,contract,28,5,887,plaintiff,Other Motion,10502132782,,36,22,defendant,7086,10502180725,,44,granted
+211,4216682,contract,124,5,1352,plaintiff,Motion to Compel,0430596510,,128,5,defendant,1448,0430604560,,138,denied
+212,4411824,contract,24,7,1846,plaintiff,Other Motion,19707022668,,28,10,defendant,3171,19707046403,,32,granted
+213,4233570,contract,96,17,5346,plaintiff,Other Motion,051010380811,,102,14,other,3362,051010452265,,122,partial
+214,4411633,contract,101,12,3925,plaintiff,Other Motion,19707278008,,103,15,defendant,4888,19707300592,,105,denied
+215,4277447,contract,10,13,3230,plaintiff,Other Motion,0950212633,,35,7,defendant,1633,09501585812,,51,granted
+216,4216682,contract,124,5,1352,plaintiff,Motion to Compel,0430596510,,131,7,defendant,1684,0430607031,,138,denied
+217,4232503,contract,2471,18,5602,defendant,Motion to Remand,051010399593,,2512,20,plaintiff,6105,051010467134,,2517,denied
+218,4397534,contract,6,8,2382,defendant,Motion to Dismiss,1790277560,,10,22,plaintiff,5490,1790277556,,18,granted
+219,4121913,contract,26,22,6822,defendant,Motion for Summary Judgment,023048409,,39,18,plaintiff,4392,023056159,,58,granted
+220,4317017,contract,89,9,2109,other,Motion to Compel,11504546992,,100,10,plaintiff,3310,11504567483,,174,granted
+221,4410366,contract,6,6,1623,plaintiff,Other Motion,19703116780,,12,8,defendant,2932,19703129623,,18,denied
+222,4285179,contract,9,11,3789,plaintiff,Motion for Summary Judgment,09301253011,,16,15,defendant,4222,0930184863,,21,partial
+223,4410965,contract,96,8,2645,plaintiff,Other Motion,19705019967,,103,14,defendant,2612,19705028723,,127,denied
+224,4355512,contract,303,3,1725,plaintiff,Motion to Compel,127020113760,,320,4,defendant,1649,127020204805,,330,denied
+225,4500343,contract,300,23,7883,defendant,Motion in Limine,04709113190,,313,20,plaintiff,5111,04709172063,,398,granted
+226,4347691,contract,149,2,446,plaintiff,Other Motion,127015292166,,150,2,defendant,628,127015310039,,152,denied
+227,4264131,contract,17,3,515,defendant,Motion to Dismiss,06901195598,,22,19,plaintiff,5743,06901217743,,28,denied
+228,6952401,contract,40,3,1119,plaintiff,Motion for Leave to File,127021743832,,42,4,defendant,1807,127021782020,,44,granted
+229,4199976,contract,107,3,462,defendant,Other Motion,04101165792,,108,8,plaintiff,2019,0410386929,,109,granted
+230,4235956,contract,154,28,9580,plaintiff,Other Motion,051015880630,,160,10,other,2003,051015937236,,171,granted
+231,6360736,contract,17,37,14662,defendant,Motion to Dismiss,035016526906,,32,29,plaintiff,10754,035016629532,,41,partial
+232,4236489,contract,21,5,1137,defendant,Motion to Dismiss,051015055209,,25,25,plaintiff,9073,051015180002,,35,denied
+233,6738274,contract,35,12,4203,defendant,Motion for Leave to File,025017888905,,37,13,plaintiff,3780,025017961729,,67,denied
+234,4736980,contract,19,6,1233,defendant,Motion for Extension of Time,0430461740,,20,6,plaintiff,1525,0430458021,,24,granted
+235,4363958,contract,20,19,7351,defendant,Motion for Summary Judgment,14301331714,,22,10,plaintiff,2866,1430419260,,29,denied
+236,4221663,contract,76,13,3871,defendant,Motion to Compel,0430396825,,81,12,plaintiff,3225,0430407108,,122,denied
+237,4397534,contract,57,27,6792,defendant,Motion in Limine,17901190540,,84,11,plaintiff,3253,17901466859,,101,granted
+238,4121565,contract,62,2,355,defendant,Other Motion,0230154542,,68,9,plaintiff,2652,0230317139,,77,granted
+239,5865481,contract,23,26,10732,defendant,Motion to Dismiss,03505789957,,33,41,plaintiff,14057,03505963274,,47,partial
+240,4121695,contract,52,5,886,plaintiff,Motion for Extension of Time,0230135813,,63,4,defendant,891,0230143358,,67,granted
+241,4380716,contract,68,17,4006,defendant,Motion for Summary Judgment,1610169429,,73,18,plaintiff,5109,1610172682,,82,denied
+242,4358207,contract,134,2,252,plaintiff,Motion for Extension of Time,12902154501,,137,8,defendant,2184,12902155578,,141,granted
+243,4125613,contract,13,5,883,plaintiff,Motion to Remand,0170989814,,20,9,defendant,2464,01701002037,,22,granted
+244,4122732,contract,22,13,3841,plaintiff,Motion for Reconsideration,0170767419,,24,16,defendant,5035,0170277186,,28,granted
+245,4285104,contract,82,3,412,defendant,Other Motion,09301353528,,83,5,plaintiff,837,0930649249,,88,partial
+246,4284776,contract,233,10,2654,defendant,Motion in Limine,09301488842,,243,19,defendant,5515,0930658933,,245,partial
+247,4173652,contract,10,2,338,defendant,Motion to Dismiss,03504756731,,15,17,plaintiff,6118,03504815961,,41,granted
+248,4179729,contract,267,7,2603,other,Other Motion,035012528960,,279,5,plaintiff,1835,035012582433,,299,denied
+249,4181024,contract,50,27,11392,defendant,Motion to Dismiss,035012832361,,53,28,plaintiff,9634,035012906409,,56,granted
+250,4396714,contract,52,4,723,defendant,Other Motion,17903759208,,53,4,defendant,809,1790236324,,55,granted
+251,5464537,contract,9,8,1694,plaintiff,Other Motion,05702716600,,12,5,defendant,825,05702726012,,21,granted
+252,4232503,contract,811,18,5444,plaintiff,Motion for Summary Judgment,05108489864,,823,3,defendant,685,05108505332,,831,denied
+253,5621605,contract,147,16,5412,plaintiff,Motion for Summary Judgment,025016625965,,150,18,defendant,6888,025016783781,,171,partial
+254,4410929,contract,56,13,4704,plaintiff,Other Motion,19704784562,,60,7,other,2348,19704804539,,67,granted
+255,4225296,contract,9,6,1347,defendant,Motion for Judgment on the Pleadings,04705020008,,19,12,plaintiff,3118,04705061897,,36,denied
+256,4243857,contract,49,11,3131,plaintiff,Motion for Reconsideration,05702726242,,62,17,defendant,5812,05702737027,,64,granted
+257,4132421,contract,51,7,1691,plaintiff,Motion for Summary Judgment,02504478944,,59,29,defendant,10710,02504616751,,85,granted
+258,4216516,contract,132,3,508,plaintiff,Motion for Extension of Time,0430547734,,134,4,defendant,993,0430243819,,137,granted
+259,4291471,contract,66,40,11122,plaintiff,Motion for Summary Judgment,09704575599,,77,50,defendant,14788,09704637636,,103,partial
+260,4225842,contract,38,20,5360,defendant,Motion to Dismiss,04708967390,,42,16,plaintiff,5082,04709027096,,66,denied
+261,4123811,contract,40,2,295,defendant,Motion for Extension of Time,0170930271,,44,3,plaintiff,484,0170929615,,45,denied
+262,4411111,contract,17,20,7328,defendant,Motion to Dismiss,19705001529,,23,26,plaintiff,9522,19705019556,,35,granted
+263,4185047,contract,2,40,8395,defendant,Motion to Compel,03701262986,,3,17,plaintiff,5932,03702628727,,10,denied
+264,4122992,contract,36,3,604,plaintiff,Motion to Compel,0170815443,,41,6,defendant,1580,017074007,,64,partial
+265,4242081,contract,53,3,375,plaintiff,Motion for Summary Judgment,05506837640,,68,32,defendant,7719,05506928203,,78,granted
+266,4124986,contract,15,8,1328,defendant,Motion to Compel,0170777316,,17,4,plaintiff,601,0170831522,,19,granted
+267,4181384,contract,32,14,4672,plaintiff,Motion for Summary Judgment,035012608826,,41,19,defendant,6960,035012780775,,53,denied
+268,4383549,contract,358,3,642,defendant,Motion to Compel,16902641648,,363,14,plaintiff,4570,16902645346,,969,denied
+269,4537210,contract,77,31,10472,plaintiff,Motion for Summary Judgment,19704328852,,86,30,defendant,11012,19704385592,,188,partial
+270,4304234,contract,23,4,551,defendant,Motion to Dismiss,1330813574,,35,20,plaintiff,5540,1330848176,,50,granted
+271,6089318,contract,5,8,1966,plaintiff,Motion to Remand,20107838203,,8,5,defendant,1199,20107963964,,16,partial
+272,4122715,contract,34,9,2658,defendant,Motion for Reconsideration,0170295369,,36,8,plaintiff,2075,0170300185,,37,denied
+273,5137492,contract,108,7,1901,plaintiff,Motion to Stay,12108671864,,121,13,defendant,4299,12108712534,,128,granted
+274,4217035,contract,9,20,4778,defendant,Motion for Reconsideration,0430142815,,17,25,plaintiff,6995,0430439619,,25,granted
+275,4380552,contract,31,6,1233,plaintiff,Motion to Strike,16105289,,33,7,defendant,1430,161010181,,39,partial
+276,4178019,contract,290,37,14876,defendant,Motion for Summary Judgment,035010194103,,323,41,plaintiff,18099,035010259576,,352,partial
+277,4500379,contract,38,10,2510,defendant,Motion for Summary Judgment,04709980895,,49,5,plaintiff,1140,047010031366,,59,denied
+278,4378386,contract,3,19,5441,defendant,Motion to Dismiss,161070884,,6,22,plaintiff,7136,161087857,,11,partial
+279,4316384,contract,136,25,7788,defendant,Other Motion,11503638172,,144,11,plaintiff,3778,11503697236,,147,denied
+280,6970188,contract,29,18,6120,plaintiff,Motion for Reconsideration,051019906543,,30,19,defendant,6042,051019961574,,35,denied
+281,4228169,contract,47,4,629,defendant,Motion to Dismiss,047016278862,,77,15,plaintiff,4177,047016332788,,94,denied
+282,4225551,contract,255,20,6545,defendant,Other Motion,047010439589,,263,20,plaintiff,6076,047010497293,,267,denied
+283,4124978,contract,34,7,854,plaintiff,Other Motion,0170928317,,36,3,defendant,516,0170433734,,38,denied
+284,6136957,contract,17,16,5216,plaintiff,Motion for Summary Judgment,19702845949,,22,20,defendant,7356,19702894236,,27,granted
+285,5885835,contract,24,6,1155,plaintiff,Motion for Summary Judgment,179025700583,,30,29,defendant,9049,179025898802,,43,granted
+286,7669655,contract,32,3,1543,plaintiff,Other Motion,127022211731,,33,2,defendant,797,127022226917,,34,granted
+287,4232503,contract,2335,19,5864,plaintiff,Other Motion,051010224226,,2394,8,other,2520,051010284835,,2473,granted
+288,4232503,contract,2039,15,4684,defendant,Other Motion,05109991858,,2048,9,plaintiff,2265,051010005415,,2069,denied
+289,4303775,contract,6,4,670,defendant,Motion to Dismiss,1310655428,,10,11,plaintiff,3497,131032684,,13,denied
+290,4235319,contract,146,12,3976,defendant,Other Motion,051014368127,,151,9,plaintiff,2420,051014430002,,156,denied
+291,4284860,contract,41,6,687,plaintiff,Motion for Protective Order,09301404568,,42,13,defendant,3707,09301416175,,43,denied
+292,4396367,contract,148,2,387,plaintiff,Other Motion,17902397931,,149,4,defendant,808,17905951378,,150,granted
+293,4282248,contract,16,67,14359,defendant,Other Motion,0950605626,,19,35,plaintiff,7939,09501797397,,23,granted
+294,4390177,contract,47,23,5181,defendant,Motion to Compel,17704172693,,58,17,plaintiff,4641,17704198810,,64,partial
+295,4233358,contract,24,8,2114,plaintiff,Motion to Dismiss,05109235137,,25,8,defendant,2120,05109307052,,29,denied
+296,4197080,contract,40,9,2388,defendant,Motion for Sanctions,03901225370,,52,9,plaintiff,2243,0390537584,,58,denied
+297,4358207,contract,79,2,457,plaintiff,Other Motion,12902102299,,80,4,defendant,900,12902102354,,81,denied
+298,5085144,contract,42,14,3673,defendant,Motion for Summary Judgment,03903546190,,44,30,plaintiff,8718,03903588894,,64,denied
+299,4225296,contract,305,4,907,defendant,Motion for Leave to File,04708520819,,308,4,plaintiff,1101,04708563635,,375,denied
+300,4560235,contract,46,22,7241,defendant,Motion to Dismiss,035016303264,,54,11,defendant,4507,035016358070,,63,denied
+301,6122215,contract,264,20,6056,defendant,Other Motion,153017495824,,272,30,plaintiff,5532,153017525519,,291,denied
+302,4285343,contract,18,7,1931,plaintiff,Motion for Summary Judgment,0930624371,,20,3,defendant,717,0930642272,,21,granted
+303,4396716,contract,10,5,1059,plaintiff,Motion to Remand,1790236343,,12,4,defendant,817,1790236344,,15,denied
+304,4217395,contract,21,7,1362,plaintiff,Other Motion,0430217316,,22,31,defendant,7039,0430217360,,27,denied
+305,4123176,contract,41,5,1211,plaintiff,Motion to Compel,0170310132,,53,12,defendant,3494,0170766740,,71,partial
+306,4181526,contract,62,32,12970,defendant,Motion to Compel,035012990049,,72,32,plaintiff,12905,035013094261,,158,denied
+307,4122718,contract,19,4,816,defendant,Motion for Extension of Time,0170752612,,25,13,plaintiff,3745,0170767473,,33,denied
+308,4178544,contract,45,5,1394,defendant,Motion for Protective Order,03509499259,,48,6,plaintiff,2232,03509521891,,51,denied
+309,4184887,contract,9,4,1304,plaintiff,Motion to Remand,03701272198,,11,4,defendant,1533,03701299150,,16,partial
+310,4181492,contract,8,19,6499,defendant,Motion to Dismiss,035012565613,,11,27,plaintiff,9579,035012613446,,36,partial
+311,4397220,contract,23,2,453,plaintiff,Motion for Protective Order,17903761480,,26,6,defendant,993,1790238641,,27,partial
+312,4200688,contract,27,6,885,defendant,Other Motion,0410791190,,28,2,plaintiff,417,041012800,,29,denied
+313,4397534,contract,54,20,4991,defendant,Motion in Limine,17904712100,,83,13,plaintiff,3831,17901469121,,124,denied
+314,6250718,contract,20,11,4588,defendant,Motion to Dismiss,035016270184,,26,17,plaintiff,6236,035016326679,,36,partial
+315,4122956,contract,35,7,2130,plaintiff,Motion to Compel,0170869076,,43,12,defendant,2430,0170343971,,46,denied
+316,4167558,contract,63,3,812,plaintiff,Motion for Reconsideration,03504654643,,64,3,defendant,1192,03504658831,,84,denied
+317,4529254,contract,4,11,3358,defendant,Motion to Dismiss,15905843011,,13,13,plaintiff,2509,15905894614,,21,denied
+318,4121695,contract,57,9,3540,defendant,Motion for Summary Judgment,0230141244,,70,24,plaintiff,9505,0230305884,,100,partial
+319,4225296,contract,266,7,1430,plaintiff,Other Motion,04708286234,,268,11,defendant,4089,04708308730,,343,denied
+320,4191904,contract,58,7,2344,plaintiff,Motion for Extension of Time,03707516526,,59,10,defendant,4072,03707527839,,63,granted
+321,4123896,contract,3,3,563,plaintiff,Motion to Remand,0170697555,,6,13,defendant,2597,017034779,,9,denied
+322,4285808,contract,5,5,931,plaintiff,Other Motion,09302936081,,7,8,defendant,1691,09302936135,,55,denied
+323,4225120,contract,156,14,3477,plaintiff,Motion for Summary Judgment,04707495567,,160,7,plaintiff,1547,04707557588,,166,granted
+324,5708944,contract,5,7,1925,defendant,Motion to Dismiss,12108205975,,10,7,plaintiff,2045,12108234695,,17,partial
+325,6217680,contract,42,30,8920,plaintiff,Motion to Compel,047018687438,,54,12,defendant,3004,047018754207,,65,partial
+326,4121841,contract,40,10,3289,plaintiff,Motion to Compel,02301286826,,46,14,defendant,4085,02301293343,,63,partial
+327,4177671,contract,331,11,3443,defendant,Motion to Dismiss,03508115344,,335,25,plaintiff,9501,03508172118,,345,denied
+328,4228169,contract,50,5,1330,defendant,Motion to Dismiss,047016283577,,77,15,plaintiff,4177,047016332788,,94,denied
+329,4233880,contract,22,5,1241,plaintiff,Motion to Dismiss,051010263698,,23,16,defendant,4698,051010329548,,31,denied
+330,4232503,contract,1863,10,2252,plaintiff,Motion to Compel,05109813662,,1887,16,defendant,4148,05109844998,,1895,denied
+331,6179474,contract,8,22,6257,defendant,Motion to Dismiss,179028502625,,14,29,plaintiff,8458,179028638136,,20,denied
+332,4411449,contract,32,31,10693,defendant,Motion to Dismiss,19706036430,,37,30,plaintiff,11306,19706067779,,77,partial
+333,4233160,contract,6,17,5492,defendant,Motion to Dismiss,05108132333,,10,8,plaintiff,1935,05108257635,,13,granted
+334,4241945,contract,211,3,519,defendant,Motion to Dismiss,05509460012,,213,4,plaintiff,684,05509481323,,216,denied
+335,6076500,contract,103,12,2534,defendant,Other Motion,181019087429,,115,15,plaintiff,4673,181019179037,,161,denied
+336,4568050,contract,2,22,6531,plaintiff,Other Motion,047016315053,,30,21,defendant,6870,047016404059,,56,partial
+337,4393602,contract,6,5,951,plaintiff,Motion to Remand,17903789157,,8,4,defendant,904,17903789158,,9,denied
+338,4390501,contract,97,15,3855,defendant,Motion to Compel,17705924012,,118,10,plaintiff,2554,17705970573,,148,partial
+339,4124393,contract,7,6,1064,plaintiff,Motion to Remand,0170787544,,12,4,defendant,781,0170812444,,30,partial
+340,7637115,contract,92,25,7157,defendant,Motion for Summary Judgment,051021399707,,102,21,plaintiff,6716,051021454042,,143,denied
+341,4228895,contract,16,15,4082,defendant,Motion to Dismiss,04903827900,,29,22,plaintiff,6906,04903862693,,38,denied
+342,4567251,contract,94,2,618,defendant,Other Motion,123014363177,,95,2,plaintiff,870,123014364210,,,granted
+343,4123601,contract,19,38,12119,plaintiff,Motion for Reconsideration,0170331861,,22,11,defendant,2552,0170331726,,27,denied
+344,4547699,contract,20,55,13652,defendant,Other Motion,051017127296,,24,15,plaintiff,4401,051017186667,,26,partial
+345,4216340,contract,21,7,1641,plaintiff,Motion for Reconsideration,0430337220,,22,9,defendant,2319,0430346178,,23,denied
+346,4411264,contract,67,4,1209,other,Other Motion,19705962949,,75,9,defendant,3127,19705982845,,93,granted
+347,4184930,contract,3,14,3496,plaintiff,Motion to Remand,03701256509,,7,28,defendant,9048,03701289700,,9,granted
+348,4494932,contract,336,4,1278,plaintiff,Motion to Stay,035011878772,,337,5,defendant,1643,035011886757,,340,denied
+349,5191336,contract,104,4,802,plaintiff,Other Motion,07305000746,,105,3,defendant,678,07305019769,,115,granted
+350,4526769,contract,4,9,2465,defendant,Motion to Dismiss,14305175807,,5,11,plaintiff,3672,14305205910,,18,denied
+351,4180276,contract,79,12,3804,defendant,Motion for Reconsideration,035011519118,,80,11,plaintiff,3961,035011564475,,99,denied
+352,4356563,contract,68,3,1249,defendant,Other Motion,127018882186,,69,3,plaintiff,1103,127018906957,,70,granted
+353,4371562,contract,16,34,9495,defendant,Motion to Dismiss,153014474871,,18,61,plaintiff,19963,153014509431,,26,granted
+354,4217553,contract,14,6,993,defendant,Motion for Extension of Time,0430535732,,16,6,plaintiff,1383,0430233885,,18,denied
+355,4125105,contract,8,4,806,plaintiff,Motion to Remand,0170444096,,11,10,defendant,2702,0170827095,,14,granted
+356,5180716,contract,15,14,2735,plaintiff,Motion to Dismiss,12101209096,,22,12,defendant,3703,12101209098,,27,denied
+357,4316455,contract,114,28,9411,defendant,Other Motion,11504391820,,115,34,plaintiff,14880,11504415573,,141,granted
+358,4280964,contract,15,18,5348,defendant,Motion for Summary Judgment,09502124393,,20,9,plaintiff,1645,09502152587,,28,partial
+359,4313775,contract,21,25,8082,plaintiff,Motion for Summary Judgment,139032553,,23,40,defendant,14781,139033582,,39,denied
+360,4123242,contract,16,5,1018,defendant,Other Motion,0170298147,,19,14,plaintiff,4071,0170295860,,22,denied
+361,4203553,contract,7,20,5481,defendant,Motion to Dismiss,04501516357,,9,14,plaintiff,4381,04501620589,,15,granted
+362,4291471,contract,108,9,1155,plaintiff,Motion in Limine,09704958092,,112,7,defendant,1042,09704971984,,127,granted
+363,6279877,contract,172,4,766,defendant,Motion for Judgment on the Pleadings,163010349760,,178,12,plaintiff,3931,163010413153,,195,granted
+364,4356086,contract,216,4,923,defendant,Other Motion,127023408140,,217,3,plaintiff,1324,127023414484,,220,granted
+365,4232503,contract,2649,9,1187,defendant,Other Motion,051010680737,,2651,7,plaintiff,1114,051010682457,,2653,granted
+366,4282727,contract,8,3,578,defendant,Motion to Compel,09501881270,,13,15,plaintiff,2803,09501930565,,18,partial
+367,4276748,contract,7,2,369,defendant,Motion to Dismiss,09501696072,,11,4,defendant,903,0950537600,,20,granted
+368,6361260,contract,71,18,6596,plaintiff,Motion to Dismiss,025019231171,,74,19,defendant,7161,025019294278,,99,granted
+369,4205015,contract,20,5,823,defendant,Other Motion,0450668407,,22,4,plaintiff,767,0450668494,,31,granted
+370,4560235,contract,44,23,7265,defendant,Motion to Dismiss,035016303238,,54,11,defendant,4507,035016358070,,63,denied
+371,6182835,contract,93,2,384,plaintiff,Motion for Sanctions,037014604947,,94,6,defendant,1744,037014679677,,103,granted
+372,4178044,contract,81,30,12007,plaintiff,Motion to Certify Class,035010499618,,87,32,defendant,12529,035010602790,,102,granted
+373,4410965,contract,46,15,6208,defendant,Motion to Dismiss,19704720807,,48,11,plaintiff,4268,19704736196,,57,granted
+374,5247470,contract,25,6,1534,plaintiff,Motion to Strike,09307102589,,28,12,defendant,3709,09307134339,,31,denied
+375,4494932,contract,305,28,11309,plaintiff,Other Motion,035011745285,,310,19,defendant,7754,035011749561,,323,denied
+376,5579208,contract,48,7,1507,plaintiff,Motion to Compel,05107035437,,53,9,defendant,2173,05107085343,,64,granted
+377,5519206,contract,101,4,720,defendant,Motion for Summary Judgment,01901710641,,117,25,defendant,5943,01901723600,,133,granted
+378,4394609,contract,9,11,3313,defendant,Motion to Dismiss,1790659078,,10,30,plaintiff,6465,1790624385,,26,granted
+379,4235787,contract,26,12,2057,plaintiff,Motion for Summary Judgment,051013838540,,31,11,defendant,3427,051013971713,,39,granted
+380,4292013,contract,29,32,9203,defendant,Motion to Dismiss,09706086600,,35,36,plaintiff,11061,09706174170,,47,partial
+381,4285406,contract,8,2,363,defendant,Motion to Dismiss,0930356692,,10,36,plaintiff,13681,0930456487,,28,denied
+382,4225296,contract,311,6,1322,plaintiff,Other Motion,04708589390,,312,56,defendant,15173,04708622020,,357,granted
+383,4396745,contract,55,6,927,defendant,Motion for Leave to File,17903759355,,58,7,plaintiff,2175,1790236467,,61,granted
+384,4133189,contract,8,5,1365,defendant,Motion to Strike,02506353384,,15,8,plaintiff,2747,02506414948,,27,denied
+385,4121532,contract,49,3,643,plaintiff,Motion to Compel,02309317,,53,10,defendant,2525,0230163459,,69,denied
+386,6119848,contract,29,32,12194,defendant,Motion to Dismiss,035016143536,,33,33,plaintiff,11090,035016333433,,36,granted
+387,4232503,contract,2670,16,6196,defendant,Motion for Reconsideration,051010733164,,2700,16,plaintiff,4513,051010791271,,2762,denied
+388,4180851,contract,94,34,14009,defendant,Motion to Dismiss,035013466944,,99,34,plaintiff,16663,035013561002,,116,partial
+389,4513352,contract,8,14,3347,defendant,Motion to Dismiss,09701196950,,13,14,plaintiff,3653,09702567119,,15,denied
+390,4177671,contract,1193,35,13463,other,Motion for Attorney Fees,035012851995,,1213,20,plaintiff,7672,035012901864,,1285,partial
+391,7366653,contract,217,14,3686,defendant,Motion for Reconsideration,047020813495,,221,15,plaintiff,4500,047020868436,,222,denied
+392,4122816,contract,159,2,504,defendant,Motion to Strike,0170749594,,164,2,plaintiff,506,0170749882,,172,denied
+393,4397220,contract,6,81,19713,plaintiff,Motion to Remand,1790238629,,8,45,defendant,11021,1790238630,,12,denied
+394,4179573,contract,49,21,7742,defendant,Motion for Summary Judgment,035010752135,,63,29,plaintiff,11323,035010846459,,78,denied
+395,6304108,contract,16,22,6484,plaintiff,Motion for Summary Judgment,19503172003,,26,20,defendant,5554,19503186157,,54,granted
+396,4283455,contract,112,4,787,defendant,Motion to Strike,09502292764,,114,8,plaintiff,1711,09501111094,,115,denied
+397,4196189,contract,65,12,2981,defendant,Motion for Sanctions,03905061802,,68,18,plaintiff,5550,03905097941,,84,denied
+398,4279346,contract,70,7,1673,defendant,Other Motion,09501432724,,79,8,plaintiff,1709,0950504893,,85,partial
+399,4121532,contract,50,3,432,plaintiff,Motion for Extension of Time,0230162930,,57,4,defendant,772,02308186,,69,denied
+400,6248561,contract,2,19,7438,plaintiff,Motion to Remand,181019080912,,3,15,defendant,4197,181019143838,,6,granted
+401,4217395,contract,16,7,1488,plaintiff,Motion for Reconsideration,0430218898,,17,4,defendant,715,0430498094,,27,granted
+402,6158623,contract,32,20,7395,defendant,Motion for Summary Judgment,19708270089,,34,29,plaintiff,10892,19708290900,,42,partial
+403,5668934,contract,19,9,2204,plaintiff,Motion for Reconsideration,179012544956,,20,7,defendant,1808,179012683065,,21,granted
+404,4123323,contract,35,2,673,plaintiff,Motion for Default Judgment,0170836148,,36,2,defendant,310,0170371359,,51,denied
+405,4378215,contract,44,5,764,defendant,Other Motion,1610251215,,56,7,plaintiff,1318,1610253691,,58,denied
+406,4303326,contract,21,9,2152,plaintiff,Motion for Summary Judgment,13101700030,,26,14,defendant,3963,13101758371,,41,denied
+407,4247696,contract,70,4,826,defendant,Other Motion,065020991,,91,7,plaintiff,1621,0650320667,,101,granted
+408,4188888,contract,13,25,8713,defendant,Motion to Dismiss,03702969580,,15,16,plaintiff,5805,03703000147,,22,partial
+409,4195242,contract,27,41,11865,defendant,Motion for Summary Judgment,03901929452,,33,49,plaintiff,13969,03902074556,,53,denied
+410,6262216,contract,35,35,14311,defendant,Motion to Dismiss,035016273394,,39,29,plaintiff,11107,035016384193,,51,partial
+411,4261760,contract,30,14,4030,defendant,Motion to Dismiss,067014157900,,36,12,plaintiff,3457,067014281871,,63,partial
+412,4364857,contract,8,7,1651,plaintiff,Motion to Dismiss,14903022327,,9,6,defendant,1351,14903035595,,10,denied
+413,4123340,contract,122,5,1469,defendant,Motion to Strike,0170931495,,126,6,plaintiff,1372,0170446747,,147,partial
+414,4412492,contract,46,5,942,defendant,Motion to Dismiss,2030968968,,47,6,plaintiff,1245,2030446272,,61,denied
+415,4225842,contract,19,10,2919,plaintiff,Motion to Remand,04708207884,,23,21,defendant,6421,04708267432,,28,denied
+416,4207689,contract,18,2,316,plaintiff,Other Motion,0450728954,,21,4,defendant,606,04501676759,,22,granted
+417,4182803,contract,109,26,8299,plaintiff,Motion for Summary Judgment,035015829183,,114,29,defendant,10840,035015899623,,133,granted
+418,5307744,contract,14,31,16414,defendant,Motion for Summary Judgment,153015625346,,17,7,plaintiff,1886,153015647633,,22,granted
+419,6076500,contract,85,37,11890,plaintiff,Motion to Dismiss,181018859814,,101,45,defendant,14576,181019021044,,163,partial
+420,7511918,contract,35,15,4131,defendant,Motion to Dismiss,14307141702,,36,27,defendant,8236,14307174664,,71,denied
+421,4398274,contract,5,11,2222,defendant,Motion to Dismiss,17903798586,,6,7,plaintiff,1585,1790275699,,9,granted
+422,7903402,contract,28,4,696,plaintiff,Motion for Leave to File,181022550990,,35,12,defendant,3572,181022674839,,39,granted
+423,4225296,contract,217,8,1761,plaintiff,Motion for Extension of Time,04707930004,,219,10,defendant,3346,04707943087,,247,denied
+424,5257385,contract,19,7,1812,plaintiff,Other Motion,09307453984,,23,13,defendant,3812,09307485038,,42,denied
+425,4124581,contract,57,3,529,defendant,Other Motion,0170956286,,59,5,defendant,994,0170474332,,61,granted
+426,8089067,contract,38,4,836,other,Motion for Leave to File,035017544185,,41,5,defendant,1159,035017547268,,42,granted
+427,4301902,contract,244,9,2513,plaintiff,Other Motion,10502215193,,246,4,defendant,1091,10502216033,,250,denied
+428,4378206,contract,77,10,1966,defendant,Motion to Compel,1610281279,,83,6,plaintiff,908,1610285425,,88,granted
+429,4225120,contract,94,6,1417,defendant,Motion to Compel,04705350129,,96,7,plaintiff,1451,04705356246,,115,denied
+430,7624066,contract,143,9,2769,plaintiff,Motion to Compel,19708630089,,154,12,defendant,3895,19708643482,,156,granted
+431,4315971,contract,6,16,5604,defendant,Motion to Dismiss,11504985120,,19,26,plaintiff,8856,11505013559,,30,granted
+432,4391668,contract,17,21,5256,plaintiff,Other Motion,17709474144,,46,34,defendant,10395,17709532284,,70,denied
+433,4285158,contract,42,8,1729,defendant,Motion for Summary Judgment,0930655096,,45,3,defendant,540,093053954,,58,denied
+434,5517475,contract,58,2,160,defendant,Motion to Dismiss,02703173913,,59,3,plaintiff,756,02703180869,,60,denied
+435,4285808,contract,46,4,551,plaintiff,Motion to Remand,09302972013,,48,15,defendant,4277,09302992323,,54,denied
+436,4277616,contract,90,2,375,plaintiff,Other Motion,09501525628,,96,6,defendant,1416,0950827438,,119,granted
+437,4316500,contract,138,32,12238,plaintiff,Motion for Summary Judgment,11502673144,,142,11,defendant,3387,11502707907,,159,granted
+438,4412492,contract,73,6,1320,defendant,Other Motion,20301047282,,80,6,plaintiff,1591,20301072838,,94,denied
+439,4284776,contract,230,3,495,defendant,Motion in Limine,0930648447,,242,7,defendant,1951,0930658925,,245,denied
+440,5962378,contract,35,27,10054,defendant,Motion to Dismiss,035012112483,,37,7,plaintiff,2005,035012153120,,45,granted
+441,4226454,contract,36,16,4974,defendant,Motion for Summary Judgment,047011934054,,41,19,plaintiff,6250,047011987372,,58,partial
+442,7366653,contract,247,6,1243,plaintiff,Motion to Strike,047021263981,,253,4,defendant,877,047021269565,,264,denied
+443,4179235,contract,53,23,9429,defendant,Motion to Dismiss,035010034325,,56,21,plaintiff,7424,035010148046,,58,partial
+444,4377434,contract,380,5,725,other,Other Motion,161018250,,381,15,defendant,3866,161017997,,388,denied
+445,4291257,contract,15,13,3121,plaintiff,Other Motion,09702428738,,16,14,defendant,3351,09702393647,,18,denied
+446,4500343,contract,470,7,1922,defendant,Other Motion,047010036707,,479,21,plaintiff,6881,047010107647,,486,denied
+447,4355512,contract,546,6,2809,plaintiff,Motion to Compel,127021883754,,553,5,other,1895,127021914295,,560,partial
+448,4180276,contract,116,31,12815,defendant,Motion for Judgment on the Pleadings,035011959537,,126,30,plaintiff,10162,035012026989,,136,granted
+449,4354886,contract,11,2,761,defendant,Other Motion,127015990655,,16,3,plaintiff,943,127016033481,,18,granted
+450,4285342,contract,17,2,441,plaintiff,Other Motion,09301481406,,19,9,defendant,2349,0930583797,,23,denied
+451,4579423,contract,16,11,3368,defendant,Motion to Stay,051017611297,,18,8,plaintiff,2360,051017629125,,21,granted
+452,4132421,contract,49,8,1988,plaintiff,Motion for Summary Judgment,02504454119,,59,29,defendant,10710,02504616751,,85,denied
+453,4565729,contract,177,20,3790,plaintiff,Motion for Leave to File,127024090412,,181,10,defendant,2771,127024115668,,192,granted
+454,6064688,contract,67,22,7873,plaintiff,Motion to Certify Class,035016214741,,71,26,defendant,8564,035016276125,,80,granted
+455,4121695,contract,93,9,1555,plaintiff,Motion to Strike,0230345664,,97,5,defendant,1043,0230352150,,100,denied
+456,4123254,contract,15,5,1015,defendant,Other Motion,0170298205,,18,14,plaintiff,4050,0170301262,,21,denied
+457,5318568,contract,74,33,9369,plaintiff,Motion for Summary Judgment,03904563112,,115,26,defendant,6933,03904631877,,139,partial
+458,4122718,contract,34,9,2659,defendant,Motion for Reconsideration,0170296072,,36,8,plaintiff,2079,0170300720,,37,denied
+459,4338862,contract,9,45,11067,plaintiff,Motion for Summary Judgment,12704593680,,14,40,defendant,11231,12704667651,,19,denied
+460,4133189,contract,12,7,911,defendant,Motion to Dismiss,02506378186,,14,10,plaintiff,3113,02506399635,,27,denied
+461,4817852,contract,67,14,3794,defendant,Motion to Compel,07302369310,,68,6,plaintiff,1544,07302371043,,70,denied
+462,4123340,contract,74,8,1960,plaintiff,Other Motion,0170881781,,78,9,defendant,1823,0170881853,,85,denied
+463,4124881,contract,41,4,596,plaintiff,Other Motion,0170933944,,43,3,defendant,470,0170936411,,45,partial
+464,4241429,contract,74,4,539,defendant,Motion for Summary Judgment,05507704942,,75,32,plaintiff,6313,05507758866,,81,denied
+465,4380547,contract,54,8,1432,defendant,Motion for Default Judgment,161049399,,60,13,defendant,3150,1610177290,,72,denied
+466,4396571,contract,5,5,1177,defendant,Motion to Stay,17903960222,,9,4,plaintiff,697,17903960224,,15,granted
+467,4183865,contract,4,14,4146,defendant,Motion to Dismiss,03701214968,,6,17,plaintiff,5268,03702583482,,14,granted
+468,4399236,contract,52,9,2250,defendant,Other Motion,1790276187,,53,7,plaintiff,1916,17903799072,,61,denied
+469,6303627,contract,62,11,3409,defendant,Motion to Dismiss,179028100347,,64,26,plaintiff,8610,179028240903,,81,denied
+470,6339160,contract,56,30,11323,defendant,Motion to Dismiss,035016764170,,58,24,plaintiff,8488,035016874584,,69,partial
+471,6122215,contract,92,10,2558,defendant,Motion for Protective Order,153016654399,,102,13,plaintiff,3484,153016689155,,106,denied
+472,4234315,contract,19,4,796,plaintiff,Motion for Default Judgment,051010979764,,20,3,defendant,496,051010989575,,21,denied
+473,4560235,contract,12,8,2896,defendant,Motion to Compel,035015221563,,19,14,plaintiff,4786,035015272973,,24,granted
+474,4124978,contract,74,13,2690,plaintiff,Motion for Protective Order,01701034646,,83,5,defendant,1033,01701041888,,94,denied
+475,4216682,contract,141,4,877,defendant,Motion in Limine,0430656858,,145,4,plaintiff,939,0430664471,,161,denied
+476,4123323,contract,81,18,6818,plaintiff,Motion to Compel,0170430001,,91,3,defendant,584,0170934318,,95,denied
+477,4132512,contract,57,24,8493,plaintiff,Motion for Summary Judgment,02505518515,,69,19,defendant,8249,02505686404,,84,granted
+478,4216271,contract,6,8,2219,defendant,Motion for Reconsideration,0430315864,,7,5,plaintiff,1254,0430326976,,9,denied
+479,4397220,contract,18,60,17495,defendant,Motion for Protective Order,1790238637,,21,4,plaintiff,873,17903761469,,32,denied
+480,4241175,contract,33,5,617,plaintiff,Motion to Compel,05502979400,,47,13,defendant,2151,05503033800,,56,denied
+481,4234668,contract,133,16,5079,defendant,Motion for Reconsideration,051013047183,,137,10,plaintiff,2466,051013096866,,154,granted
+482,4216340,contract,77,6,1157,plaintiff,Other Motion,0430529498,,78,8,defendant,2092,0430535503,,84,partial
+483,4411650,contract,93,14,5169,plaintiff,Motion for Reconsideration,19706877900,,102,13,defendant,5251,19706919906,,106,denied
+484,4183865,contract,5,14,4019,defendant,Motion to Dismiss,03701230593,,6,17,plaintiff,5268,03702583482,,14,granted
+485,6160195,contract,35,36,12637,defendant,Motion to Dismiss,031027273975,,44,6,plaintiff,1048,031027483646,,67,granted
+486,6076500,contract,120,9,2527,defendant,Other Motion,181019227584,,125,12,plaintiff,3930,181019327068,,161,denied
+487,4244478,contract,13,3,598,defendant,Other Motion,059017324,,20,32,plaintiff,9454,059060833,,21,granted
+488,4410420,contract,40,18,5677,plaintiff,Motion for Summary Judgment,19703393357,,60,25,defendant,11519,19703417116,,67,partial
+489,4567251,contract,101,4,1323,defendant,Motion for Leave to File,123014765815,,102,4,plaintiff,1556,123014767104,,,granted
+490,7706769,contract,150,16,3809,plaintiff,Motion for Summary Judgment,04905601989,,153,29,defendant,6985,04905609353,,188,granted
+491,4177671,contract,1193,35,13463,other,Motion for Attorney Fees,035012851995,,1211,7,plaintiff,2201,035012901660,,1285,partial
+492,4124978,contract,15,7,1206,plaintiff,Other Motion,0170555949,,22,8,defendant,2066,0170408877,,46,partial
+493,4181526,contract,149,28,11163,defendant,Motion to Dismiss,035013672470,,174,24,plaintiff,8702,035013739921,,194,partial
+494,4537210,contract,495,24,9091,defendant,Other Motion,19704974919,,533,10,plaintiff,2952,19704989379,,567,partial
+495,4199947,contract,158,9,2423,defendant,Motion in Limine,041057457,,159,11,plaintiff,2313,0410183734,,160,denied
+496,4217389,contract,20,20,4064,plaintiff,Motion in Limine,0430227726,,23,4,defendant,879,0430548110,,24,partial
+497,6102064,contract,6,11,3092,plaintiff,Motion to Stay,177010571098,,16,12,defendant,3901,177010615612,,24,denied
+498,6589468,contract,8,3,586,plaintiff,Other Motion,13302865995,,13,22,defendant,6659,13302877096,,32,granted
+499,4398080,contract,13,11,1589,plaintiff,Other Motion,1790278283,,14,3,defendant,485,17903801203,,15,granted
+500,4228169,contract,85,11,2895,defendant,Motion for Protective Order,047016389311,,87,12,plaintiff,3720,047016411495,,92,partial
+501,4532401,contract,21,5,724,defendant,Motion for Summary Judgment,179023805054,,25,17,plaintiff,3692,179024002022,,29,granted
+502,4410957,contract,14,18,6777,defendant,Motion to Dismiss,19704385395,,16,25,plaintiff,8347,19704420127,,20,partial
+503,4181953,contract,35,32,13138,defendant,Motion to Dismiss,035013778945,,40,32,plaintiff,13151,035013824801,,43,partial
+504,4355512,contract,494,4,1866,plaintiff,Motion to Compel,127021514093,,500,4,defendant,1324,127021540048,,536,partial
+505,5612853,contract,84,11,3367,plaintiff,Motion for Reconsideration,01904221430,,86,7,defendant,1579,01904229530,,87,denied
+506,4180057,contract,32,25,9381,defendant,Motion to Dismiss,035010900142,,35,25,plaintiff,7863,035010994527,,44,partial
+507,4184603,contract,11,10,2615,defendant,Motion to Compel,03701314188,,24,10,plaintiff,2941,03702747621,,28,denied
+508,4378215,contract,71,10,2354,defendant,Motion for Attorney Fees,1610262925,,76,18,plaintiff,5463,1610268761,,87,denied
+509,6146296,contract,100,20,6960,plaintiff,Motion for Leave to File,037013988534,,104,23,defendant,7150,037014037896,,114,denied
+510,6309119,contract,30,14,3825,defendant,Motion for Summary Judgment,179028005069,,31,28,plaintiff,6131,179028129998,,37,partial
+511,4390501,contract,86,11,3244,defendant,Motion to Compel,17705842425,,94,10,plaintiff,2450,17705906382,,140,granted
+512,4124978,contract,86,8,727,defendant,Motion to Strike,01701047351,,89,20,plaintiff,1882,01701051170,,95,denied
+513,6122215,contract,178,13,3442,plaintiff,Motion for Leave to File,153017295931,,179,16,defendant,4535,153017335538,,181,granted
+514,4225296,contract,242,14,4555,defendant,Motion for Sanctions,04708117113,,254,24,plaintiff,6878,04708166768,,375,denied
+515,4123176,contract,63,3,512,plaintiff,Motion for Leave to File,0170701558,,64,4,defendant,603,0170717401,,66,granted
+516,4262965,contract,26,17,4723,defendant,Motion to Dismiss,067016139742,,29,26,plaintiff,7947,067016270361,,41,denied
+517,4221750,contract,27,4,795,defendant,Motion for Protective Order,0430383758,,37,6,plaintiff,1548,0430408040,,43,granted
+518,6738274,contract,84,18,4694,plaintiff,Motion for Summary Judgment,025018859608,,88,16,defendant,6168,025018903868,,95,denied
+519,4123340,contract,74,8,1960,plaintiff,Other Motion,0170881781,,81,15,defendant,2880,0170885056,,85,denied
+520,4123896,contract,20,3,562,plaintiff,Motion to Remand,0170827107,,21,3,defendant,368,0170827392,,23,granted
+521,4397534,contract,55,8,2054,defendant,Motion for Summary Judgment,17901188630,,82,15,plaintiff,4458,17901468054,,96,granted
+522,4537210,contract,727,30,10375,plaintiff,Motion for Summary Judgment,19705334677,,758,33,defendant,11994,19705349398,,843,partial
+523,4225296,contract,203,7,1927,defendant,Motion to Strike,04707853814,,208,24,plaintiff,6468,04707906011,,231,denied
+524,4123176,contract,72,9,2255,plaintiff,Motion for Leave to File,0170354700,,76,6,defendant,1661,0170821041,,78,granted
+525,4123845,contract,9,7,1850,defendant,Motion to Dismiss,017026561,,11,4,plaintiff,781,0170778261,,12,granted
+526,5359168,contract,157,10,3132,defendant,Motion for Extension of Time,19708035171,,160,9,plaintiff,3252,19708043637,,167,granted
+527,4316373,contract,409,12,3384,other,Motion for Attorney Fees,11504812885,,431,3,defendant,724,11504900511,,454,partial
+528,4232503,contract,601,11,3486,defendant,Motion to Stay,05108086708,,620,21,plaintiff,6417,05108119042,,1026,granted
+529,4377796,contract,2,10,2687,plaintiff,Motion to Remand,1610148930,,4,11,defendant,2804,161011002,,8,denied
+530,4200803,contract,25,11,1701,plaintiff,Motion for Reconsideration,0410329482,,26,7,defendant,1525,04101150365,,32,denied
+531,4234258,contract,220,13,3519,defendant,Motion for Attorney Fees,051012985517,,238,26,plaintiff,10101,051013090430,,258,partial
+532,4178068,contract,37,26,9173,defendant,Motion to Dismiss,03508364171,,44,32,plaintiff,12041,03508453578,,66,partial
+533,4322202,contract,81,4,1716,defendant,Motion to Compel,12309759574,,83,4,plaintiff,1530,12309775005,,97,denied
+534,6727528,contract,71,8,1350,defendant,Other Motion,047019382964,,72,4,plaintiff,857,047019387617,,73,denied
+535,4234258,contract,239,26,10101,plaintiff,Other Motion,051013090445,,247,8,defendant,2016,051013144625,,256,denied
+536,4200810,contract,82,4,724,plaintiff,Other Motion,041028381,,83,3,defendant,437,0410807323,,116,granted
+537,6138803,contract,78,7,1641,other,Motion to Compel,10505646207,,83,3,defendant,522,10505659623,,88,partial
+538,4180276,contract,346,34,14050,defendant,Motion to Compel,035013358696,,353,34,plaintiff,14225,035013407139,,400,denied
+539,4124844,contract,8,6,936,defendant,Motion to Dismiss,0170398909,,13,11,plaintiff,2870,0170892690,,15,denied
+540,4225551,contract,37,14,3907,defendant,Motion for Summary Judgment,04707988112,,45,14,plaintiff,3549,04708091421,,59,denied
+541,4122916,contract,5,10,2860,defendant,Motion to Dismiss,0170774545,,10,11,plaintiff,2672,0170523296,,25,denied
+542,4236712,contract,22,25,6171,plaintiff,Other Motion,051015028677,,27,15,defendant,4620,051015098171,,43,denied
+543,4122715,contract,19,4,821,defendant,Motion for Extension of Time,0170269403,,24,13,plaintiff,3750,0170767410,,33,denied
+544,4187916,contract,7,5,1039,defendant,Motion to Dismiss,03702886059,,10,19,plaintiff,6726,03702915564,,13,granted
+545,4291881,contract,27,10,1338,defendant,Motion to Dismiss,09705477769,,32,9,plaintiff,1226,09705531504,,33,denied
+546,4267512,contract,90,3,401,plaintiff,Other Motion,07901418724,,102,7,defendant,1843,0790706789,,114,partial
+547,4121642,contract,8,6,1608,plaintiff,Motion to Remand,0230180294,,10,18,defendant,5091,0230182569,,12,denied
+548,4128443,contract,36,4,654,plaintiff,Motion for Reconsideration,02702058452,,38,2,defendant,448,02702060904,,41,denied
+549,4121913,contract,29,4,1016,defendant,Motion for Summary Judgment,0230210329,,38,5,plaintiff,918,023056661,,58,granted
+550,4377593,contract,8,6,1323,plaintiff,Motion to Compel,161027432,,10,3,defendant,422,1610158360,,13,granted
+551,4288123,contract,125,3,466,defendant,Other Motion,09301864470,,126,5,plaintiff,1203,09301875892,,139,denied
+552,5515822,contract,58,18,5058,plaintiff,Motion for Summary Judgment,03905826398,,67,23,defendant,7409,03905883771,,104,granted
+553,4284776,contract,229,6,1158,other,Motion in Limine,0930648438,,235,4,defendant,723,0930658836,,245,denied
+554,4411264,contract,85,7,2027,defendant,Motion for Leave to File,19706029709,,86,3,plaintiff,778,19706035939,,99,denied
+555,4335160,contract,4,5,1299,defendant,Motion to Dismiss,12702053834,,5,7,plaintiff,1488,12704222525,,14,partial
+556,6223611,contract,13,13,3741,plaintiff,Motion for Summary Judgment,18104056187,,14,12,defendant,4127,18104089968,,16,granted
+557,4612552,contract,293,10,1947,defendant,Other Motion,05105348672,,303,3,plaintiff,552,05105545394,,315,denied
+558,4236334,contract,34,13,3900,plaintiff,Motion to Compel,051015361154,,38,12,defendant,3775,051015390746,,42,partial
+559,4497054,contract,94,11,2584,other,Other Motion,03907061372,,97,17,defendant,4825,03907095762,,141,partial
+560,4123811,contract,26,8,2324,plaintiff,Other Motion,0170358514,,28,4,defendant,862,0170830531,,29,granted
+561,4235787,contract,40,6,1638,defendant,Motion for Reconsideration,051014117291,,45,8,plaintiff,1927,051014165722,,49,denied
+562,4208923,contract,13,57,16078,defendant,Motion to Dismiss,04501981739,,16,45,plaintiff,14800,04502004736,,37,granted
+563,4304839,contract,5,6,1439,defendant,Motion to Dismiss,1350124688,,10,13,plaintiff,3604,1350556703,,17,denied
+564,4216682,contract,126,3,584,defendant,Motion in Limine,0430602238,,132,6,plaintiff,1611,0430610873,,138,partial
+565,4378206,contract,41,7,1527,plaintiff,Motion for Summary Judgment,1610228559,,50,14,defendant,3192,161056526,,66,denied
+566,6727528,contract,184,17,3948,defendant,Motion to Compel,047020861739,,200,11,plaintiff,3045,047020949497,,209,partial
+567,4204421,contract,10,3,412,defendant,Motion to Dismiss,0450777306,,16,23,plaintiff,6952,04501824686,,29,granted
+568,4291471,contract,22,16,3310,plaintiff,Motion to Compel,09703945952,,25,21,defendant,5805,09703972204,,26,denied
+569,4241281,contract,67,22,5014,plaintiff,Motion in Limine,05504005935,,72,25,defendant,5893,05504036900,,81,denied
+570,4124045,contract,29,48,9480,plaintiff,Motion to Strike,0170383620,,38,2,defendant,332,0170375926,,46,granted
+571,4241429,contract,95,10,1820,plaintiff,Motion in Limine,05508222658,,97,31,defendant,6751,05508260613,,108,denied
+572,4225910,contract,10,5,1075,defendant,Motion to Dismiss,04708450303,,13,10,plaintiff,2941,04708501555,,51,denied
+573,4384260,contract,171,21,7166,defendant,Motion to Dismiss,17102415032,,183,23,plaintiff,7524,17102440241,,266,denied
+574,4285373,contract,8,4,743,defendant,Motion to Dismiss,09301130400,,10,7,plaintiff,1349,09301195484,,28,partial
+575,4363627,contract,81,9,1818,defendant,Motion for Leave to File,14306273904,,96,11,plaintiff,1710,14306333464,,103,granted
+576,4184925,contract,5,11,4187,plaintiff,Other Motion,03702556241,,7,17,defendant,6142,03701256363,,10,denied
+577,5374553,contract,20,15,5284,defendant,Motion to Stay,19706841551,,24,22,plaintiff,7724,19706866316,,32,denied
+578,6122215,contract,188,11,3374,defendant,Motion to Compel,153017406697,,214,18,plaintiff,5276,153017438213,,216,denied
+579,4316500,contract,137,17,6476,defendant,Motion for Summary Judgment,11502673102,,143,30,plaintiff,12693,11502708619,,159,partial
+580,7397507,contract,4,6,1469,defendant,Other Motion,179030666333,,5,6,plaintiff,1231,179030850195,,21,granted
+581,7624066,contract,157,26,9599,plaintiff,Motion for Summary Judgment,19708649695,,167,24,defendant,9065,19708676327,,227,denied
+582,4408657,contract,154,11,1943,defendant,Other Motion,1950153880,,156,2,plaintiff,379,1950602720,,157,denied
+583,6727528,contract,78,11,2456,defendant,Other Motion,047019432077,,79,4,defendant,721,047019438981,,80,denied
+584,4526859,contract,12,12,3226,defendant,Motion to Dismiss,14306087571,,15,8,plaintiff,2245,14306117694,,17,denied
+585,6970188,contract,13,20,7637,defendant,Motion to Dismiss,051019484067,,18,23,plaintiff,7324,051019561873,,27,granted
+586,4503032,contract,33,4,1020,defendant,Motion to Dismiss,051017281224,,37,34,plaintiff,10359,051017349587,,76,granted
+587,5308766,contract,110,19,6158,defendant,Motion for Summary Judgment,19708218970,,114,25,plaintiff,9396,19708246435,,127,granted
+588,4123176,contract,54,11,3054,plaintiff,Motion to Compel,0170145986,,69,21,defendant,6274,0170700253,,71,partial
+589,4401267,contract,23,17,4913,plaintiff,Motion for Reconsideration,181014145661,,25,11,defendant,3521,181014182141,,26,denied
+590,6128838,contract,31,33,11723,defendant,Motion to Dismiss,19707465020,,35,33,plaintiff,12327,19707530806,,46,partial
+591,5357509,contract,29,38,12124,defendant,Motion to Dismiss,14305859267,,39,39,plaintiff,11991,14305929627,,43,partial
+592,4380547,contract,39,15,4068,plaintiff,Motion to Dismiss,1610164225,,43,3,defendant,508,161041271,,48,denied
+593,4291257,contract,9,28,7151,defendant,Motion for Summary Judgment,09701054155,,22,35,plaintiff,10848,09702408148,,35,granted
+594,4121632,contract,111,4,931,defendant,Other Motion,0230150724,,114,6,plaintiff,1568,0230307343,,119,denied
+595,4239094,contract,16,5,1028,plaintiff,Motion to Compel,05301292236,,17,12,defendant,2248,05301305691,,,granted
+596,7903402,contract,43,22,7031,defendant,Motion to Dismiss,181022829997,,44,17,plaintiff,5460,181022926659,,54,partial
+597,4396377,contract,4,21,4679,defendant,Motion to Dismiss,1790436710,,6,35,plaintiff,9855,1790436711,,18,denied
+598,6316791,contract,50,3,1065,plaintiff,Motion to Strike,12504774508,,51,2,defendant,384,12504775760,,52,partial
+599,4232434,contract,140,22,8772,plaintiff,Motion to Strike,05108808169,,174,22,defendant,7128,05108890825,,254,denied
+600,4279623,contract,87,6,1383,plaintiff,Motion to Compel,09501556044,,88,8,defendant,1956,0950409639,,135,granted
+601,4227722,contract,29,7,1668,plaintiff,Motion to Compel,047015446569,,30,5,defendant,1239,047015505560,,34,denied
+602,4232503,contract,1454,5,1133,defendant,Motion for Extension of Time,05109317009,,1460,6,plaintiff,1206,05109323294,,1479,denied
+603,4543138,contract,21,4,937,plaintiff,Motion to Dismiss,08509126116,,22,21,defendant,6759,08509185075,,34,partial
+604,4291471,contract,61,11,1830,other,Other Motion,09704559313,,67,16,plaintiff,3877,09704578301,,72,partial
+605,4291276,contract,34,14,3613,defendant,Motion for Summary Judgment,09701274548,,37,23,plaintiff,6037,09701309830,,45,partial
+606,4380502,contract,40,3,380,defendant,Motion for Extension of Time,1610140511,,45,2,plaintiff,272,1610142613,,48,denied
+607,7218275,contract,100,4,664,defendant,Motion for Extension of Time,04106450836,,102,4,plaintiff,718,04106452844,,110,granted
+608,4377871,contract,8,10,2581,defendant,Motion to Dismiss,161023295,,14,5,plaintiff,1363,1610165617,,17,granted
+609,4185219,contract,5,9,1910,plaintiff,Other Motion,03702734586,,7,3,defendant,1015,03702764376,,11,granted
+610,7233730,contract,59,27,7975,defendant,Motion to Strike,047019592627,,66,18,plaintiff,5710,047019621505,,94,denied
+611,4411650,contract,59,27,9999,plaintiff,Motion for Summary Judgment,19706610603,,71,23,defendant,9115,19706661094,,90,denied
+612,4121562,contract,35,7,1657,defendant,Motion for Attorney Fees,0230223649,,38,8,plaintiff,1607,0230226329,,41,granted
+613,6247537,contract,26,2,287,plaintiff,Motion to Dismiss,16701250216,,27,3,defendant,546,16701265183,,28,granted
+614,6205749,contract,25,1,363,defendant,Other Motion,123012543256,,26,4,plaintiff,1191,123012551547,,,granted
+615,4397516,contract,17,3,445,plaintiff,Motion to Remand,17903800460,,18,5,defendant,1085,1790277537,,23,granted
+616,4364776,contract,78,7,1488,defendant,Motion to Compel,14902966321,,81,26,plaintiff,6129,14902972308,,92,denied
+617,4378215,contract,81,6,1142,plaintiff,Motion for Sanctions,1610275287,,84,6,defendant,933,1610279207,,87,denied
+618,4232503,contract,2016,10,2133,other,Other Motion,05109968207,,2081,13,defendant,3537,051010030883,,2212,partial
+619,6299315,contract,24,26,8156,defendant,Other Motion,047016192317,,35,20,plaintiff,6072,047016324934,,37,denied
+620,4180630,contract,14,16,5209,defendant,Motion to Strike,035011508775,,17,16,plaintiff,6178,035011556990,,32,denied
+621,5570884,contract,160,92,18786,plaintiff,Motion to Compel,01702528818,,166,12,defendant,3709,01702537131,,240,granted
+622,6065806,contract,58,11,3533,defendant,Motion to Dismiss,035015356169,,71,19,plaintiff,7366,035015457460,,86,granted
+623,4380547,contract,14,7,1317,defendant,Motion to Stay,1610128598,,17,13,plaintiff,3303,1610131770,,30,denied
+624,6076500,contract,22,6,1483,defendant,Motion to Dismiss,181018333445,,38,13,plaintiff,4036,181018413927,,73,denied
+625,4189046,contract,6,9,2995,plaintiff,Motion to Remand,03702903834,,11,64,defendant,6343,03702996554,,14,denied
+626,4567275,contract,29,2,686,plaintiff,Motion for Extension of Time,127019518018,,30,2,defendant,547,127019521945,,32,granted
+627,4123340,contract,74,8,1960,plaintiff,Other Motion,0170881781,,79,6,defendant,1261,0170395278,,85,denied
+628,4225296,contract,243,22,6922,defendant,Motion for Reconsideration,04708120664,,253,16,other,4989,04708166589,,309,denied
+629,4397534,contract,49,9,2429,defendant,Motion for Summary Judgment,17901189738,,82,15,plaintiff,4458,17901468054,,96,granted
+630,4393430,contract,33,40,13343,defendant,Motion for Summary Judgment,179022958591,,37,47,plaintiff,14248,179023138908,,44,denied
+631,7848498,contract,12,8,1938,defendant,Other Motion,123014935268,,13,12,plaintiff,2888,123014981836,,16,denied
+632,4122516,contract,11,11,3247,plaintiff,Motion to Remand,0170247601,,26,7,defendant,1754,0170750651,,45,granted
+633,6495918,contract,74,10,2253,defendant,Motion for Sanctions,14904320085,,104,13,plaintiff,3498,14904336592,,117,denied
+634,4281909,contract,26,3,476,defendant,Motion to Dismiss,0950876032,,33,78,plaintiff,15195,0950930140,,44,granted
+635,4186542,contract,7,2,486,plaintiff,Motion to Remand,03701321125,,13,21,defendant,7337,03701361381,,21,granted
+636,4500469,contract,54,26,6442,plaintiff,Motion for Summary Judgment,047014551542,,62,20,defendant,4921,047014674483,,81,partial
+637,4497014,contract,83,30,7906,plaintiff,Motion for Summary Judgment,03907141358,,92,19,defendant,8670,03907287891,,112,partial
+638,4125048,contract,7,5,479,plaintiff,Motion to Remand,0170410244,,9,10,defendant,3982,0170901378,,10,granted
+639,6065806,contract,49,22,8811,defendant,Motion to Strike,035015352855,,70,22,plaintiff,8505,035015457453,,86,denied
+640,4397534,contract,104,9,2697,plaintiff,Motion for Reconsideration,1790729598,,118,8,defendant,1803,17901396318,,130,denied
+641,4200193,contract,323,5,783,defendant,Motion for Leave to File,0410951732,,336,4,plaintiff,611,0410993288,,345,granted
+642,4291471,contract,154,26,6568,defendant,Other Motion,09706512580,,165,13,defendant,3031,09706646724,,167,denied
+643,4410965,contract,12,12,4434,defendant,Motion to Dismiss,19704456080,,25,13,plaintiff,4757,19704479702,,33,granted
+644,6738274,contract,100,16,5909,defendant,Motion for Attorney Fees,025019053958,,104,18,plaintiff,4488,025019120120,,115,partial
+645,4292868,contract,10,39,8483,defendant,Motion to Dismiss,09708610396,,14,33,plaintiff,7583,09708711895,,27,denied
+646,4285406,contract,22,6,1721,plaintiff,Other Motion,0930479268,,23,3,defendant,618,09301323766,,28,granted
+647,4670074,contract,13,4,786,defendant,Motion to Stay,10705305922,,21,8,plaintiff,1928,10705320558,,38,denied
+648,4412492,contract,85,2,389,defendant,Other Motion,20301105670,,88,7,plaintiff,1733,20301111663,,94,denied
+649,4216516,contract,58,7,1300,plaintiff,Other Motion,043078688,,59,5,defendant,1015,043091560,,73,denied
+650,4225296,contract,372,27,10203,defendant,Motion for Attorney Fees,04708942441,,388,3,other,522,04708992834,,455,denied
+651,4239058,contract,17,31,9484,plaintiff,Motion to Strike,0530944093,,19,13,defendant,3603,0530956304,,49,partial
+652,4235133,contract,13,21,6800,defendant,Motion to Dismiss,051012426367,,17,13,plaintiff,3720,051012491208,,19,partial
+653,6122215,contract,183,12,2993,plaintiff,Motion to Compel,153017363754,,187,19,defendant,5633,153017397643,,215,granted
+654,4383161,contract,11,2,404,defendant,Motion to Dismiss,1690129099,,20,9,plaintiff,2515,1690142068,,24,denied
+655,4285158,contract,50,5,1348,defendant,Motion to Strike,0930130635,,53,3,defendant,427,0930126884,,58,denied
+656,4385538,contract,199,14,5328,defendant,Motion for Sanctions,17507010794,,215,7,plaintiff,1924,17507129346,,225,granted
+657,6260426,contract,31,11,3474,plaintiff,Motion for Summary Judgment,025017133162,,33,19,defendant,6612,025017251489,,49,denied
+658,5082659,contract,22,25,7593,defendant,Other Motion,047010060934,,23,18,plaintiff,6106,047010118513,,33,denied
+659,4329903,contract,50,25,5901,plaintiff,Motion for Summary Judgment,12704308393,,55,6,defendant,1388,12704342266,,57,denied
+660,4380138,contract,50,12,3379,plaintiff,Motion for Leave to File,1610550520,,62,17,defendant,4810,1610556907,,95,partial
+661,4186425,contract,2,3,618,plaintiff,Motion to Remand,03702665321,,4,4,defendant,1300,03701361169,,7,granted
+662,4232503,contract,2335,19,5864,plaintiff,Other Motion,051010224226,,2396,22,other,7843,051010286461,,2473,granted
+663,4399236,contract,45,4,815,plaintiff,Other Motion,17903799068,,47,9,defendant,2190,17903799069,,50,partial
+664,4285342,contract,13,4,1000,plaintiff,Motion to Compel,09301462788,,15,12,defendant,3607,0930642354,,23,denied
+665,4397534,contract,50,6,1393,defendant,Motion for Summary Judgment,17904710931,,82,15,plaintiff,4458,17901468054,,96,granted
+666,6158623,contract,84,9,3102,plaintiff,Motion for Attorney Fees,19708435183,,93,17,defendant,6147,19708451988,,109,partial
+667,4334178,contract,16,2,346,defendant,Motion to Dismiss,12704395544,,22,11,plaintiff,2404,12704441883,,26,granted
+668,4316373,contract,409,12,3384,other,Motion for Attorney Fees,11504812885,,434,10,plaintiff,4136,11504901079,,454,partial
+669,4537210,contract,71,10,2846,plaintiff,Motion to Dismiss,19704264653,,73,13,defendant,4653,19704294156,,175,partial
+670,4177671,contract,1029,14,4558,defendant,Other Motion,035011716281,,1043,12,plaintiff,3761,035011740742,,1092,denied
+671,4204421,contract,12,3,411,defendant,Motion to Dismiss,0450776788,,15,11,plaintiff,2325,04501824880,,29,granted
+672,4204421,contract,21,5,1140,plaintiff,Motion for Leave to File,04501519204,,22,4,defendant,646,0450631069,,29,partial
+673,4225296,contract,103,10,2307,defendant,Motion to Dismiss,04705498110,,109,7,defendant,1652,04705515441,,117,denied
+674,6303627,contract,63,6,1259,plaintiff,Other Motion,179028211640,,66,3,defendant,656,179028326732,,69,denied
+675,4122995,contract,17,5,929,defendant,Motion for Extension of Time,0170496409,,18,13,plaintiff,3794,0170517139,,25,denied
+676,4380398,contract,56,36,10390,defendant,Motion for Summary Judgment,161012867,,60,13,plaintiff,3374,1610159145,,62,granted
+677,4266655,contract,69,9,2276,other,Motion for Protective Order,07304080663,,74,8,plaintiff,2014,07304088999,,86,partial
+678,4313728,contract,4,9,2622,defendant,Motion to Dismiss,1390739,,7,10,plaintiff,3457,13901174,,10,partial
+679,4121565,contract,45,3,509,plaintiff,Motion for Summary Judgment,0230112599,,54,20,defendant,7385,0230275889,,77,denied
+680,4266655,contract,96,13,3581,plaintiff,Motion for Reconsideration,07304148531,,98,11,defendant,3460,07304167881,,105,denied
+681,4292277,contract,124,33,8322,plaintiff,Motion for Summary Judgment,09707238577,,136,27,defendant,6833,09707306693,,184,partial
+682,6213521,contract,77,6,1521,plaintiff,Motion for Sanctions,035016967635,,84,3,defendant,1001,035016997381,,89,denied
+683,4316500,contract,135,31,11856,plaintiff,Motion for Summary Judgment,11502672809,,141,19,defendant,7007,11502707866,,159,partial
+684,4526769,contract,35,10,2507,defendant,Motion for Summary Judgment,14305710001,,39,9,plaintiff,2481,14305735314,,46,denied
+685,4340868,contract,5,47,9818,plaintiff,Motion to Remand,12704715685,,8,10,defendant,2736,12704723355,,10,denied
+686,4291471,contract,122,26,7038,defendant,Motion to Dismiss,09705278591,,124,24,plaintiff,7388,09705294471,,126,partial
+687,4225120,contract,125,4,615,plaintiff,Other Motion,04706169823,,126,3,plaintiff,571,04706176391,,131,denied
+688,4123341,contract,15,10,2500,defendant,Motion to Strike,0170312402,,17,5,plaintiff,1339,0170864813,,20,denied
+689,4184130,contract,3,10,2774,defendant,Motion to Compel,03702404517,,6,8,plaintiff,3099,03701262211,,10,granted
+690,4122816,contract,110,2,316,plaintiff,Motion to Strike,0170265777,,130,4,defendant,782,0170266383,,135,denied
+691,4410929,contract,68,8,2750,other,Motion to Stay,19704852531,,75,6,plaintiff,1907,19704868725,,79,denied
+692,4123298,contract,8,3,477,defendant,Motion to Dismiss,0170321469,,19,11,plaintiff,2996,0170874132,,27,granted
+693,7366653,contract,298,28,8497,defendant,Other Motion,047021386312,,303,23,plaintiff,7280,047021431347,,305,denied
+694,4200260,contract,34,2,305,defendant,Other Motion,041056501,,36,2,defendant,233,041059479,,43,denied
+695,4124045,contract,13,7,1426,defendant,Motion for Extension of Time,0170810393,,14,5,plaintiff,789,0170336302,,15,granted
+696,4571599,contract,28,23,7818,defendant,Motion for Summary Judgment,14301244650,,39,87,plaintiff,9962,1430407304,,43,denied
+697,6266641,contract,22,10,3082,defendant,Motion to Stay,11507144176,,25,36,plaintiff,8344,11507173726,,29,denied
+698,4354286,contract,14,3,1514,defendant,Other Motion,127015387726,,15,3,plaintiff,1528,127015415293,,16,granted
+699,6158623,contract,98,18,5952,defendant,Other Motion,19708458587,,103,15,plaintiff,6078,19708473058,,108,denied
+700,4236164,contract,108,12,3530,plaintiff,Motion for Protective Order,051016131740,,110,9,defendant,4256,051016161322,,118,granted
+701,4235567,contract,180,17,2894,other,Motion for Protective Order,051016378834,,181,5,defendant,1177,051016430182,,183,denied
+702,4377844,contract,15,3,536,plaintiff,Other Motion,1610146601,,16,5,defendant,684,1610172531,,20,granted
+703,4301897,contract,73,3,466,defendant,Motion to Strike,10502301229,,76,3,plaintiff,544,10502308895,,84,granted
+704,4132421,contract,47,7,1729,plaintiff,Motion for Summary Judgment,02504380149,,59,29,defendant,10710,02504616751,,85,denied
+705,4397534,contract,51,10,2657,defendant,Motion for Summary Judgment,17901188652,,82,15,plaintiff,4458,17901468054,,96,granted
+706,4203832,contract,4,5,972,plaintiff,Other Motion,0450536263,,10,23,defendant,6941,0450574640,,14,denied
+707,7975866,contract,21,6,1291,defendant,Other Motion,05106598771,,24,4,plaintiff,1011,05106619123,,29,granted
+708,6288638,contract,91,9,2716,defendant,Motion in Limine,18107783236,,96,7,plaintiff,1932,18107853186,,101,denied
+709,4122992,contract,48,3,586,plaintiff,Motion in Limine,0170360080,,60,5,defendant,1255,0170825771,,62,granted
+710,4284902,contract,45,4,931,defendant,Motion to Strike,09301386900,,47,6,plaintiff,1580,0930525971,,50,denied
+711,6076500,contract,27,6,1462,plaintiff,Other Motion,181018353179,,31,4,plaintiff,897,181018382786,,37,granted
+712,6235457,contract,91,13,5634,defendant,Other Motion,051014029767,,94,5,plaintiff,1287,051014071754,,97,granted
+713,4291471,contract,93,3,601,defendant,Motion for Leave to File,09704791087,,94,7,defendant,949,09704797805,,100,denied
+714,4232503,contract,2016,10,2133,other,Other Motion,05109968207,,2080,16,defendant,4145,051010030523,,2212,partial
+715,4178903,contract,14,23,8985,defendant,Motion to Dismiss,03509058654,,15,21,plaintiff,8270,03509118177,,24,granted
+716,4126634,contract,13,8,2304,defendant,Motion to Dismiss,01901869982,,16,15,plaintiff,3821,01901872804,,28,denied
+717,4121562,contract,12,10,2276,plaintiff,Motion for Summary Judgment,0230178192,,15,26,defendant,6455,023043362,,28,denied
+718,4379004,contract,3,11,2742,defendant,Motion to Dismiss,1610240431,,5,12,plaintiff,3317,1610240516,,8,denied
+719,4378124,contract,31,8,2062,plaintiff,Motion for Protective Order,161096560,,33,6,defendant,1079,161097291,,36,partial
+720,4410848,contract,14,31,11736,defendant,Motion to Strike,19704287664,,23,29,plaintiff,10049,19704374589,,32,granted
+721,4397534,contract,48,9,2467,defendant,Motion for Summary Judgment,17901190824,,82,15,plaintiff,4458,17901468054,,96,granted
+722,4225120,contract,85,7,1676,defendant,Other Motion,04705246079,,87,8,plaintiff,1996,04705269572,,99,partial
+723,4396367,contract,121,53,13601,defendant,Motion for Reconsideration,17904024314,,122,3,plaintiff,460,1790501213,,123,denied
+724,4234995,contract,8,2,299,defendant,Motion to Dismiss,051012309781,,10,3,plaintiff,762,051012348063,,18,denied
+725,4285179,contract,11,3,589,defendant,Other Motion,09301264501,,15,6,plaintiff,1484,09301217594,,21,denied
+726,4187886,contract,5,7,2170,defendant,Motion to Dismiss,03702871945,,6,11,plaintiff,3862,03702920469,,9,denied
+727,4362674,contract,21,15,4318,plaintiff,Motion for Summary Judgment,14301504228,,22,21,defendant,6464,14301876126,,24,denied
+728,6666024,contract,38,3,412,plaintiff,Other Motion,1930991819,,39,4,defendant,1037,1930992040,,50,denied
+729,6065806,contract,48,32,12890,defendant,Motion to Dismiss,035015352848,,69,30,plaintiff,12437,035015457433,,86,granted
+730,6284098,contract,19,20,5263,defendant,Motion to Dismiss,03907270363,,22,28,plaintiff,7509,03907314150,,30,denied
+731,4497557,contract,55,4,655,plaintiff,Motion for Extension of Time,0410873649,,56,6,defendant,1116,0410176591,,60,granted
+732,4363326,contract,27,2,277,plaintiff,Motion to Dismiss,14304638564,,28,2,defendant,458,14304641587,,29,granted
+733,4225296,contract,296,5,1110,defendant,Motion for Sanctions,04708455577,,302,12,plaintiff,3687,04708506157,,376,denied
+734,4174562,contract,6,6,1709,defendant,Motion to Strike,03504791661,,10,3,plaintiff,789,03504808573,,26,partial
+735,4228169,contract,48,3,620,defendant,Motion to Dismiss,047016278865,,77,15,plaintiff,4177,047016332788,,94,denied
+736,4181898,contract,246,32,13518,defendant,Motion for Summary Judgment,035017545815,,248,30,plaintiff,11712,035017594724,,255,granted
+737,4246678,contract,124,3,608,plaintiff,Other Motion,061083807,,126,6,defendant,1501,0610338324,,129,granted
+738,4235657,contract,179,14,3553,defendant,Motion to Compel,051014696217,,183,10,plaintiff,2297,051014731559,,195,granted
+739,4177671,contract,651,34,13631,plaintiff,Motion to Certify Class,03509957066,,677,34,defendant,14020,035010340271,,893,partial
+740,4410490,contract,38,12,3682,plaintiff,Other Motion,19703618971,,41,3,defendant,567,19703632866,,59,granted
+741,4284902,contract,46,3,560,defendant,Motion to Strike,09301386901,,47,6,plaintiff,1580,0930525971,,50,denied
+742,4264131,contract,9,2,371,defendant,Motion for Extension of Time,06901167985,,10,4,plaintiff,831,06901168594,,15,granted
+743,4168547,contract,89,4,1075,plaintiff,Motion for Extension of Time,03504683264,,91,2,defendant,585,03504694822,,93,denied
+744,4258054,contract,9,18,6270,defendant,Other Motion,06705386517,,11,51,plaintiff,15133,06705386526,,15,granted
+745,6047808,contract,55,17,7566,defendant,Motion to Compel,11504935728,,56,7,plaintiff,2099,11504962688,,90,denied
+746,4346035,contract,179,2,879,plaintiff,Motion for Extension of Time,127015218931,,183,2,defendant,673,127015230156,,185,granted
+747,4412492,contract,82,2,378,defendant,Motion to Compel,20301105660,,88,7,plaintiff,1733,20301111663,,94,denied
+748,4277827,contract,44,3,546,defendant,Motion for Summary Judgment,09502006739,,50,21,plaintiff,5099,09502010054,,72,denied
+749,4400182,contract,24,5,1216,plaintiff,Motion to Strike,18107895915,,33,20,defendant,3359,18107976900,,51,granted
+750,4132512,contract,61,2,545,defendant,Motion for Summary Judgment,02505526468,,67,19,plaintiff,6872,02505685062,,84,denied
+751,4396998,contract,40,27,6403,defendant,Other Motion,17907533263,,41,3,plaintiff,609,17907592186,,43,denied
+752,4226201,contract,2,6,1369,plaintiff,Other Motion,04709406859,,16,3,defendant,1097,04709446356,,68,granted
+753,6110866,contract,51,10,3616,plaintiff,Motion for Summary Judgment,19707558990,,54,23,defendant,7538,19707586624,,57,denied
+754,4200039,contract,265,8,1958,plaintiff,Motion in Limine,0410398507,,274,8,defendant,2175,0410457670,,276,denied
+755,4411264,contract,63,6,1575,plaintiff,Other Motion,19705955722,,72,7,defendant,2059,19705971642,,93,granted
+756,4217673,contract,5,4,498,plaintiff,Motion for Default Judgment,0430530942,,8,15,defendant,3855,0430236699,,16,denied
+757,4123005,contract,7,11,3192,plaintiff,Motion to Remand,0170518756,,10,24,defendant,7749,0170493806,,18,granted
+758,6374963,contract,79,1,304,plaintiff,Motion for Extension of Time,12504926756,,80,2,defendant,544,12504927461,,83,granted
+759,4241175,contract,41,6,596,defendant,Motion for Protective Order,05503017691,,51,11,plaintiff,1566,05503069878,,56,partial
+760,4121841,contract,76,7,1923,plaintiff,Motion for Attorney Fees,02301317493,,87,7,defendant,1912,02301322952,,103,granted
+761,4247292,contract,15,5,1131,plaintiff,Motion for Summary Judgment,0630192407,,17,21,defendant,6214,0630465967,,23,granted
+762,4124986,contract,37,41,14357,plaintiff,Motion to Compel,0170945097,,50,51,defendant,9209,0170456951,,57,partial
+763,7366653,contract,230,28,8201,defendant,Motion in Limine,047021090846,,234,13,plaintiff,3779,047021123374,,237,granted
+764,4236340,contract,121,12,4398,defendant,Motion for Summary Judgment,051015468893,,136,22,plaintiff,9058,051015529120,,148,denied
+765,4232503,contract,2062,7,1445,plaintiff,Motion to Strike,051010014251,,2067,5,other,1148,051010019179,,2078,granted
+766,4817852,contract,67,14,3794,defendant,Motion to Compel,07302369310,,73,33,plaintiff,10625,07302384877,,84,partial
+767,4122882,contract,31,5,814,defendant,Other Motion,0170701605,,33,4,plaintiff,838,0170819816,,37,denied
+768,4186164,contract,6,21,7046,defendant,Motion to Dismiss,03702660175,,11,18,plaintiff,8291,03702672791,,24,denied
+769,4494932,contract,330,28,10870,plaintiff,Other Motion,035011850083,,339,30,defendant,12705,035011897861,,377,denied
+770,4233014,contract,62,4,919,plaintiff,Motion to Dismiss,05108513971,,71,10,defendant,2679,05108573005,,100,granted
+771,4228169,contract,46,4,630,defendant,Motion to Dismiss,047016278859,,77,15,plaintiff,4177,047016332788,,94,denied
+772,4284902,contract,37,5,675,defendant,Motion for Summary Judgment,09301333835,,41,13,plaintiff,3922,09301356817,,50,partial
+773,4225296,contract,379,5,870,defendant,Motion for Leave to File,04708948045,,380,4,defendant,694,04708950265,,381,granted
+774,4180630,contract,37,29,10949,defendant,Motion to Dismiss,035011859911,,41,30,plaintiff,13633,035011905869,,46,denied
+775,4122985,contract,8,11,1749,plaintiff,Motion to Remand,0170293318,,10,12,defendant,3330,0170101311,,14,granted
+776,6106669,contract,117,6,1508,plaintiff,Motion for Attorney Fees,14501019091,,121,11,defendant,3200,14501022149,,129,denied
+777,4397534,contract,7,15,4176,plaintiff,Motion to Remand,17903800482,,8,9,defendant,2574,1790277555,,18,denied
+778,6076169,contract,7,4,596,defendant,Motion to Dismiss,16903660865,,14,11,plaintiff,3024,16903682296,,21,denied
+779,4132778,contract,55,11,4148,defendant,Motion for Judgment on the Pleadings,02505995995,,60,8,plaintiff,2064,02506145747,,64,granted
+780,4276863,contract,6,5,1094,defendant,Motion in Limine,0950245664,,7,9,plaintiff,2128,09501414094,,9,granted
+781,6151873,contract,58,16,4129,defendant,Other Motion,181019376429,,59,3,defendant,485,181019409084,,62,granted
+782,4200720,contract,25,4,658,plaintiff,Motion to Stay,0410800218,,27,2,defendant,248,0410798274,,29,granted
+783,4353322,contract,64,3,428,plaintiff,Other Motion,127016298567,,72,21,defendant,5548,127016379935,,149,denied
+784,4397534,contract,52,6,1272,defendant,Motion for Summary Judgment,17901189252,,82,15,plaintiff,4458,17901468054,,96,granted
+785,4355512,contract,77,3,932,defendant,Motion to Compel,127017184433,,79,4,defendant,2081,127017207746,,81,denied
+786,4397012,contract,36,6,1648,plaintiff,Motion for Summary Judgment,17908882679,,40,21,defendant,6867,17909020149,,49,granted
+787,4613746,contract,205,39,11196,plaintiff,Motion to Certify Class,03508500039,,256,35,defendant,12824,03509146607,,266,denied
+788,4383161,contract,115,14,3885,defendant,Motion for Summary Judgment,1690684363,,125,3,plaintiff,711,1690692481,,129,denied
+789,5706669,contract,67,4,1537,plaintiff,Motion for Leave to File,123013847345,,68,3,defendant,1469,123013874340,,,denied
+790,4238220,contract,17,11,3145,defendant,Motion to Stay,051016907154,,23,11,plaintiff,2939,051016960843,,28,partial
+791,4277130,contract,26,2,295,defendant,Motion for Summary Judgment,0950507402,,30,12,plaintiff,3426,0950456755,,32,partial
+792,4581393,contract,105,29,11037,defendant,Motion to Dismiss,035015798473,,112,30,plaintiff,11348,035015963667,,139,partial
+793,4232295,contract,1028,5,746,plaintiff,Other Motion,05108406507,,1034,7,defendant,1414,05108413319,,1066,granted
+794,6240085,contract,9,4,1309,defendant,Other Motion,127020214844,,12,3,plaintiff,1299,127020233422,,13,granted
+795,4527008,contract,70,4,688,plaintiff,Other Motion,14701613098,,76,11,defendant,3173,14701620978,,85,granted
+796,4560235,contract,43,24,7991,defendant,Motion to Dismiss,035016303231,,54,11,defendant,4507,035016358070,,63,denied
+797,4526769,contract,30,2,292,plaintiff,Other Motion,14305683077,,36,2,defendant,258,14305719135,,41,granted
+798,4225435,contract,15,7,1629,plaintiff,Other Motion,04706666421,,20,8,defendant,2550,04706732778,,22,denied
+799,4288389,contract,51,4,727,defendant,Motion for Leave to File,09301321800,,53,14,plaintiff,3778,0930493505,,56,granted
+800,4380547,contract,44,5,1200,defendant,Motion to Compel,1610168116,,46,8,plaintiff,1782,161043505,,50,denied
+801,4316500,contract,132,7,2260,defendant,Motion to Compel,11502628169,,133,10,plaintiff,3908,11502655943,,183,partial
+802,4397212,contract,6,16,4653,defendant,Motion to Dismiss,1790238605,,10,12,plaintiff,2928,1790238607,,15,granted
+803,4234284,property,22,20,6427,defendant,Motion to Dismiss,051010974210,,29,16,plaintiff,5073,051011041917,,35,granted
+804,4173416,property,293,13,4873,plaintiff,Motion for Summary Judgment,03507920518,,301,18,defendant,7152,03507982127,,361,denied
+805,4177532,property,734,17,6436,plaintiff,Motion to Strike,03509049849,,759,12,defendant,4051,03509084150,,796,partial
+806,4125663,property,225,4,798,defendant,Motion to Compel,01701718724,,227,8,plaintiff,2356,01701723121,,237,granted
+807,4495025,property,80,24,8208,plaintiff,Motion for Leave to File,035012213154,,81,20,defendant,8041,035012259846,,97,granted
+808,6130876,property,522,7,1402,plaintiff,Motion to Compel,1750733491,,585,11,defendant,3326,17502062269,,597,partial
+809,4533590,property,19,25,5436,defendant,Motion to Dismiss,179026843841,,35,24,plaintiff,5337,179027076418,,70,denied
+810,4182143,property,19,20,7215,defendant,Motion to Dismiss,035013507090,,22,24,plaintiff,8395,035013552340,,33,partial
+811,4384775,property,197,4,504,defendant,Motion in Limine,17503533586,,239,4,plaintiff,581,17503592837,,345,partial
+812,4179277,property,32,10,3616,defendant,Motion to Dismiss,035010093165,,35,16,plaintiff,5921,035010133040,,45,granted
+813,4227387,property,110,18,5955,defendant,Motion to Compel,047015105999,,114,17,plaintiff,4823,047015170059,,140,denied
+814,4180012,property,12,6,1887,plaintiff,Motion to Strike,035011049392,,15,5,defendant,1260,035011094184,,22,denied
+815,4384724,property,130,6,1410,defendant,Motion to Stay,17501681168,,145,9,plaintiff,2264,17502558038,,166,denied
+816,4266587,property,216,4,1096,plaintiff,Motion for Extension of Time,07304486175,,220,12,defendant,3717,07304496553,,228,partial
+817,4242184,property,124,5,752,defendant,Motion for Leave to File,05507846196,,126,7,plaintiff,863,05507846337,,146,denied
+818,4366069,property,18,16,3619,defendant,Motion for Summary Judgment,15105102791,,19,11,plaintiff,2740,15105128819,,39,denied
+819,8110305,property,35,13,4507,plaintiff,Motion for Summary Judgment,02503897603,,40,2,defendant,438,02504114630,,45,granted
+820,4232396,property,32,16,5393,defendant,Motion to Dismiss,05106719552,,36,17,plaintiff,5255,05106776308,,49,granted
+821,4233137,property,115,9,2141,plaintiff,Motion to Compel,05108490634,,123,21,other,7144,05108541503,,150,granted
+822,4266587,property,107,4,874,defendant,Other Motion,07303916359,,109,4,plaintiff,965,07303935798,,124,denied
+823,4384803,property,222,9,2024,defendant,Motion for Protective Order,17503598104,,224,9,plaintiff,2345,17503603286,,243,denied
+824,4537427,property,45,13,3976,defendant,Motion to Dismiss,19707052049,,47,9,plaintiff,2548,19707080676,,70,denied
+825,6220953,property,26,21,5838,defendant,Other Motion,17509652989,,27,18,plaintiff,5374,17509672555,,35,denied
+826,4396923,property,50,3,736,defendant,Motion for Extension of Time,17908851406,,58,6,plaintiff,1431,17908976775,,60,granted
+827,4609586,property,312,9,2711,defendant,Motion to Dismiss,035015407512,,431,8,plaintiff,2737,035015456910,,576,granted
+828,4179673,property,66,29,11011,defendant,Other Motion,035011638019,,70,30,plaintiff,11533,035011736607,,80,denied
+829,4316805,property,27,9,3026,plaintiff,Motion to Dismiss,11502851881,,37,9,defendant,2949,11502905796,,45,denied
+830,6247584,property,51,12,3386,plaintiff,Motion for Summary Judgment,035016709438,,61,23,defendant,7991,035016754943,,73,partial
+831,4393495,property,18,20,4407,defendant,Motion to Dismiss,179020056450,,34,16,plaintiff,3508,179020205053,,59,denied
+832,5294698,property,94,5,1077,defendant,Other Motion,181020185276,,96,6,plaintiff,1646,181020217750,,,denied
+833,4410897,property,202,13,4438,defendant,Other Motion,19705588372,,209,17,plaintiff,6153,19705610067,,224,denied
+834,4228108,property,168,26,5565,defendant,Motion for Attorney Fees,047019356426,,174,17,plaintiff,5639,047019410639,,178,denied
+835,6262582,property,23,4,612,defendant,Motion to Dismiss,177011375967,,25,21,plaintiff,5872,177011430013,,35,denied
+836,4316878,property,23,4,875,plaintiff,Motion for Reconsideration,11503218412,,24,4,defendant,1184,11503231268,,34,denied
+837,4182840,property,285,12,4564,plaintiff,Motion for Reconsideration,035016643340,,287,16,defendant,6110,035016690259,,310,denied
+838,4316951,property,8,21,7842,defendant,Motion for Summary Judgment,11502961296,,13,16,plaintiff,5883,11502998089,,28,granted
+839,4385387,property,89,18,5213,defendant,Other Motion,17504772312,,100,12,plaintiff,3220,17504835163,,139,granted
+840,4166039,property,87,5,1506,plaintiff,Other Motion,03501819827,,90,5,defendant,1871,03501863940,,94,granted
+841,4609586,property,147,20,7064,other,Other Motion,035015316201,,159,14,plaintiff,5137,035015322270,,202,denied
+842,4388290,property,21,34,10924,defendant,Motion to Dismiss,17508329985,,23,37,plaintiff,11438,17508361810,,36,denied
+843,4384816,property,10,15,4935,defendant,Other Motion,17502580529,,16,12,plaintiff,3104,1750822993,,43,denied
+844,4234453,property,24,20,9342,defendant,Motion for Summary Judgment,051012461840,,29,9,plaintiff,2226,051012533732,,54,denied
+845,4242184,property,30,8,1374,defendant,Motion for Sanctions,05506629590,,32,8,plaintiff,1231,05506655017,,90,denied
+846,4233075,property,141,23,8916,defendant,Motion for Summary Judgment,05108854055,,147,22,plaintiff,9063,05108910303,,170,granted
+847,4178823,property,430,19,6865,defendant,Motion in Limine,035010693409,,462,26,plaintiff,11208,035010761493,,563,granted
+848,4190613,property,4,75,15431,plaintiff,Other Motion,03703008753,,15,21,defendant,3721,03703019965,,21,denied
+849,4519117,property,25,5,875,defendant,Other Motion,11505090989,,26,5,plaintiff,1588,11505108269,,52,denied
+850,4533590,property,69,33,7648,defendant,Motion to Dismiss,179027878689,,79,27,plaintiff,6028,179027998475,,126,partial
+851,4248566,property,25,16,5240,defendant,Other Motion,06502019136,,27,18,plaintiff,5536,06502033649,,40,denied
+852,4273143,property,449,9,2398,plaintiff,Other Motion,09502191983,,458,11,defendant,3478,09502201062,,,granted
+853,7571144,property,17,26,9866,defendant,Motion to Dismiss,035017081891,,26,16,plaintiff,6011,035017127236,,43,granted
+854,4193709,property,37,40,10530,defendant,Other Motion,037011106269,,50,30,plaintiff,10176,037011213694,,67,denied
+855,4668280,property,82,6,2001,defendant,Motion to Strike,15704690977,,87,7,plaintiff,1718,15704698318,,124,denied
+856,4180561,property,12,34,10900,plaintiff,Other Motion,035011385848,,25,32,defendant,13030,035011434125,,39,granted
+857,4217065,property,10,4,506,defendant,Motion to Dismiss,0430154370,,18,10,plaintiff,2240,0430454703,,24,partial
+858,4609586,property,476,15,5955,defendant,Motion to Stay,035015481404,,511,20,plaintiff,8570,035015504397,,564,denied
+859,4385108,property,212,5,1089,defendant,Motion for Leave to File,17504757563,,215,7,plaintiff,1744,17504757686,,218,denied
+860,4227700,property,16,9,2444,plaintiff,Motion to Compel,047015154902,,17,2,defendant,426,047015206169,,28,granted
+861,4234454,property,41,21,6266,defendant,Motion for Attorney Fees,051012385936,,47,25,plaintiff,9820,051012473621,,58,partial
+862,4292064,property,5,4,1176,defendant,Other Motion,09705993469,,14,4,plaintiff,1049,09706023801,,25,denied
+863,4384846,property,66,19,5168,defendant,Motion to Dismiss,17502722711,,76,32,plaintiff,11124,17502794874,,138,denied
+864,4124311,property,121,8,1318,defendant,Motion for Leave to File,0170912802,,123,4,plaintiff,701,0170913760,,127,granted
+865,7985794,property,81,25,8269,plaintiff,Other Motion,19708248123,,84,30,defendant,12196,19708274011,,105,denied
+866,4179277,property,51,24,7702,defendant,Motion for Attorney Fees,035010370203,,52,6,plaintiff,1793,035010413167,,58,granted
+867,6138408,property,76,18,6193,plaintiff,Motion for Summary Judgment,025019892130,,80,18,defendant,4766,025020020504,,86,partial
+868,4242226,property,212,9,1766,plaintiff,Motion in Limine,05508718495,,260,16,defendant,3438,05508787840,,331,partial
+869,4360406,property,136,18,4227,defendant,Motion for Summary Judgment,14108807236,,141,14,plaintiff,3762,14108817177,,162,denied
+870,4216398,property,59,8,1966,plaintiff,Motion to Compel,0430108863,,71,6,defendant,1945,0430104126,,87,denied
+871,4179604,property,306,29,9656,defendant,Motion for Summary Judgment,035011414593,,337,30,plaintiff,10454,035011483338,,461,denied
+872,4384775,property,190,10,2479,defendant,Other Motion,17503533536,,225,10,plaintiff,2725,17503561147,,482,granted
+873,4266533,property,25,4,769,defendant,Other Motion,07303078519,,29,8,plaintiff,2178,07303088989,,33,denied
+874,4531342,property,35,20,5293,defendant,Other Motion,17509245877,,41,20,plaintiff,6910,17509288402,,104,denied
+875,7285568,property,66,24,9850,defendant,Motion to Dismiss,035017327845,,70,25,plaintiff,8842,035017418402,,75,denied
+876,4512572,property,65,11,3118,plaintiff,Motion to Strike,09306098926,,69,5,defendant,1425,09306140195,,74,granted
+877,6242390,property,23,48,16130,defendant,Motion for Summary Judgment,14307152467,,39,30,plaintiff,9409,14307221721,,48,granted
+878,4867900,property,9,49,13587,defendant,Motion to Dismiss,17701246505,,13,40,plaintiff,13378,17702921714,,16,partial
+879,4266587,property,130,4,1116,plaintiff,Motion for Leave to File,07304056940,,134,18,defendant,5457,07304076147,,164,granted
+880,4385559,property,33,9,2455,defendant,Other Motion,17505226744,,101,9,plaintiff,2586,17505258286,,426,partial
+881,4182164,property,120,35,10954,defendant,Motion for Summary Judgment,035015014026,,131,31,plaintiff,13361,035015111815,,162,denied
+882,4530718,property,202,14,3838,plaintiff,Motion to Compel,17507231410,,208,16,defendant,5271,17507247896,,215,denied
+883,4180394,property,69,4,1236,defendant,Motion to Strike,035012262813,,77,4,plaintiff,1120,035012274967,,82,denied
+884,4362630,property,63,13,6936,defendant,Motion for Leave to File,14301731746,,64,3,plaintiff,390,14301731954,,67,granted
+885,4317364,property,11,29,9089,plaintiff,Other Motion,11504496076,,25,7,defendant,2415,11504505968,,105,granted
+886,4385188,property,666,5,986,plaintiff,Motion for Leave to File,17504939822,,676,4,defendant,667,17504944946,,1014,granted
+887,4385830,property,19,3,605,defendant,Other Motion,17505869925,,33,4,plaintiff,981,17505961529,,58,denied
+888,4132168,property,113,6,1474,defendant,Other Motion,02503947656,,115,6,plaintiff,1756,02504002370,,122,partial
+889,5028030,property,175,6,1423,plaintiff,Motion in Limine,04506726091,,177,15,defendant,4741,04506747059,,208,denied
+890,4398946,property,111,4,888,other,Motion for Protective Order,179017107183,,112,5,plaintiff,1064,179017196234,,113,granted
+891,4384789,property,162,12,3730,plaintiff,Motion for Reconsideration,17503491931,,164,8,defendant,2102,17503522486,,165,denied
+892,4324491,property,10,18,5480,defendant,Motion for Protective Order,123011176501,,14,24,plaintiff,8460,123011273340,,36,denied
+893,4236146,property,29,14,3700,defendant,Motion to Compel,051015417870,,35,11,plaintiff,3071,051015447910,,37,denied
+894,4183841,property,58,4,1249,defendant,Motion to Stay,03701212692,,95,25,plaintiff,10337,03701209601,,109,denied
+895,4232679,property,151,4,827,plaintiff,Motion for Leave to File,05108144563,,156,5,defendant,979,05108151032,,171,granted
+896,4235383,property,77,29,10607,defendant,Motion for Summary Judgment,051013850327,,94,28,plaintiff,11069,051013970062,,142,granted
+897,6074326,property,120,15,2400,defendant,Other Motion,09701719573,,124,7,plaintiff,1280,0970356422,,126,denied
+898,6068973,property,24,8,2473,defendant,Motion to Dismiss,179029183598,,28,25,plaintiff,8471,179029499773,,29,denied
+899,4182233,property,45,4,1162,plaintiff,Motion to Dismiss,035014227147,,50,5,defendant,905,035014272210,,53,denied
+900,4516984,property,61,12,3243,plaintiff,Motion to Compel,13503633511,,69,15,defendant,4556,13503644971,,97,denied
+901,5294698,property,325,7,1502,defendant,Motion in Limine,181023974223,,335,51,plaintiff,15683,181024055175,,347,denied
+902,4173416,property,492,7,2290,defendant,Motion in Limine,035010865529,,521,6,plaintiff,2133,035010889033,,564,partial
+903,4362630,property,71,6,2016,defendant,Motion in Limine,14301744522,,76,6,plaintiff,1719,1430821278,,85,denied
+904,4291933,property,5,8,2500,defendant,Other Motion,09705533659,,10,3,plaintiff,504,09705563535,,18,denied
+905,4278399,property,19,3,436,plaintiff,Motion to Stay,0950583028,,24,8,defendant,1975,0950579838,,25,denied
+906,4391208,property,172,7,1336,plaintiff,Other Motion,17709080050,,178,5,defendant,861,17709125023,,198,denied
+907,6120312,property,218,3,462,plaintiff,Motion for Summary Judgment,10505439851,,224,9,defendant,2860,10505476641,,289,denied
+908,4233912,property,10,3,427,defendant,Other Motion,051010113072,,18,9,plaintiff,2455,051010166571,,22,denied
+909,4528821,property,919,7,1907,plaintiff,Other Motion,15704085195,,922,11,defendant,2916,15704095584,,928,denied
+910,4530656,property,263,9,2321,plaintiff,Other Motion,17503363445,,267,17,defendant,5141,17503393058,,288,granted
+911,4234285,property,228,8,2207,plaintiff,Motion to Stay,051012728880,,233,10,defendant,2505,051012783553,,245,granted
+912,4530739,property,437,12,3055,plaintiff,Motion for Leave to File,17507862167,,441,12,defendant,3060,17507903641,,483,granted
+913,7475904,property,6,38,9467,plaintiff,Other Motion,07905056183,,29,29,defendant,9094,07905073620,,57,granted
+914,4316933,property,22,10,3199,plaintiff,Motion to Dismiss,11502970128,,26,13,defendant,4818,11502999199,,27,denied
+915,6073598,property,72,11,2581,defendant,Motion to Compel,17509282150,,84,14,plaintiff,2892,17509311200,,105,denied
+916,6078935,property,17,7,2056,defendant,Motion to Dismiss,047017813468,,18,7,plaintiff,1134,047017848714,,23,granted
+917,6604881,property,72,22,7342,defendant,Motion for Summary Judgment,025019115479,,78,15,plaintiff,3476,025019240697,,83,partial
+918,4609586,property,24,30,9688,plaintiff,Other Motion,035015228637,,177,32,defendant,11628,035015330100,,433,partial
+919,4400766,property,111,13,2652,plaintiff,Motion for Extension of Time,181011743782,,112,13,defendant,3769,181011776694,,115,denied
+920,4232679,property,115,18,5144,plaintiff,Motion for Summary Judgment,05107973976,,127,19,defendant,5673,05108063886,,210,denied
+921,4177984,property,18,31,12224,plaintiff,Other Motion,03507934120,,36,31,defendant,13414,03508119853,,52,denied
+922,4179148,property,55,8,2966,defendant,Motion to Stay,035010513876,,61,17,plaintiff,6610,035010559246,,70,granted
+923,4385111,property,212,6,1466,defendant,Motion to Compel,17504572298,,219,5,plaintiff,1217,17504579351,,220,partial
+924,4384775,property,206,7,1172,defendant,Motion in Limine,17503533682,,245,5,plaintiff,891,17503592889,,345,partial
+925,4180208,property,498,23,8510,plaintiff,Motion for Sanctions,035012639960,,550,30,defendant,12074,035012737630,,637,denied
+926,4385113,property,453,8,2394,plaintiff,Motion to Dismiss,17506190802,,455,12,defendant,3160,17506200478,,459,partial
+927,4179276,property,93,29,10214,defendant,Motion for Sanctions,035010714056,,98,12,plaintiff,4640,035010762206,,120,granted
+928,4228240,property,114,6,1074,plaintiff,Motion to Compel,04704845009,,122,7,defendant,1581,04704702897,,123,denied
+929,4362630,property,24,12,4218,defendant,Motion for Judgment on the Pleadings,1430607403,,25,22,plaintiff,6761,14301594909,,35,denied
+930,4530657,property,33,13,3780,defendant,Motion to Dismiss,1750837874,,59,16,plaintiff,4993,17501279259,,170,partial
+931,4217231,property,34,14,2923,plaintiff,Motion to Dismiss,0430617265,,36,5,defendant,944,0430626963,,54,granted
+932,6257171,property,159,10,2410,plaintiff,Motion to Compel,17509859687,,169,11,defendant,2656,17509896781,,210,denied
+933,4259850,property,287,14,4313,defendant,Motion for Reconsideration,067012276099,,301,22,plaintiff,7580,067012320630,,333,partial
+934,4530739,property,426,10,2208,defendant,Motion for Reconsideration,17507812911,,430,6,plaintiff,1342,17507852743,,454,denied
+935,4391208,property,55,23,6146,defendant,Motion for Protective Order,17708467037,,58,33,plaintiff,9429,17708483806,,103,denied
+936,4411151,property,69,13,5277,defendant,Motion to Strike,19705179669,,75,15,plaintiff,4596,19705195022,,83,denied
+937,4234454,property,37,2,498,plaintiff,Motion to Dismiss,051012133952,,38,8,defendant,1977,051012197688,,40,granted
+938,5092110,property,237,12,2355,plaintiff,Motion for Reconsideration,17506215685,,248,8,defendant,1999,17506256661,,350,denied
+939,4266587,property,212,4,856,defendant,Motion in Limine,07304474672,,233,18,plaintiff,6085,07304513023,,285,partial
+940,4200693,property,190,6,1283,defendant,Motion in Limine,0410538097,,205,11,plaintiff,3295,0410491475,,210,denied
+941,4384846,property,133,12,2820,plaintiff,Motion for Extension of Time,17503134253,,135,15,defendant,4052,17503165637,,137,granted
+942,4385627,property,13,19,6438,defendant,Other Motion,17505303962,,20,20,plaintiff,6199,17505391480,,137,granted
+943,4200247,property,81,6,1368,plaintiff,Motion for Extension of Time,0410259825,,82,10,defendant,2689,0410310692,,84,denied
+944,4385314,property,490,8,1755,plaintiff,Other Motion,17506313576,,502,10,defendant,1934,17506319911,,615,denied
+945,4386049,property,273,9,2925,defendant,Other Motion,17507187643,,274,11,plaintiff,3800,17507188446,,277,granted
+946,4585765,property,13,4,685,defendant,Other Motion,037013417380,,17,11,plaintiff,3393,037013594107,,24,granted
+947,4506082,property,223,14,4405,plaintiff,Motion for Sanctions,06301561894,,239,24,defendant,7739,06301572981,,305,partial
+948,4385487,property,174,12,3038,defendant,Motion to Compel,17506058968,,193,17,plaintiff,4794,17506100747,,290,denied
+949,4398946,property,22,9,3273,other,Other Motion,179016231690,,46,8,plaintiff,2056,179016313528,,65,denied
+950,5408625,property,51,67,13764,plaintiff,Other Motion,19707754766,,55,18,defendant,6317,19707769214,,82,granted
+951,4218900,property,194,7,1693,defendant,Motion to Strike,04302034927,,196,4,plaintiff,919,04302038272,,197,partial
+952,4242250,property,41,12,2292,plaintiff,Other Motion,05506973705,,50,10,defendant,1715,05507009695,,55,granted
+953,4132155,property,101,5,1043,defendant,Motion in Limine,02503426274,,121,3,plaintiff,654,02503451202,,134,granted
+954,6270538,property,125,13,4108,plaintiff,Motion to Compel,19708569777,,130,12,defendant,3564,19708589528,,182,partial
+955,5294698,property,28,22,5860,defendant,Motion to Dismiss,181018344101,,33,28,plaintiff,8150,181018512633,,77,partial
+956,4507476,property,21,19,5300,defendant,Motion to Dismiss,067016135874,,31,17,plaintiff,4935,067016248723,,38,partial
+957,4179155,property,105,29,10063,plaintiff,Motion for Summary Judgment,035010335236,,115,30,defendant,12588,035010398164,,143,partial
+958,4391208,property,225,10,2411,defendant,Motion to Compel,17709347814,,249,10,plaintiff,2469,17709401439,,446,partial
+959,4192222,property,10,27,7957,defendant,Motion to Dismiss,03707315980,,12,8,plaintiff,2692,03707346347,,14,partial
+960,4235809,property,42,4,752,defendant,Other Motion,051014154748,,43,4,plaintiff,866,051014154850,,46,partial
+961,4397548,property,9,9,1753,plaintiff,Motion to Strike,179010338278,,11,7,defendant,1638,179010460329,,14,denied
+962,4398946,property,136,20,9562,defendant,Motion for Attorney Fees,179018105947,,138,7,plaintiff,1885,179018197388,,139,denied
+963,4242184,property,75,8,1031,defendant,Motion to Compel,05506892842,,80,9,plaintiff,1514,05506892868,,90,granted
+964,4182915,property,214,31,11833,defendant,Motion for Attorney Fees,035017885499,,221,30,plaintiff,12065,035017988170,,244,partial
+965,7027639,property,68,3,1446,plaintiff,Motion to Compel,123016202729,,70,3,defendant,1538,123016216074,,99,granted
+966,7600858,property,117,7,1913,defendant,Other Motion,051020878914,,123,5,plaintiff,1334,051020894503,,130,denied
+967,4133916,property,18,12,3026,plaintiff,Motion to Remand,025011469328,,22,19,defendant,6857,025011551765,,24,granted
+968,4266626,property,211,26,8811,plaintiff,Motion for Sanctions,07304711854,,221,11,other,3677,07304755234,,252,denied
+969,4611759,property,13,9,1273,defendant,Motion to Dismiss,17509294615,,14,15,plaintiff,3119,17509323865,,27,denied
+970,4370119,property,13,8,1262,defendant,Motion to Dismiss,153011758075,,14,12,plaintiff,3828,153011758735,,18,denied
+971,4180459,property,25,11,3859,defendant,Motion to Dismiss,035011317880,,28,19,plaintiff,6448,035011360566,,85,denied
+972,4672655,property,56,28,9634,defendant,Motion for Summary Judgment,02502140709,,73,20,plaintiff,7969,02502172438,,80,denied
+973,4266525,property,21,6,1651,defendant,Other Motion,07303046610,,23,7,plaintiff,2047,07303059158,,36,denied
+974,4227387,property,198,52,15850,plaintiff,Motion for Summary Judgment,047015478822,,215,36,defendant,11199,047015510718,,360,partial
+975,4385111,property,213,3,596,plaintiff,Motion for Protective Order,17504572416,,218,7,defendant,1893,17504578727,,221,denied
+976,4235579,property,78,23,9555,defendant,Motion to Dismiss,051014247945,,84,21,plaintiff,8279,051014321566,,181,denied
+977,5980563,property,115,9,2044,defendant,Other Motion,035015482490,,136,4,plaintiff,1079,035015533784,,158,granted
+978,4495025,property,118,28,9773,defendant,Motion to Strike,035012623771,,121,31,plaintiff,11613,035012670163,,138,partial
+979,4201775,property,534,5,967,plaintiff,Other Motion,04106766665,,535,3,plaintiff,432,04106766813,,544,granted
+980,4384775,property,200,9,1790,defendant,Motion in Limine,17503533601,,246,7,plaintiff,1794,17503592900,,345,partial
+981,6246485,property,52,4,631,defendant,Other Motion,13503838412,,54,14,plaintiff,3885,13503843062,,63,denied
+982,4132155,property,67,8,2614,defendant,Other Motion,02502837708,,69,8,plaintiff,2484,02502904303,,86,denied
+983,6246485,property,61,3,511,defendant,Motion to Dismiss,13503870861,,64,9,plaintiff,2418,13503879125,,67,denied
+984,6638843,property,20,23,8366,defendant,Motion for Summary Judgment,035016936883,,27,13,plaintiff,4838,035016985144,,41,denied
+985,4234511,property,536,19,5687,defendant,Motion for Attorney Fees,051014896099,,543,9,plaintiff,2981,051014973474,,565,denied
+986,4178089,property,3649,5,1667,defendant,Motion in Limine,035016603715,,3654,6,plaintiff,1707,035016620265,,3673,denied
+987,4385109,property,52,13,3929,defendant,Motion to Dismiss,17503603342,,71,23,plaintiff,6046,17503643150,,253,denied
+988,6458938,property,24,19,5085,defendant,Motion to Dismiss,181020599603,,28,15,plaintiff,3784,181020735540,,30,partial
+989,4268403,property,29,13,4092,defendant,Motion to Dismiss,08104065348,,34,10,plaintiff,2981,08104066681,,40,denied
+990,4226057,property,68,10,2808,defendant,Motion to Dismiss,04709749481,,77,16,plaintiff,4746,04709812853,,92,denied
+991,5294698,property,313,10,2446,plaintiff,Motion in Limine,181023974102,,336,6,defendant,1306,181024055810,,347,denied
+992,4266587,property,183,5,1372,defendant,Other Motion,07304361156,,190,4,plaintiff,1028,07304380204,,195,denied
+993,4386596,property,390,30,10659,defendant,Motion for Judgment on the Pleadings,17507511198,,428,31,plaintiff,10191,17507553844,,482,denied
+994,4177466,property,542,29,10087,defendant,Motion for Sanctions,035012804087,,549,27,plaintiff,11269,035012852182,,580,partial
+995,4234937,property,40,8,2083,plaintiff,Motion to Compel,051012787491,,42,7,defendant,1789,051012848136,,52,granted
+996,4177532,property,410,11,3817,defendant,Motion to Strike,03508474028,,435,17,plaintiff,6109,03508501379,,464,partial
+997,4531136,property,76,21,6097,plaintiff,Motion for Leave to File,17509329612,,78,14,defendant,3498,17509348942,,103,granted
+998,6309146,property,126,8,2939,plaintiff,Other Motion,035017849382,,144,8,defendant,2945,035017878412,,158,denied
+999,4200693,property,191,5,1093,defendant,Motion in Limine,0410538503,,204,6,plaintiff,1523,0410499134,,211,denied
+1000,4291475,property,283,12,2632,defendant,Other Motion,09705651934,,286,14,plaintiff,2994,09705667841,,290,denied
+1001,4241350,property,91,5,719,plaintiff,Motion for Leave to File,05504614272,,92,7,defendant,1206,05504639079,,94,granted
+1002,4226254,property,169,21,6045,defendant,Motion to Dismiss,047011203071,,177,28,plaintiff,7874,047011269287,,246,denied
+1003,4235883,property,190,25,7461,defendant,Motion for Attorney Fees,051015282023,,196,27,plaintiff,9691,051015476912,,200,partial
+1004,4182119,property,35,23,8813,defendant,Motion to Dismiss,035013433639,,37,30,plaintiff,10736,035013544290,,52,granted
+1005,4266587,property,117,4,976,defendant,Motion for Sanctions,07303968125,,121,4,plaintiff,954,07304004022,,127,denied
+1006,4385380,property,444,12,3821,defendant,Other Motion,17505548082,,459,15,plaintiff,4482,17505617216,,585,granted
+1007,4273143,property,87,4,819,plaintiff,Other Motion,09501948658,,88,3,defendant,783,09501948591,,,denied
+1008,4186233,property,6,3,897,plaintiff,Other Motion,03701305011,,15,13,defendant,4847,03702672014,,25,denied
+1009,4232679,property,111,22,8245,defendant,Motion for Summary Judgment,05107973593,,124,20,plaintiff,5889,05108063517,,210,partial
+1010,4133482,property,53,12,3383,defendant,Motion for Summary Judgment,025010643535,,57,17,plaintiff,6329,025010940011,,71,partial
+1011,4386833,property,12,27,8344,defendant,Motion to Dismiss,17507150876,,22,24,plaintiff,7648,17507256868,,125,denied
+1012,4390538,property,18,6,1643,defendant,Motion for Attorney Fees,17706038841,,21,8,plaintiff,2204,17706053105,,26,granted
+1013,4235241,property,84,72,15932,plaintiff,Other Motion,051016058025,,92,5,defendant,1543,051016099823,,100,denied
+1014,4245531,property,793,29,6968,plaintiff,Motion for Reconsideration,061081888,,801,9,defendant,1823,0610246867,,832,denied
+1015,4266626,property,69,4,874,plaintiff,Motion for Extension of Time,07304218479,,70,3,defendant,751,07304218888,,71,granted
+1016,4179277,property,20,20,6488,defendant,Other Motion,03509841960,,21,13,plaintiff,4702,03509886914,,23,granted
+1017,4178861,property,34,30,12532,defendant,Other Motion,03509108054,,95,31,plaintiff,11947,03509414663,,121,denied
+1018,4384775,property,334,4,564,plaintiff,Other Motion,17503684445,,339,4,defendant,556,17503686755,,343,partial
+1019,6185644,property,30,25,7920,defendant,Motion to Dismiss,19707720805,,44,10,plaintiff,3054,19707754946,,63,denied
+1020,4181503,property,25,22,8152,defendant,Motion to Dismiss,035012696152,,38,19,plaintiff,4452,035012746619,,64,denied
+1021,4385328,property,481,17,4612,plaintiff,Other Motion,17506441901,,492,23,defendant,6431,17506479979,,529,denied
+1022,4494954,property,194,20,8054,defendant,Motion for Judgment on the Pleadings,035012785890,,225,20,plaintiff,7410,035012833018,,298,denied
+1023,4179276,property,38,6,1613,plaintiff,Motion to Compel,035010158407,,40,6,defendant,2079,035010167841,,50,denied
+1024,6055914,property,236,33,10996,defendant,Motion for Summary Judgment,11507910774,,252,38,plaintiff,13321,11507947085,,278,partial
+1025,6130876,property,523,7,1384,plaintiff,Motion to Compel,1750735318,,575,13,defendant,3857,1750317301,,597,partial
+1026,4132155,property,153,5,1286,plaintiff,Other Motion,02503957183,,154,12,defendant,3183,02504010943,,158,denied
+1027,5294698,property,323,8,1916,defendant,Motion in Limine,181023974215,,335,51,plaintiff,15683,181024055175,,347,denied
+1028,4363000,property,41,4,990,defendant,Motion for Summary Judgment,14303416669,,51,4,plaintiff,625,14303449271,,61,granted
+1029,4132155,property,109,5,1341,plaintiff,Motion in Limine,02503426946,,120,5,defendant,1046,02503449891,,134,denied
+1030,4195745,property,60,3,670,plaintiff,Motion for Protective Order,03904188300,,74,30,defendant,8097,03904207365,,82,granted
+1031,4196353,property,29,12,2998,defendant,Motion to Compel,03905411743,,38,16,plaintiff,4500,03905446040,,46,partial
+1032,4180012,property,25,7,2406,defendant,Motion for Attorney Fees,035011277668,,27,11,plaintiff,3971,035011316206,,47,denied
+1033,4178089,property,3650,5,1784,defendant,Motion in Limine,035016603718,,3655,6,plaintiff,1751,035016620283,,3673,partial
+1034,6270538,property,35,12,4582,plaintiff,Motion to Dismiss,19708045509,,37,9,defendant,3213,19708074066,,58,partial
+1035,4408390,property,184,9,2611,plaintiff,Motion for Contempt,18501009374,,188,15,defendant,6433,18501013316,,190,denied
+1036,4266626,property,142,8,2494,plaintiff,Motion in Limine,07304457873,,153,9,defendant,3219,07304494872,,164,denied
+1037,4293572,property,10,22,6933,other,Motion for Protective Order,09903559641,,12,13,plaintiff,4011,09903573860,,15,denied
+1038,4363000,property,47,23,6405,plaintiff,Motion for Summary Judgment,14303428487,,52,16,defendant,3957,14303462292,,61,partial
+1039,4134519,property,36,65,11478,defendant,Motion for Sanctions,025016672907,,37,12,plaintiff,3799,025016693483,,40,denied
+1040,4400683,property,58,19,5077,plaintiff,Motion to Strike,1810321615,,71,17,defendant,4902,1810316879,,90,partial
+1041,4226034,property,234,13,3712,plaintiff,Other Motion,047013089664,,238,7,defendant,1776,047013168731,,239,denied
+1042,4181248,property,100,17,6241,defendant,Motion to Dismiss,035013315865,,116,31,plaintiff,11934,035013450258,,139,granted
+1043,4200793,property,80,3,545,plaintiff,Motion to Strike,0410961080,,82,25,defendant,8099,04101139745,,84,partial
+1044,7125163,property,42,2,217,defendant,Motion to Dismiss,179031960751,,43,5,plaintiff,1348,179032118648,,44,denied
+1045,6439490,property,162,4,570,plaintiff,Motion for Protective Order,16904403950,,166,26,defendant,7928,16904417091,,195,denied
+1046,4609586,property,575,7,2672,defendant,Other Motion,035015548252,,585,20,plaintiff,7656,035015555006,,685,denied
+1047,4566907,property,50,4,882,defendant,Other Motion,05101280564,,52,21,plaintiff,4256,05101692662,,95,denied
+1048,4386186,property,11,20,5651,defendant,Other Motion,17506353229,,12,7,plaintiff,1845,17506382178,,41,denied
+1049,4179276,property,62,4,869,plaintiff,Motion to Dismiss,035010269493,,66,20,defendant,6836,035010318055,,76,granted
+1050,4180394,property,65,4,1334,defendant,Motion to Strike,035012253738,,75,4,plaintiff,1297,035012267816,,82,denied
+1051,4410062,property,283,12,4037,defendant,Other Motion,19704486360,,293,10,plaintiff,3525,19704501865,,349,granted
+1052,4227608,property,122,3,754,plaintiff,Motion for Leave to File,047019683499,,126,7,defendant,1726,047019739693,,128,denied
+1053,4287048,property,13,7,1249,plaintiff,Other Motion,09306053652,,19,13,defendant,3334,09306063182,,32,denied
+1054,4179241,property,17,25,8858,defendant,Motion to Dismiss,03509507419,,18,11,plaintiff,3969,03509562243,,29,granted
+1055,4183844,property,44,4,1122,defendant,Motion for Extension of Time,03702677373,,46,8,plaintiff,2552,03701341459,,47,granted
+1056,4179682,property,648,21,8040,defendant,Other Motion,035016443659,,672,27,plaintiff,10588,035016598376,,705,denied
+1057,4182514,property,74,25,9443,defendant,Motion for Judgment on the Pleadings,035014741077,,81,32,plaintiff,13296,035014864403,,104,partial
+1058,4401127,property,72,12,3415,other,Other Motion,181013809254,,76,16,defendant,4430,181013842751,,93,denied
+1059,4231880,property,20,14,3054,plaintiff,Motion to Compel,0510110388,,25,8,defendant,2365,0510110393,,36,denied
+1060,7586228,property,570,4,912,plaintiff,Other Motion,189010067556,,581,7,defendant,1306,189010082241,,607,granted
+1061,4386833,property,36,20,5658,plaintiff,Motion for Summary Judgment,17507342393,,56,31,plaintiff,9858,17507379657,,190,denied
+1062,4242184,property,124,5,752,defendant,Motion for Leave to File,05507846196,,133,3,plaintiff,546,05507859281,,146,denied
+1063,6309146,property,254,31,11911,defendant,Other Motion,035018280047,,261,8,plaintiff,2567,035018325556,,278,denied
+1064,4384775,property,20,7,1748,defendant,Motion to Dismiss,1750393289,,32,14,plaintiff,3798,1750829885,,60,denied
+1065,6120312,property,191,6,1181,plaintiff,Motion for Sanctions,10505314807,,197,5,defendant,1398,10505329254,,222,granted
+1066,4193633,property,179,7,1759,plaintiff,Motion for Leave to File,037013265492,,185,9,defendant,3080,037013299838,,186,partial
+1067,4385794,property,68,20,4972,defendant,Motion for Leave to File,17506213241,,75,20,plaintiff,6186,17506256887,,80,denied
+1068,4192407,property,35,8,2045,defendant,Other Motion,03708272786,,37,8,plaintiff,1654,03708305336,,41,granted
+1069,4292912,property,6,11,2827,defendant,Other Motion,09708650125,,7,5,plaintiff,1384,09708684979,,8,denied
+1070,4504989,property,58,35,6769,defendant,Motion for Protective Order,05503338034,,61,29,plaintiff,6153,05503375529,,83,denied
+1071,4391208,property,121,16,3572,plaintiff,Motion to Compel,17708905721,,143,7,defendant,1764,17708958025,,219,denied
+1072,4516984,property,78,4,717,defendant,Motion to Compel,13503666818,,89,13,plaintiff,3437,13503678530,,97,granted
+1073,6130876,property,125,12,2874,plaintiff,Other Motion,1750675923,,205,3,defendant,560,17501121750,,404,denied
+1074,4733091,property,53,29,9203,defendant,Motion for Attorney Fees,1490484873,,56,22,plaintiff,6514,1490162669,,65,denied
+1075,4169449,property,390,30,10328,plaintiff,Motion for Summary Judgment,03509555688,,413,30,defendant,11640,03509700028,,459,denied
+1076,4286959,property,8,5,616,defendant,Other Motion,09305913373,,11,8,plaintiff,2497,09305949679,,12,denied
+1077,4134031,property,160,16,5993,plaintiff,Motion for Summary Judgment,025013758998,,168,18,defendant,7810,025013876237,,171,granted
+1078,4576185,property,127,9,2702,plaintiff,Motion to Strike,05302480374,,129,14,defendant,4051,05302482199,,132,granted
+1079,4169752,property,66,31,12724,plaintiff,Other Motion,03504465413,,80,26,defendant,11875,03504516974,,98,granted
+1080,4391208,property,182,11,2934,defendant,Motion to Compel,17709140477,,193,10,plaintiff,2668,17709188645,,235,partial
+1081,4316975,property,26,17,6579,defendant,Motion to Dismiss,11503267993,,31,22,plaintiff,7504,11503298700,,45,granted
+1082,4184765,property,20,2,632,defendant,Other Motion,03702809955,,29,5,plaintiff,1379,03702912609,,36,granted
+1083,4398946,property,35,2,361,defendant,Other Motion,179016281614,,54,3,plaintiff,567,179016359211,,69,denied
+1084,4411125,property,19,20,5965,defendant,Motion for Judgment on the Pleadings,19705164690,,20,17,plaintiff,5676,19705191664,,22,denied
+1085,4273143,property,876,3,589,plaintiff,Motion in Limine,09501076382,,904,22,defendant,7836,09502290279,,,denied
+1086,6863852,property,58,8,2142,defendant,Other Motion,16903980686,,223,30,plaintiff,9939,16904044198,,348,partial
+1087,4178105,property,657,17,6400,plaintiff,Other Motion,035012277696,,660,17,defendant,6033,035012322954,,677,partial
+1088,4181795,property,97,29,12945,plaintiff,Motion for Summary Judgment,035014620044,,107,30,defendant,11480,035014667794,,135,granted
+1089,4504989,property,237,32,6847,plaintiff,Motion for Reconsideration,05504540887,,241,19,defendant,3906,05504586331,,249,granted
+1090,4180432,property,164,30,9586,plaintiff,Motion for Summary Judgment,035013525687,,197,29,defendant,10585,035013578581,,332,denied
+1091,4383223,property,6,2,373,defendant,Motion to Dismiss,16901063146,,17,20,plaintiff,6446,16901082669,,23,denied
+1092,4133516,property,62,6,1072,plaintiff,Motion for Leave to File,02509153222,,65,11,defendant,3762,02509242450,,68,partial
+1093,4180092,property,144,24,9058,plaintiff,Motion for Summary Judgment,035012670715,,147,23,defendant,8674,035012722277,,168,partial
+1094,4132155,property,108,4,1115,plaintiff,Motion in Limine,02503426911,,119,5,defendant,1278,02503449469,,134,denied
+1095,4180459,property,89,14,5443,defendant,Motion to Dismiss,035011872909,,97,30,plaintiff,11086,035011922004,,142,granted
+1096,4360236,property,13,5,1048,plaintiff,Other Motion,14106215408,,17,5,defendant,1091,14106220368,,20,denied
+1097,4121703,property,5,3,543,defendant,Motion to Dismiss,023029735,,7,2,plaintiff,383,023031628,,9,granted
+1098,6270538,property,126,10,2992,plaintiff,Motion to Compel,19708569785,,128,9,defendant,3036,19708588211,,182,denied
+1099,4291475,property,29,7,1479,plaintiff,Motion to Compel,09703978255,,34,6,defendant,1400,09704005837,,40,partial
+1100,4124311,property,60,24,4717,plaintiff,Motion to Compel,0170901385,,62,10,defendant,968,0170388830,,65,partial
+1101,4316933,property,9,38,15059,defendant,Motion to Dismiss,11502921349,,23,24,plaintiff,9188,11502970163,,27,denied
+1102,4382690,property,11,6,1491,defendant,Other Motion,16702553832,,15,7,plaintiff,1870,16702564877,,17,granted
+1103,4397382,property,756,16,5318,other,Other Motion,179026971812,,761,20,plaintiff,5790,179027184445,,768,granted
+1104,4385684,property,126,9,2035,defendant,Motion for Summary Judgment,17506462263,,133,14,plaintiff,3256,17506519820,,196,denied
+1105,6217783,property,49,11,3030,plaintiff,Motion to Compel,17509624358,,51,9,defendant,2309,17509649616,,62,partial
+1106,4316951,property,16,8,2779,defendant,Motion to Dismiss,11503063873,,23,13,plaintiff,4844,11503100652,,28,granted
+1107,4400683,property,18,10,2883,plaintiff,Motion to Stay,1810342080,,26,12,defendant,3358,1810337228,,51,denied
+1108,7367087,property,62,14,3896,plaintiff,Motion for Protective Order,175010417586,,73,15,defendant,3892,175010444463,,165,granted
+1109,4530675,property,98,25,6420,defendant,Other Motion,17503866479,,104,20,plaintiff,6596,17503907996,,213,denied
+1110,6309146,property,227,16,5239,plaintiff,Motion for Attorney Fees,035018179170,,263,22,defendant,8874,035018325640,,278,denied
+1111,4385971,property,886,13,2811,defendant,Other Motion,175011304302,,901,13,plaintiff,3110,175011317817,,903,granted
+1112,4231880,property,194,2,382,plaintiff,Motion for Extension of Time,05102985838,,196,8,defendant,2498,0510749948,,197,granted
+1113,6130876,property,125,12,2874,plaintiff,Other Motion,1750675923,,199,17,defendant,3661,17501993171,,404,denied
+1114,4385093,property,71,18,4402,defendant,Motion to Dismiss,17503486330,,84,12,plaintiff,2958,17503517453,,189,granted
+1115,4179819,property,97,16,5392,defendant,Motion for Summary Judgment,035010799721,,101,12,plaintiff,3535,035010814293,,112,granted
+1116,6183597,property,85,11,3108,plaintiff,Motion to Strike,17509694555,,91,11,defendant,2750,17509701963,,99,denied
+1117,4385382,property,122,10,2855,defendant,Other Motion,17504585771,,181,8,plaintiff,2041,17504628795,,316,denied
+1118,4232679,property,38,11,3096,defendant,Other Motion,05107416716,,49,17,plaintiff,4802,05107464977,,161,denied
+1119,4384684,property,359,3,851,defendant,Other Motion,17502807478,,361,4,plaintiff,770,17502808228,,376,denied
+1120,4182234,property,22,10,2811,defendant,Motion to Dismiss,035013925941,,30,8,plaintiff,2529,035013974838,,41,granted
+1121,5028030,property,159,9,2071,defendant,Motion in Limine,04506725707,,176,9,plaintiff,2372,04506746980,,205,partial
+1122,4245531,property,1024,4,711,plaintiff,Motion for Leave to File,0610405728,,1025,3,defendant,465,0610406365,,1029,denied
+1123,6270538,property,174,33,11966,defendant,Motion for Summary Judgment,19708676465,,178,27,plaintiff,11323,19708708415,,188,granted
+1124,4234453,property,24,20,9342,defendant,Motion for Summary Judgment,051012461840,,28,17,plaintiff,5030,051012533726,,54,denied
+1125,4364595,property,15,19,6792,defendant,Other Motion,1490585137,,21,18,plaintiff,4764,1490196050,,30,granted
+1126,4179052,property,16,11,4213,defendant,Motion to Dismiss,03509246682,,17,19,plaintiff,7735,03509301773,,20,denied
+1127,6083426,property,27,4,580,defendant,Motion to Stay,181018410810,,42,16,plaintiff,4338,181018477320,,46,denied
+1128,4384775,property,66,10,3059,defendant,Motion for Leave to File,17502915517,,67,7,plaintiff,2132,17502935277,,88,granted
+1129,4183841,property,1302,16,4610,defendant,Motion in Limine,03705686772,,1311,15,plaintiff,5350,03705708824,,1323,partial
+1130,4284923,property,42,4,534,plaintiff,Other Motion,09301169622,,43,5,defendant,803,09301249020,,53,denied
+1131,4180394,property,123,18,6855,defendant,Motion to Stay,035012891458,,127,11,plaintiff,3768,035012935466,,135,denied
+1132,4400766,property,148,6,877,plaintiff,Motion for Leave to File,181012141636,,153,11,defendant,3332,181012172903,,168,granted
+1133,4291475,property,36,17,3773,defendant,Motion for Protective Order,09704033763,,42,17,plaintiff,4200,09704058618,,45,denied
+1134,4232679,property,24,7,1626,defendant,Motion to Dismiss,05107324162,,40,13,plaintiff,3680,05107416927,,159,denied
+1135,4609586,property,466,21,7466,other,Other Motion,035015477117,,512,32,plaintiff,12415,035015504512,,565,denied
+1136,4178105,property,469,16,5270,defendant,Motion for Summary Judgment,035011855416,,500,7,plaintiff,2391,035011871956,,520,partial
+1137,4277362,property,76,3,460,plaintiff,Motion for Summary Judgment,0950674138,,104,22,defendant,7477,0950748270,,115,partial
+1138,5184378,property,14,21,5578,defendant,Motion to Dismiss,17506764792,,17,15,plaintiff,3590,17506800450,,66,denied
+1139,4388546,property,113,18,3821,defendant,Motion to Strike,17509090887,,121,15,plaintiff,4320,17509125544,,146,partial
+1140,4609586,property,321,22,8980,plaintiff,Motion to Compel,035015411105,,379,18,other,6052,035015435425,,566,granted
+1141,4169007,property,16,26,10871,plaintiff,Other Motion,03501905838,,22,20,defendant,7813,03502789467,,41,granted
+1142,4227387,property,133,24,11907,defendant,Motion to Compel,047015301823,,146,17,plaintiff,4715,047015365382,,236,partial
+1143,4183841,property,1220,17,6472,plaintiff,Motion in Limine,03705542461,,1257,23,defendant,8489,03705586282,,1285,partial
+1144,4233563,property,14,5,1193,plaintiff,Other Motion,05109007905,,30,20,defendant,7807,05109030656,,59,denied
+1145,5930715,property,172,16,6105,plaintiff,Motion to Dismiss,035010109184,,189,20,defendant,7761,035010158209,,198,granted
+1146,4134519,property,34,66,11400,plaintiff,Motion for Sanctions,025016594518,,35,65,defendant,11478,025016672880,,40,denied
+1147,4178953,property,35,26,10420,defendant,Motion to Dismiss,03509071479,,42,29,plaintiff,11058,03509128696,,51,denied
+1148,4179031,property,218,17,4254,defendant,Motion for Reconsideration,03509047510,,221,21,plaintiff,5613,03509047520,,357,denied
+1149,5294698,property,107,12,2988,other,Motion for Protective Order,181020440462,,117,10,defendant,2497,181020488117,,192,granted
+1150,4217727,property,7,5,975,defendant,Motion for Extension of Time,0430224870,,8,6,plaintiff,1734,0430528883,,9,granted
+1151,4247704,property,44,8,2064,plaintiff,Motion for Attorney Fees,0650363699,,46,3,defendant,524,0650354134,,48,partial
+1152,4385111,property,144,3,746,defendant,Motion for Extension of Time,17504428713,,149,6,plaintiff,1790,17504429044,,150,granted
+1153,4384843,property,61,29,8596,defendant,Motion to Dismiss,17502904786,,66,27,plaintiff,8127,17502940448,,90,denied
+1154,4506082,property,212,6,1712,plaintiff,Motion to Dismiss,06301555332,,228,18,defendant,5611,06301566172,,268,denied
+1155,4180911,property,50,14,5260,defendant,Motion to Dismiss,035012362146,,51,9,plaintiff,3065,035012411901,,55,granted
+1156,4177984,property,25,3,625,plaintiff,Other Motion,03507934301,,28,4,defendant,1087,03507946699,,34,denied
+1157,6124060,property,14,2,277,defendant,Motion to Dismiss,17509286930,,16,3,plaintiff,634,17509315822,,24,denied
+1158,5145611,property,32,21,7238,plaintiff,Motion to Dismiss,19704891581,,39,22,defendant,7704,19704911932,,65,denied
+1159,4386697,property,42,14,3428,defendant,Motion to Dismiss,17507079268,,45,13,plaintiff,3941,17507114128,,164,denied
+1160,4539664,property,24,18,5329,plaintiff,Motion for Summary Judgment,119013285791,,26,29,defendant,8425,119013369932,,30,denied
+1161,4385041,property,39,20,5754,defendant,Other Motion,17503197340,,51,17,plaintiff,5326,17503246736,,65,denied
+1162,4177532,property,473,9,2808,defendant,Motion to Strike,03508553388,,482,9,plaintiff,3382,03508570199,,512,partial
+1163,4266587,property,236,5,1348,plaintiff,Motion in Limine,07304518626,,246,5,defendant,1393,07304540195,,286,granted
+1164,4273355,property,26,32,11743,defendant,Other Motion,09503492983,,33,30,other,8712,09503521262,,47,partial
+1165,4235809,property,28,33,10004,plaintiff,Other Motion,051014104783,,76,39,defendant,12368,051014371529,,177,denied
+1166,6881140,property,135,32,5620,defendant,Motion to Dismiss,035017301997,,142,16,plaintiff,5208,035017357010,,159,denied
+1167,4398946,property,137,6,1540,defendant,Motion for Attorney Fees,179018105984,,138,7,plaintiff,1885,179018197388,,139,denied
+1168,4384803,property,39,22,6661,defendant,Motion to Dismiss,1750796601,,51,19,plaintiff,5777,17501681595,,158,denied
+1169,4385029,property,34,11,3103,defendant,Motion to Dismiss,17503129871,,47,11,plaintiff,2846,17503168547,,155,denied
+1170,4180394,property,67,6,2105,plaintiff,Motion to Strike,035012261358,,76,6,defendant,2106,035012274658,,82,denied
+1171,4390128,property,9,35,11714,defendant,Motion to Dismiss,17701785628,,15,33,plaintiff,10672,17701564192,,19,denied
+1172,5294698,property,103,13,3386,plaintiff,Motion for Protective Order,181020326761,,104,12,defendant,3056,181020374236,,191,partial
+1173,4178652,property,176,31,11040,plaintiff,Other Motion,035010063122,,203,48,defendant,16879,035010201290,,246,granted
+1174,6863852,property,17,8,2127,plaintiff,Other Motion,16903957284,,24,11,defendant,2905,16903957929,,27,denied
+1175,4279161,property,200,2,318,defendant,Motion to Strike,09501995816,,202,2,plaintiff,332,0950827346,,203,denied
+1176,4231828,property,43,19,6700,defendant,Motion for Summary Judgment,05101285839,,49,16,plaintiff,5557,05104214217,,67,granted
+1177,6124060,property,48,10,2358,defendant,Other Motion,17509587463,,50,13,plaintiff,3543,17509612592,,57,denied
+1178,4504989,property,29,43,7323,plaintiff,Motion for Leave to File,05502987990,,33,10,defendant,1456,05503023151,,38,partial
+1179,4177755,property,18,28,10134,defendant,Motion to Dismiss,03507570733,,29,30,plaintiff,11315,03507828484,,42,partial
+1180,4180394,property,61,16,5843,defendant,Motion to Stay,035012221278,,71,11,plaintiff,3685,035012266400,,90,denied
+1181,4362817,property,18,3,559,plaintiff,Motion to Strike,14302401787,,23,6,defendant,1262,14302415642,,38,denied
+1182,4167987,property,33,14,5131,defendant,Motion to Stay,03501730341,,47,7,defendant,1987,03504061182,,57,partial
+1183,4227387,property,324,3,598,defendant,Other Motion,047015963237,,336,6,plaintiff,1263,047016035537,,344,granted
+1184,4225117,property,45,25,6564,plaintiff,Motion to Compel,04704764960,,46,21,defendant,5988,04702012864,,50,partial
+1185,4242184,property,125,6,838,defendant,Motion for Leave to File,05507846321,,133,3,plaintiff,546,05507859281,,146,denied
+1186,4133764,property,44,17,6212,other,Motion to Stay,025010625676,,48,9,plaintiff,3041,025010927099,,69,denied
+1187,4316345,property,899,6,1744,defendant,Other Motion,11501800612,,906,5,plaintiff,1411,11501808871,,915,granted
+1188,4237823,property,54,17,5644,plaintiff,Motion to Strike,051017021457,,59,21,defendant,5728,051017074656,,67,partial
+1189,4316951,property,32,7,2231,defendant,Motion for Attorney Fees,11503188430,,38,13,plaintiff,4909,11503219306,,43,granted
+1190,4292006,property,35,7,1643,defendant,Other Motion,09706014241,,43,9,other,2258,09706046767,,53,denied
+1191,4227387,property,260,15,4306,defendant,Motion to Compel,047015693533,,296,19,plaintiff,5069,047015763975,,303,partial
+1192,4316951,property,52,21,8170,plaintiff,Motion to Stay,11503294009,,53,11,defendant,4293,11503297836,,56,partial
+1193,4391208,property,54,10,2119,defendant,Motion for Protective Order,17708467005,,58,33,plaintiff,9429,17708483806,,103,granted
+1194,4384803,property,37,9,2523,defendant,Motion to Dismiss,17501222195,,50,9,plaintiff,2572,17501257946,,158,denied
+1195,4132168,property,132,10,2858,defendant,Motion to Compel,02504247701,,142,10,plaintiff,2904,02504326527,,147,denied
+1196,4226453,property,52,3,570,plaintiff,Motion for Extension of Time,047011406249,,55,9,defendant,2682,047011411866,,58,granted
+1197,4278399,property,20,3,537,plaintiff,Motion to Dismiss,0950582850,,24,8,defendant,1975,0950579838,,25,denied
+1198,4182840,property,295,9,3182,defendant,Motion to Stay,035016722519,,296,9,plaintiff,3399,035016726945,,307,granted
+1199,5294698,property,314,11,2824,plaintiff,Motion in Limine,181023974114,,340,15,defendant,4010,181024056565,,347,denied
+1200,4285534,property,8,15,4099,defendant,Motion to Dismiss,09302146982,,13,18,plaintiff,5816,09302169780,,21,partial
+1201,4405960,property,38,28,8332,defendant,Motion to Strike,18904759663,,39,29,plaintiff,7660,18904769314,,57,denied
+1202,4167577,property,28,12,4362,plaintiff,Motion to Stay,03504234386,,30,12,defendant,4958,03504275237,,38,granted
+1203,4182082,property,37,22,8166,defendant,Motion to Dismiss,035013555557,,39,21,plaintiff,8155,035013618730,,52,partial
+1204,7898839,property,18,19,5771,defendant,Motion to Dismiss,14904445479,,21,32,plaintiff,8126,14904462750,,31,granted
+1205,4178105,property,343,21,7532,defendant,Motion for Summary Judgment,035011468496,,387,20,plaintiff,7532,035011557816,,424,partial
+1206,4398946,property,32,13,4729,other,Motion for Protective Order,179016270408,,50,8,plaintiff,2095,179016358386,,67,denied
+1207,4132155,property,110,5,1038,defendant,Motion in Limine,02503427200,,128,5,plaintiff,1326,02503451287,,134,denied
+1208,4382669,property,11,3,497,defendant,Other Motion,16702329964,,13,5,plaintiff,1112,16702341847,,16,denied
+1209,6130876,property,681,19,6030,defendant,Motion for Protective Order,1750339651,,683,10,plaintiff,3001,17501637121,,695,denied
+1210,4184748,property,25,5,1501,defendant,Motion to Dismiss,03702768406,,31,8,plaintiff,2601,03702854808,,56,partial
+1211,4124311,property,36,27,2230,defendant,Motion for Protective Order,0170896887,,42,29,plaintiff,9957,0170405277,,58,denied
+1212,4124311,property,39,3,518,defendant,Motion for Extension of Time,0170898010,,43,3,plaintiff,347,0170406445,,45,granted
+1213,4217130,property,237,6,969,defendant,Other Motion,0430710459,,239,4,plaintiff,698,0430713847,,245,partial
+1214,4227052,property,138,3,725,plaintiff,Motion for Extension of Time,047018855598,,142,6,defendant,1148,047018880424,,143,granted
+1215,4398946,property,79,16,6389,defendant,Other Motion,179016485216,,95,11,plaintiff,3101,179016577572,,108,denied
+1216,4174263,property,34,11,3163,defendant,Motion to Strike,03504757881,,41,25,plaintiff,8448,03504845468,,59,granted
+1217,4216779,property,55,20,3310,defendant,Motion to Stay,0430552542,,58,5,plaintiff,1061,0430249258,,59,denied
+1218,6382399,property,44,13,4622,defendant,Other Motion,025019366963,,50,13,plaintiff,3684,025019431143,,69,granted
+1219,4178089,property,3651,5,1559,defendant,Motion in Limine,035016603726,,3656,4,plaintiff,836,035016620291,,3673,granted
+1220,4177532,property,260,29,12095,defendant,Motion for Summary Judgment,03508346979,,396,30,plaintiff,12354,03508463388,,433,partial
+1221,4398946,property,98,4,894,other,Motion for Protective Order,179016742609,,101,5,plaintiff,920,179016844015,,107,granted
+1222,6556069,property,14,11,3401,defendant,Motion to Dismiss,175010273013,,17,16,plaintiff,4110,175010327557,,24,granted
+1223,5172146,property,14,5,1261,plaintiff,Motion for Extension of Time,03903341610,,15,4,defendant,870,03903342857,,16,denied
+1224,4236685,property,38,8,2126,plaintiff,Other Motion,051016822517,,42,25,other,7805,051016856575,,48,partial
+1225,4227387,property,364,3,875,defendant,Motion for Leave to File,047016612224,,367,4,plaintiff,1031,047016668273,,370,partial
+1226,4369824,property,215,10,2130,plaintiff,Motion for Protective Order,153014353868,,219,10,defendant,2435,153014393590,,220,denied
+1227,4362817,property,16,15,3471,defendant,Motion to Dismiss,14302394472,,25,20,plaintiff,5999,14302420776,,52,denied
+1228,4227703,property,27,9,2410,plaintiff,Motion to Compel,047015159487,,30,7,defendant,1871,047015208845,,34,partial
+1229,4316630,property,445,12,4358,other,Motion for Leave to File,11503909700,,449,4,plaintiff,1123,11503917110,,462,granted
+1230,4200693,property,193,6,1364,defendant,Motion in Limine,04101280020,,206,15,plaintiff,3893,04101328211,,212,denied
+1231,6354554,property,724,27,9992,defendant,Motion for Summary Judgment,035018359844,,827,32,plaintiff,12007,035018459700,,994,partial
+1232,4370045,property,11,3,624,defendant,Other Motion,153011559873,,16,10,plaintiff,3184,153011618896,,19,denied
+1233,4242184,property,74,8,1010,defendant,Motion to Compel,05506892837,,80,9,plaintiff,1514,05506892868,,90,granted
+1234,4609586,property,321,22,8980,plaintiff,Motion to Compel,035015411105,,369,32,defendant,12613,035015435204,,566,granted
+1235,4576168,property,33,12,2869,defendant,Motion to Dismiss,179027817311,,40,14,plaintiff,4076,179027997854,,96,granted
+1236,4385382,property,381,14,3204,defendant,Other Motion,17505544380,,396,19,plaintiff,6078,17505623944,,526,granted
+1237,4227052,property,159,10,2348,defendant,Motion for Attorney Fees,047019922072,,160,13,plaintiff,3738,047020006262,,163,partial
+1238,4180691,property,10,3,836,defendant,Other Motion,035011672524,,16,10,plaintiff,3817,035011726405,,35,denied
+1239,6239751,property,76,17,5812,defendant,Motion to Dismiss,035017312845,,83,22,plaintiff,7966,035017362725,,126,granted
+1240,4316754,property,11,10,3676,defendant,Motion to Dismiss,11502674077,,12,19,plaintiff,7189,11502698633,,17,granted
+1241,4266587,property,237,11,3163,plaintiff,Motion for Sanctions,07304520756,,247,7,defendant,2078,07304542224,,294,denied
+1242,4182681,property,44,30,11548,defendant,Motion to Dismiss,035014193456,,46,32,plaintiff,12526,035014227187,,68,partial
+1243,4370924,property,26,20,5502,plaintiff,Motion to Compel,153013580084,,28,10,defendant,3098,153013595861,,32,granted
+1244,4549350,property,220,11,2768,defendant,Motion to Strike,17505559841,,246,10,plaintiff,2620,17505595169,,308,denied
+1245,6162683,property,266,3,988,plaintiff,Other Motion,035018613978,,269,5,defendant,1428,035018641176,,270,denied
+1246,4182209,property,24,16,5890,defendant,Motion to Dismiss,035013548847,,31,27,plaintiff,10268,035013632688,,45,granted
+1247,4370047,property,49,4,987,plaintiff,Motion to Compel,153012156264,,52,16,defendant,4347,153012167631,,54,granted
+1248,4177984,property,93,9,3157,defendant,Motion for Summary Judgment,03509809055,,97,17,plaintiff,3773,03509854474,,102,granted
+1249,4133764,property,90,6,2078,defendant,Motion to Dismiss,025011768175,,94,6,plaintiff,1476,025011836722,,104,granted
+1250,4178089,property,3277,8,2580,plaintiff,Other Motion,035013352246,,3298,7,defendant,2410,035013402935,,3323,granted
+1251,4385108,property,27,18,5079,defendant,Other Motion,17503600215,,33,20,plaintiff,5544,17503650819,,59,denied
+1252,4175824,property,1145,12,4764,other,Other Motion,035010805512,,1155,23,defendant,9399,035010847356,,1162,granted
+1253,4173416,property,388,18,6795,plaintiff,Motion for Reconsideration,03509887075,,396,18,defendant,5837,03509932907,,419,granted
+1254,5372391,property,67,45,9583,defendant,Motion for Summary Judgment,09707851442,,84,52,plaintiff,12438,09707927793,,109,granted
+1255,4178089,property,3467,13,4276,defendant,Motion to Stay,035013998761,,3468,10,plaintiff,3792,035014000934,,3472,granted
+1256,4537427,property,115,6,1814,defendant,Motion for Judgment on the Pleadings,19707828398,,123,5,plaintiff,1150,19707862595,,130,denied
+1257,4177429,property,47,10,3245,defendant,Motion to Dismiss,03507608427,,62,10,plaintiff,3537,03507817824,,70,denied
+1258,5294698,property,174,5,983,defendant,Motion to Strike,181020839640,,184,7,plaintiff,1776,181020879842,,198,denied
+1259,4217548,property,65,26,4987,plaintiff,Motion to Compel,0430609436,,67,9,defendant,2151,0430618990,,104,granted
+1260,4285511,property,30,17,5028,defendant,Motion to Dismiss,09302041933,,33,27,plaintiff,8328,09302063717,,52,granted
+1261,4410062,property,237,13,5195,plaintiff,Other Motion,19704168726,,240,14,defendant,4471,19704183895,,245,granted
+1262,4204722,property,8,10,2667,defendant,Motion to Dismiss,0450768807,,11,9,plaintiff,2539,04501814113,,16,denied
+1263,4391208,property,251,10,2320,defendant,Motion for Protective Order,17709418315,,257,9,plaintiff,2579,17709418510,,268,partial
+1264,4192052,property,1053,33,9261,defendant,Other Motion,03708969524,,1112,33,plaintiff,10861,03709045652,,1177,denied
+1265,6161927,property,91,10,3857,plaintiff,Motion for Leave to File,035016785636,,113,8,defendant,3294,035016868092,,165,granted
+1266,4284923,property,38,4,814,plaintiff,Motion to Strike,09301130352,,40,5,defendant,730,0930352933,,53,denied
+1267,4179276,property,22,26,9343,defendant,Other Motion,035010054225,,34,13,plaintiff,4657,035010089127,,51,granted
+1268,4160580,property,9,20,6940,defendant,Motion for Reconsideration,03305515008,,13,16,plaintiff,6494,03305576346,,24,granted
+1269,4410681,property,62,11,3846,defendant,Motion to Dismiss,19703893698,,123,14,plaintiff,4325,19703924599,,147,granted
+1270,4397486,property,11,14,3913,defendant,Motion to Dismiss,17909892595,,24,20,plaintiff,6157,179010013315,,38,denied
+1271,4287027,property,31,3,310,plaintiff,Other Motion,09306149646,,37,8,defendant,1827,09306187668,,55,granted
+1272,6130876,property,689,17,5025,plaintiff,Other Motion,17501205439,,699,13,defendant,3609,1750776204,,730,granted
+1273,4228240,property,28,9,1745,plaintiff,Motion to Strike,04703268898,,32,4,defendant,698,0470108208,,49,denied
+1274,4132155,property,106,5,924,defendant,Motion in Limine,02503426525,,125,3,plaintiff,551,02503451239,,134,granted
+1275,4385099,property,50,17,4571,defendant,Other Motion,17503694201,,57,20,plaintiff,5897,17503729512,,72,denied
+1276,4316845,property,12,13,3304,defendant,Motion for Summary Judgment,11502952688,,17,17,plaintiff,6713,11502985051,,20,denied
+1277,4216937,property,80,5,763,plaintiff,Motion for Extension of Time,0430456607,,81,15,defendant,2800,0430176904,,104,denied
+1278,4175163,property,105,6,1254,plaintiff,Motion for Extension of Time,03505591202,,110,4,defendant,932,03505594011,,112,granted
+1279,5294698,property,176,13,3490,defendant,Motion to Strike,181020855960,,188,10,plaintiff,2711,181020898278,,279,denied
+1280,4384856,property,109,20,6146,defendant,Motion for Summary Judgment,17504621482,,117,5,plaintiff,641,17504654647,,167,denied
+1281,4502990,property,123,7,1811,plaintiff,Other Motion,051017687537,,128,10,defendant,2914,051017708947,,134,partial
+1282,4385328,property,482,22,6606,plaintiff,Other Motion,17506441924,,491,22,defendant,6892,17506479943,,529,denied
+1283,4134519,property,25,5,1340,plaintiff,Other Motion,025016472179,,28,17,defendant,4470,025016528056,,40,partial
+1284,4177532,property,552,8,3068,defendant,Motion for Summary Judgment,03508629252,,577,7,plaintiff,2592,03508655572,,621,denied
+1285,4149998,property,197,3,521,plaintiff,Motion to Dismiss,031020537673,,198,9,plaintiff,1947,031020542671,,211,denied
+1286,4557158,property,8,4,925,defendant,Motion for Extension of Time,07903666773,,10,3,plaintiff,553,07903669646,,11,granted
+1287,12256681,property,22,6,1148,defendant,Other Motion,17906834312,,23,7,plaintiff,1559,17903425655,,43,denied
+1288,4409982,property,74,6,1655,defendant,Motion for Summary Judgment,19702018047,,77,7,plaintiff,1987,19702600002,,82,partial
+1289,4564398,property,57,21,8731,defendant,Motion to Dismiss,035015692404,,63,25,plaintiff,9837,035015740322,,99,denied
+1290,6130876,property,698,12,3407,plaintiff,Motion to Compel,17502507950,,700,10,defendant,3053,1750768725,,732,denied
+1291,4242121,property,56,9,1744,defendant,Motion to Strike,05506788698,,59,14,plaintiff,2702,05506805508,,68,denied
+1292,6270538,property,105,5,1232,plaintiff,Motion for Extension of Time,19708516275,,112,8,defendant,2223,19708531547,,127,partial
+1293,4181174,property,15,17,4941,defendant,Other Motion,035012124626,,20,23,plaintiff,8939,035012124645,,22,granted
+1294,4184732,property,7,6,835,plaintiff,Other Motion,03701287925,,8,2,defendant,527,03701288597,,9,denied
+1295,6239751,property,104,12,3919,defendant,Motion to Dismiss,035017605475,,112,6,defendant,1710,035017654843,,127,denied
+1296,4280568,property,78,2,268,plaintiff,Motion to Strike,0950851383,,86,39,defendant,4611,0950704141,,104,granted
+1297,6881007,property,31,17,5327,plaintiff,Motion to Compel,17509957812,,36,20,defendant,6811,17509964837,,38,granted
+1298,4180343,property,19,21,6719,defendant,Motion to Dismiss,035011413383,,21,19,plaintiff,7237,035011463708,,28,granted
+1299,4219192,property,159,6,1445,defendant,Motion to Strike,04301987878,,160,4,plaintiff,868,04301993814,,162,granted
+1300,4395754,property,176,18,4078,defendant,Other Motion,179031168354,,180,26,plaintiff,6093,179031344957,,188,denied
+1301,4316975,property,59,20,8215,defendant,Motion to Dismiss,11504125754,,65,31,plaintiff,12581,11504169182,,78,partial
+1302,4180755,property,50,29,12504,defendant,Motion for Summary Judgment,035012008097,,55,28,plaintiff,11964,035012274901,,71,partial
+1303,4217096,property,575,13,4460,plaintiff,Motion for Reconsideration,0430651433,,578,37,defendant,13593,0430652967,,583,denied
+1304,4181567,property,68,17,6371,defendant,Motion to Stay,035012818559,,75,21,plaintiff,5772,035012863908,,85,granted
+1305,4384996,property,82,20,5548,defendant,Motion to Stay,17503112238,,109,15,plaintiff,5454,17503147251,,177,denied
+1306,4132155,property,104,5,985,defendant,Motion in Limine,02503426417,,127,4,plaintiff,1062,02503451272,,134,granted
+1307,4221701,property,158,5,909,defendant,Motion to Stay,043033807,,167,20,plaintiff,5444,0430305923,,202,granted
+1308,4133482,property,82,15,5375,plaintiff,Motion for Attorney Fees,025012402759,,92,15,defendant,5037,025012511564,,96,denied
+1309,6270538,property,86,9,3360,other,Other Motion,19708479813,,92,13,plaintiff,5259,19708494514,,118,partial
+1310,4506082,property,221,16,4756,plaintiff,Motion for Sanctions,06301560209,,234,25,defendant,7816,06301569455,,305,partial
+1311,4410628,property,80,19,7040,plaintiff,Motion in Limine,19704452106,,89,9,defendant,2998,19704460608,,162,partial
+1312,4124311,property,56,3,470,plaintiff,Motion for Extension of Time,0170402858,,59,2,defendant,312,0170901526,,64,granted
+1313,4231880,property,211,5,949,plaintiff,Other Motion,05101287017,,215,14,defendant,5000,05101689185,,236,denied
+1314,4232886,property,25,8,2096,plaintiff,Other Motion,05107862682,,28,9,defendant,2464,05107931417,,32,partial
+1315,4186233,property,5,5,1364,plaintiff,Other Motion,03702656145,,15,13,defendant,4847,03702672014,,25,denied
+1316,6259044,property,38,40,12275,defendant,Motion to Dismiss,17509613620,,46,37,plaintiff,10701,17509670930,,85,granted
+1317,6270538,property,21,12,4194,defendant,Other Motion,19707912985,,26,12,plaintiff,4573,19707950217,,36,partial
+1318,4365695,property,69,2,423,defendant,Other Motion,15104326488,,70,7,plaintiff,1920,15104334537,,76,granted
+1319,4684759,property,51,3,473,defendant,Motion for Summary Judgment,067021745306,,54,10,plaintiff,3379,067021889860,,60,granted
+1320,4226254,property,94,19,5553,defendant,Motion to Compel,047010539911,,103,4,plaintiff,485,047010595444,,113,partial
+1321,6125867,property,203,14,4415,plaintiff,Other Motion,035018391793,,216,14,defendant,4789,035018442470,,248,granted
+1322,4179229,property,134,33,11757,defendant,Other Motion,035010593428,,147,32,plaintiff,12072,035010642555,,196,denied
+1323,4317025,property,6,17,6908,defendant,Motion to Dismiss,11503161550,,13,16,plaintiff,6017,11503213213,,25,granted
+1324,4237823,property,17,28,9263,defendant,Motion to Dismiss,051016551284,,18,26,plaintiff,8679,051016615386,,24,partial
+1325,4235241,property,82,9,1894,other,Other Motion,051016037478,,92,5,defendant,1543,051016099823,,104,denied
+1326,4502990,property,93,22,5444,defendant,Motion for Extension of Time,051017445312,,94,12,plaintiff,3622,051017449266,,108,denied
+1327,4401811,property,46,15,3791,defendant,Other Motion,181017274222,,47,15,plaintiff,4301,181017320343,,54,partial
+1328,4385738,property,169,33,6873,defendant,Motion for Summary Judgment,17506116075,,189,22,plaintiff,6339,17506171740,,343,denied
+1329,4227387,property,167,35,8845,defendant,Motion for Summary Judgment,047015402604,,211,43,plaintiff,15143,047015510679,,360,partial
+1330,4276689,property,36,7,1837,defendant,Motion for Leave to File,09501601885,,42,9,plaintiff,2705,09501713847,,114,granted
+1331,4178105,property,350,30,11453,defendant,Motion for Summary Judgment,035011468691,,385,24,plaintiff,9616,035011557647,,424,partial
+1332,6182748,property,15,22,5877,defendant,Motion to Dismiss,051018716465,,20,27,plaintiff,8004,051018791450,,22,partial
+1333,4228223,property,41,27,6079,plaintiff,Other Motion,047016909761,,47,20,defendant,6448,047016961472,,52,denied
+1334,4180012,property,31,11,5126,defendant,Motion to Dismiss,035011342662,,40,16,plaintiff,5920,035011390550,,54,partial
+1335,4227052,property,67,17,5618,plaintiff,Motion for Sanctions,047014519214,,76,21,defendant,6454,047014577621,,163,denied
+1336,4180472,property,36,16,4608,plaintiff,Motion to Strike,035011876467,,41,6,defendant,2036,035011925802,,43,partial
+1337,6309146,property,66,7,2619,defendant,Motion for Extension of Time,035017215513,,71,5,plaintiff,1446,035017236892,,74,denied
+1338,4179765,property,18,15,5359,defendant,Motion to Dismiss,035010315399,,21,20,plaintiff,2431,035010345133,,28,granted
+1339,4530682,property,120,17,4380,defendant,Motion to Dismiss,17504741494,,133,12,other,3424,17504781496,,236,denied
+1340,4566084,property,60,6,1229,plaintiff,Other Motion,047019186793,,61,3,plaintiff,569,047019198788,,65,granted
+1341,4182058,property,63,13,4134,defendant,Motion to Dismiss,035013289690,,72,19,plaintiff,5097,035013336063,,86,granted
+1342,4363541,property,12,23,6790,defendant,Motion to Dismiss,14305036009,,23,18,plaintiff,5179,14305306918,,28,partial
+1343,4386642,property,137,37,14151,defendant,Motion for Judgment on the Pleadings,17507509832,,147,31,plaintiff,10191,17507553817,,166,denied
+1344,4384829,property,321,18,5873,defendant,Motion for Reconsideration,17503434505,,329,19,plaintiff,4720,17503448126,,377,denied
+1345,5313679,property,131,8,2056,plaintiff,Motion to Dismiss,047015239786,,134,9,defendant,2646,047015301849,,138,granted
+1346,4242184,property,63,7,1018,defendant,Motion for Contempt,05506852319,,72,17,other,3966,05506882481,,90,denied
+1347,4180012,property,59,20,7673,defendant,Motion for Attorney Fees,035011939132,,67,20,plaintiff,6753,035012032764,,72,partial
+1348,4182906,property,210,31,12419,defendant,Motion for Attorney Fees,035018099098,,212,31,plaintiff,11767,035018150595,,225,partial
+1349,4370119,property,7,11,3197,defendant,Motion to Dismiss,153011693915,,11,18,plaintiff,5829,153011746757,,18,denied
+1350,4316345,property,258,9,2945,plaintiff,Other Motion,11501273961,,285,10,defendant,3530,11501144617,,299,denied
+1351,4234285,property,234,51,7058,defendant,Other Motion,051012811823,,238,2,plaintiff,531,051012860423,,245,denied
+1352,4316345,property,180,13,3076,defendant,Motion to Compel,1150555429,,184,5,defendant,1173,1150563867,,225,denied
+1353,4219277,property,91,12,3007,defendant,Motion to Dismiss,04301478694,,93,4,plaintiff,878,04301492587,,97,partial
+1354,4133482,property,98,18,7003,plaintiff,Motion for Attorney Fees,025013014032,,109,20,defendant,7740,025013161196,,126,denied
+1355,4180539,property,149,18,5726,defendant,Motion to Strike,035011509382,,160,14,plaintiff,4613,035011561684,,176,denied
+1356,4279301,property,57,11,2732,defendant,Motion to Strike,09502087842,,64,14,plaintiff,4058,0950946999,,66,denied
+1357,4180012,property,29,10,3610,defendant,Motion to Dismiss,035011330837,,37,11,plaintiff,4244,035011380821,,54,partial
+1358,4242184,property,125,6,838,defendant,Motion for Leave to File,05507846321,,126,7,plaintiff,863,05507846337,,146,denied
+1359,4516984,property,68,3,525,defendant,Motion for Protective Order,13503644957,,75,4,plaintiff,622,13503654110,,97,granted
+1360,4317195,property,11,32,9019,plaintiff,Other Motion,11503840406,,21,10,defendant,2330,11503871313,,28,denied
+1361,4177532,property,260,29,12095,defendant,Motion for Summary Judgment,03508346979,,339,30,plaintiff,12040,03508409972,,433,partial
+1362,5294698,property,348,8,2097,defendant,Motion for Reconsideration,181024536281,,356,11,plaintiff,3270,181024595013,,358,denied
+1363,4390538,property,23,13,3741,other,Motion to Stay,17706079862,,24,10,defendant,2846,17706088712,,26,denied
+1364,4410372,property,112,7,2020,defendant,Motion in Limine,19704129265,,114,14,plaintiff,5142,19704150861,,116,partial
+1365,4531342,property,290,9,2382,defendant,Motion to Dismiss,17509942758,,292,21,plaintiff,6326,17509971612,,299,denied
+1366,4362817,property,11,21,5474,defendant,Motion to Dismiss,14302367029,,19,29,plaintiff,9476,14302401807,,48,partial
+1367,4216398,property,53,7,1819,defendant,Motion for Protective Order,0430412491,,60,7,plaintiff,1918,0430108851,,87,denied
+1368,4369421,property,5,15,3643,defendant,Motion to Dismiss,15309046037,,6,14,plaintiff,3042,15309098176,,15,denied
+1369,4400683,property,17,33,10016,plaintiff,Motion to Dismiss,1810342084,,24,44,defendant,12422,1810337232,,51,partial
+1370,4388339,property,88,4,517,plaintiff,Motion for Summary Judgment,17508475036,,118,22,defendant,6207,17508553836,,202,denied
+1371,4398183,property,160,9,2624,defendant,Motion to Stay,179015327732,,166,19,plaintiff,5033,179015402769,,170,denied
+1372,4182840,property,39,19,6589,defendant,Motion to Dismiss,035014537731,,86,25,plaintiff,10188,035014658917,,103,denied
+1373,4181942,property,47,10,3830,plaintiff,Motion to Stay,035013434758,,51,12,defendant,4385,035013480762,,67,granted
+1374,4233563,property,574,4,975,defendant,Motion in Limine,051012850426,,598,13,plaintiff,3606,051012889708,,650,partial
+1375,4316878,property,25,26,10787,defendant,Motion to Dismiss,11503231314,,31,29,plaintiff,11533,11503262285,,35,granted
+1376,4182209,property,28,4,1267,defendant,Motion to Dismiss,035013549771,,31,27,plaintiff,10268,035013632688,,45,granted
+1377,4316975,property,49,27,10378,plaintiff,Motion for Reconsideration,11503616847,,50,9,defendant,2942,11503638396,,52,partial
+1378,4236442,property,20,10,3260,defendant,Motion to Dismiss,051014818437,,26,12,plaintiff,3496,051014888566,,65,denied
+1379,4385132,property,115,18,5365,defendant,Motion to Dismiss,17503686574,,135,12,plaintiff,3289,17503805622,,160,denied
+1380,4187691,property,20,12,4033,plaintiff,Motion to Compel,03703008986,,21,9,defendant,3446,03703027207,,27,partial
+1381,4133382,property,158,47,18179,defendant,Motion for Summary Judgment,025010010718,,174,41,plaintiff,15292,025010079993,,200,partial
+1382,4387562,property,220,4,812,plaintiff,Motion to Stay,17508228601,,228,14,defendant,4219,17508233493,,233,granted
+1383,4560716,property,12,3,456,defendant,Other Motion,17701231648,,21,26,plaintiff,6516,17701534725,,25,granted
+1384,5294698,property,79,11,2826,defendant,Motion for Extension of Time,181019867885,,81,12,plaintiff,3304,181019912226,,82,denied
+1385,6075424,property,10,38,14439,defendant,Motion to Dismiss,17509355956,,32,37,plaintiff,12017,17509406921,,44,denied
+1386,4385113,property,274,7,1188,defendant,Motion to Strike,17504623845,,279,5,plaintiff,1129,17504634089,,333,denied
+1387,4216398,property,65,6,1656,defendant,Motion for Protective Order,0430102843,,80,7,plaintiff,1897,0430112358,,87,denied
+1388,4266626,property,238,15,4653,plaintiff,Motion for Reconsideration,07304829247,,243,8,other,2564,07304853711,,245,denied
+1389,4316998,property,14,16,6700,defendant,Motion to Dismiss,11503221304,,16,11,plaintiff,3849,11503248945,,24,granted
+1390,4242184,property,16,26,5466,defendant,Motion for Sanctions,05506553220,,20,20,plaintiff,4142,05506584174,,90,partial
+1391,4233855,property,10,10,2744,plaintiff,Motion to Remand,05109627348,,13,11,defendant,3215,05109699952,,60,granted
+1392,6309146,property,46,7,2088,plaintiff,Motion to Dismiss,035017057248,,51,11,defendant,3585,035017108346,,110,partial
+1393,4507029,property,363,15,4024,defendant,Other Motion,067015705455,,369,6,plaintiff,1740,067015838547,,374,partial
+1394,6309146,property,238,5,1749,plaintiff,Other Motion,035018221167,,259,16,defendant,5999,035018324199,,278,denied
+1395,4178179,property,20,13,3227,defendant,Other Motion,03508555380,,23,8,plaintiff,2622,03508587561,,35,denied
+1396,4285511,property,70,5,780,plaintiff,Motion to Compel,09302747275,,77,9,defendant,2177,09302774201,,86,denied
+1397,4504989,property,87,21,4150,defendant,Motion for Protective Order,05503437469,,98,26,plaintiff,5165,05503475874,,111,granted
+1398,4124621,property,40,16,5549,defendant,Motion for Extension of Time,01701006799,,42,36,plaintiff,5044,01701012597,,43,partial
+1399,4502990,property,116,15,3503,defendant,Motion for Extension of Time,051017585075,,117,8,plaintiff,2161,051017607927,,121,granted
+1400,4267033,property,276,4,787,plaintiff,Motion for Protective Order,07301900579,,287,28,defendant,8391,07301920032,,292,partial
+1401,4561838,property,18,1,306,defendant,Motion to Dismiss,19707261536,,32,4,plaintiff,920,19707288882,,53,granted
+1402,4178994,property,789,6,2483,defendant,Motion to Stay,035011039770,,796,9,other,2761,035011054481,,820,denied
+1403,4391208,property,175,7,1494,plaintiff,Motion to Compel,17709106704,,185,7,defendant,1696,17709153541,,234,partial
+1404,4266626,property,211,26,8811,plaintiff,Motion for Sanctions,07304711854,,225,5,defendant,1255,07304780895,,252,denied
+1405,4609586,property,529,3,645,defendant,Motion to Strike,035015515455,,630,3,plaintiff,964,035015567179,,707,partial
+1406,4178105,property,346,24,8976,defendant,Motion for Summary Judgment,035011468562,,388,20,plaintiff,7471,035011558206,,424,partial
+1407,4859320,property,13,31,7620,defendant,Other Motion,09702537647,,33,25,plaintiff,6802,09701149332,,41,denied
+1408,6130876,property,125,12,2874,plaintiff,Other Motion,1750675923,,200,3,defendant,702,17501555137,,404,denied
+1409,4408390,property,184,9,2611,plaintiff,Motion for Contempt,18501009374,,189,26,defendant,8363,18501013431,,190,denied
+1410,4365929,property,10,5,1453,defendant,Other Motion,15104588101,,19,9,plaintiff,3433,15104606319,,36,denied
+1411,4385909,property,6,5,958,plaintiff,Motion to Stay,17505729352,,29,5,defendant,1332,17506007142,,32,granted
+1412,4233912,property,12,20,4390,defendant,Motion to Dismiss,051010122904,,19,15,plaintiff,4827,051010166597,,27,denied
+1413,4384791,property,413,20,6342,defendant,Other Motion,17504644202,,434,18,plaintiff,6378,17504695704,,438,denied
+1414,4179155,property,155,21,7685,defendant,Motion for Summary Judgment,035010602691,,167,30,plaintiff,10425,035010650568,,191,granted
+1415,4537672,property,32,10,3176,defendant,Motion to Dismiss,19707647915,,35,11,defendant,3738,19707672342,,40,granted
+1416,4228240,property,86,15,3384,defendant,Motion for Protective Order,04704562285,,88,15,plaintiff,3936,04702238560,,91,partial
+1417,6247584,property,22,25,8131,defendant,Motion to Dismiss,035016410159,,34,26,plaintiff,9003,035016490681,,48,denied
+1418,4398946,property,27,3,623,other,Other Motion,179016258510,,47,7,plaintiff,1764,179016332126,,66,denied
+1419,4341424,property,12,35,8577,defendant,Motion to Dismiss,12704647316,,15,64,plaintiff,17193,12704647344,,47,denied
+1420,4226254,property,114,8,1844,defendant,Other Motion,047010828044,,116,11,defendant,2640,047010901792,,130,granted
+1421,4614081,property,76,2,427,plaintiff,Motion for Leave to File,09508433270,,77,2,defendant,278,09508433728,,78,denied
+1422,5028506,property,44,9,2361,defendant,Motion to Dismiss,17504662649,,72,10,plaintiff,2820,17504699831,,172,denied
+1423,4285511,property,99,18,4861,defendant,Motion for Attorney Fees,09302906820,,102,25,plaintiff,7230,09302932624,,111,granted
+1424,4221244,property,218,7,1840,plaintiff,Other Motion,043059894,,222,14,defendant,3883,043066288,,297,partial
+1425,4195561,property,63,3,699,plaintiff,Other Motion,03903703471,,64,6,defendant,1129,03903705510,,65,granted
+1426,6114740,property,97,27,10538,defendant,Motion to Dismiss,035015939271,,100,26,plaintiff,11022,035015963557,,105,granted
+1427,4285511,property,75,9,2158,defendant,Motion for Summary Judgment,09302752974,,80,26,plaintiff,7921,09302784932,,111,partial
+1428,7179253,property,13,3,1643,defendant,Other Motion,123014681772,,14,3,plaintiff,849,123014683588,,,partial
+1429,4391291,property,54,6,1762,plaintiff,Motion to Dismiss,17709414868,,55,8,defendant,2343,17709465525,,60,granted
+1430,4377683,property,4,5,660,defendant,Other Motion,161035541,,6,9,plaintiff,2610,1610857,,7,denied
+1431,4384724,property,47,6,1684,defendant,Motion to Stay,1750774872,,87,13,plaintiff,3156,1750357117,,166,denied
+1432,4354292,property,38,3,1327,defendant,Other Motion,127016499528,,40,3,plaintiff,1417,127016542383,,41,granted
+1433,4186233,property,11,8,2625,defendant,Other Motion,03702666831,,12,12,plaintiff,4197,03701325557,,14,denied
+1434,4387565,property,34,16,4433,defendant,Motion to Dismiss,17507706012,,89,34,plaintiff,10613,17507800173,,170,granted
+1435,4571826,property,676,15,4558,defendant,Motion to Strike,037013688295,,732,26,plaintiff,7854,037013811042,,743,denied
+1436,5028506,property,96,8,1967,defendant,Motion to Dismiss,17504748135,,103,10,plaintiff,3005,17504783381,,172,denied
+1437,4226149,property,174,18,4574,plaintiff,Motion in Limine,047011254355,,184,10,defendant,2576,047011317733,,215,granted
+1438,4411504,property,72,9,2992,plaintiff,Motion for Reconsideration,19706295697,,74,9,defendant,3123,19706318173,,76,partial
+1439,4513387,property,6,13,3703,defendant,Motion to Dismiss,09705437440,,9,20,plaintiff,6408,09705476876,,26,denied
+1440,6170748,property,85,21,7408,defendant,Motion for Attorney Fees,035016655882,,91,28,plaintiff,10223,035016730186,,94,partial
+1441,4386833,property,13,12,3771,plaintiff,Other Motion,17507179543,,17,12,defendant,3840,17507185168,,21,denied
+1442,4179673,property,111,10,3627,defendant,Motion for Reconsideration,035012648949,,112,11,plaintiff,4255,035012660646,,127,denied
+1443,4398946,property,128,5,1359,defendant,Motion for Attorney Fees,179017767708,,130,5,plaintiff,1480,179017836216,,135,denied
+1444,4218924,property,70,7,1891,defendant,Other Motion,0430906817,,101,6,plaintiff,1750,0430917912,,123,granted
+1445,4382627,property,26,3,655,defendant,Other Motion,16702112669,,30,6,plaintiff,1492,16702114901,,44,partial
+1446,4504989,property,106,21,4358,plaintiff,Motion in Limine,05503507130,,110,22,defendant,4727,05503536791,,121,denied
+1447,4132168,property,157,9,2384,plaintiff,Other Motion,02507351148,,161,12,defendant,4201,02507423366,,170,denied
+1448,4227387,property,388,4,1064,plaintiff,Motion for Leave to File,047017073726,,392,4,defendant,987,047017125590,,398,denied
+1449,4183841,property,29,4,1144,defendant,Motion for Reconsideration,03701175305,,56,18,plaintiff,6920,03701211405,,113,denied
+1450,6270538,property,67,9,3094,plaintiff,Motion for Protective Order,19708414325,,76,13,defendant,4240,19708433003,,84,denied
+1451,4266587,property,197,3,699,plaintiff,Other Motion,07304425370,,202,8,defendant,2293,07304446614,,227,granted
+1452,5930715,property,217,25,9731,plaintiff,Motion to Dismiss,035010344810,,222,20,defendant,8119,035010393828,,236,partial
+1453,4190691,property,27,16,4865,defendant,Motion to Dismiss,03702991970,,30,36,plaintiff,13560,03702991979,,63,partial
+1454,6130876,property,213,5,1023,plaintiff,Other Motion,1750251567,,251,10,defendant,2776,17502425813,,394,granted
+1455,6270538,property,94,17,5501,defendant,Motion to Compel,19708500193,,100,13,plaintiff,5290,19708515492,,118,partial
+1456,4560716,property,12,3,456,defendant,Other Motion,17701231648,,19,26,plaintiff,6289,17701521081,,25,granted
+1457,4211285,property,26,8,3179,defendant,Other Motion,04503689758,,27,13,plaintiff,3830,04503696826,,29,denied
+1458,4385111,property,37,11,3126,plaintiff,Motion to Dismiss,17503830623,,40,10,defendant,2748,17503852649,,46,denied
+1459,5028506,property,42,12,2596,defendant,Motion to Dismiss,17504662597,,73,12,plaintiff,3560,17504699897,,172,denied
+1460,4500785,property,58,12,2859,defendant,Motion to Compel,047017156923,,61,12,plaintiff,2880,047017213303,,67,granted
+1461,4180459,property,89,14,5443,defendant,Motion to Dismiss,035011872909,,96,30,plaintiff,11106,035011921936,,142,granted
+1462,5294698,property,328,7,1205,defendant,Motion in Limine,181023974247,,335,51,plaintiff,15683,181024055175,,347,denied
+1463,4235818,property,13,33,8955,defendant,Motion to Dismiss,051013506604,,22,21,plaintiff,5364,051013506631,,25,granted
+1464,6262395,property,168,9,3232,other,Other Motion,035017747301,,171,9,plaintiff,3171,035017794825,,176,granted
+1465,4227096,property,252,11,2962,defendant,Motion to Compel,047013784051,,258,10,plaintiff,2584,047013853689,,277,partial
+1466,6309146,property,61,5,1421,defendant,Motion for Extension of Time,035017183701,,62,5,plaintiff,1443,035017184883,,65,granted
+1467,4362630,property,69,15,4185,defendant,Motion in Limine,1430783473,,74,11,plaintiff,4162,1430822633,,85,denied
+1468,4384775,property,192,5,858,defendant,Other Motion,17503533543,,224,5,plaintiff,1205,17503560669,,314,partial
+1469,4180012,property,61,7,2211,defendant,Motion for Attorney Fees,035011940114,,66,20,plaintiff,6717,035012032739,,72,partial
+1470,4217063,property,26,13,1914,plaintiff,Other Motion,0430603519,,28,14,defendant,2834,0430614151,,60,granted
+1471,4385206,property,70,5,1144,defendant,Motion for Sanctions,17504001077,,80,8,plaintiff,2276,17504029833,,141,denied
+1472,4363573,property,23,9,3690,defendant,Motion to Dismiss,14305426757,,28,12,plaintiff,3701,14305438307,,33,denied
+1473,4237823,property,56,25,7259,plaintiff,Motion to Dismiss,051017046703,,68,19,defendant,5146,051017107626,,76,denied
+1474,4235579,property,144,5,1583,defendant,Other Motion,051014651093,,145,3,plaintiff,686,051014654178,,146,denied
+1475,4384874,property,149,17,5761,defendant,Other Motion,17503569017,,162,14,plaintiff,3913,17503612276,,174,granted
+1476,6134880,property,61,22,5249,defendant,Motion to Dismiss,17509709810,,64,13,plaintiff,3003,17509732986,,69,denied
+1477,5294698,property,281,5,1079,defendant,Motion for Leave to File,181022717439,,283,8,plaintiff,2400,181022765720,,,granted
+1478,6147475,property,27,40,8622,defendant,Motion to Dismiss,09709753978,,38,43,plaintiff,10688,09709783676,,50,denied
+1479,4360236,property,91,8,1882,defendant,Other Motion,14106953043,,94,5,plaintiff,1471,14106958828,,104,granted
+1480,4226571,property,33,24,4150,defendant,Motion for Attorney Fees,047011502964,,34,9,plaintiff,2627,047011547520,,40,denied
+1481,6270538,property,51,6,1738,defendant,Motion to Compel,19708156951,,54,7,plaintiff,2231,19708182726,,58,denied
+1482,4235241,property,42,3,573,plaintiff,Motion for Leave to File,051015393961,,44,6,defendant,1192,051015394060,,45,granted
+1483,6071320,property,137,42,16339,defendant,Motion to Dismiss,035019167818,,142,38,plaintiff,15891,035019368463,,158,partial
+1484,4242184,property,76,8,1010,defendant,Motion for Sanctions,05506892850,,80,9,plaintiff,1514,05506892868,,90,partial
+1485,4385029,property,39,14,3939,defendant,Other Motion,17503140160,,51,18,plaintiff,5135,17503171362,,155,denied
+1486,6166418,property,10,6,1449,defendant,Motion to Dismiss,17509661398,,12,2,plaintiff,403,17509672632,,13,granted
+1487,4233429,property,62,24,7308,defendant,Other Motion,05109363159,,74,23,plaintiff,6967,05109426804,,211,granted
+1488,4411336,property,8,19,6759,defendant,Motion to Dismiss,19705550794,,11,9,plaintiff,2545,19705576929,,13,granted
+1489,4356066,property,48,36,10879,defendant,Other Motion,127017843895,,49,3,plaintiff,1288,127017852964,,56,granted
+1490,4233345,property,81,13,5208,defendant,Motion in Limine,05109532153,,84,17,plaintiff,4939,05109587799,,90,denied
+1491,6130876,property,214,6,1087,plaintiff,Other Motion,1750684189,,238,4,defendant,667,1750683308,,394,granted
+1492,6288632,property,208,12,2927,defendant,Motion for Summary Judgment,175010239293,,242,12,plaintiff,2869,175010273272,,293,denied
+1493,4384775,property,321,5,835,defendant,Other Motion,17503661778,,322,6,plaintiff,1370,17503662099,,326,denied
+1494,4195730,property,15,19,6731,other,Motion to Dismiss,03904011524,,53,15,plaintiff,4280,03904036892,,94,partial
+1495,4168033,property,97,33,11881,defendant,Motion for Summary Judgment,035011288634,,100,32,plaintiff,11774,035011340944,,107,granted
+1496,4536034,property,20,4,764,defendant,Motion to Stay,18905693064,,26,10,plaintiff,2867,18905722182,,31,granted
+1497,7862685,property,12,4,572,defendant,Motion to Dismiss,15706725334,,19,3,plaintiff,929,15706779016,,26,granted
+1498,4385140,property,107,14,4162,other,Other Motion,17503743314,,126,4,plaintiff,711,17503773845,,224,granted
+1499,4132155,property,102,5,1037,defendant,Motion in Limine,02503426326,,122,3,plaintiff,738,02503451219,,134,partial
+1500,4398946,property,40,13,3961,other,Other Motion,179016287704,,58,8,plaintiff,2011,179016364783,,72,denied
+1501,6130876,property,125,12,2874,plaintiff,Other Motion,1750675923,,201,3,defendant,531,17501121708,,404,denied
+1502,4316756,property,33,8,2851,defendant,Motion to Dismiss,11503063868,,40,13,plaintiff,5006,11503100671,,52,granted
+1503,4180767,property,97,27,9864,defendant,Motion to Dismiss,035012497571,,101,30,plaintiff,11944,035012538048,,142,partial
+1504,4385111,property,196,4,756,plaintiff,Other Motion,17504527612,,199,4,defendant,957,17504533331,,201,granted
+1505,4316805,property,78,25,9874,defendant,Motion for Attorney Fees,11503192516,,87,10,plaintiff,3683,11503225209,,96,granted
+1506,4235241,property,84,72,15932,plaintiff,Other Motion,051016058025,,91,6,defendant,1902,051016088852,,100,denied
+1507,7138934,property,15,4,774,defendant,Motion for Protective Order,127022628854,,19,8,plaintiff,2471,127022708929,,21,denied
+1508,4234454,property,7,8,2214,defendant,Motion to Dismiss,051011287794,,13,7,plaintiff,2139,051011389455,,16,denied
+1509,4385029,property,90,9,2485,defendant,Motion to Dismiss,17503298947,,101,15,plaintiff,4247,17503328177,,155,denied
+1510,4276575,property,2,3,573,plaintiff,Motion for Summary Judgment,09501186647,,4,12,defendant,4818,0950274973,,6,denied
+1511,4385188,property,744,6,1171,plaintiff,Other Motion,17505027319,,773,9,defendant,2137,17505056028,,1014,denied
+1512,4242184,property,21,20,4142,plaintiff,Motion for Sanctions,05506584341,,25,17,defendant,3575,05506619150,,90,denied
+1513,4133764,property,61,3,747,other,Motion for Leave to File,025011442974,,65,5,plaintiff,1463,025011459043,,69,granted
+1514,4384724,property,170,16,3684,defendant,Motion to Stay,17501712587,,187,7,plaintiff,1978,1750844432,,214,denied
+1515,4316345,property,989,8,2073,other,Motion for Extension of Time,11501956720,,991,4,other,1575,11501956771,,998,granted
+1516,4291049,property,38,14,2708,defendant,Other Motion,0970631527,,40,9,plaintiff,2289,0970451182,,49,granted
+1517,6130876,property,215,6,1047,plaintiff,Other Motion,1750684112,,242,7,defendant,1866,17501554992,,394,granted
+1518,4226426,property,242,10,2973,plaintiff,Other Motion,047012609357,,263,10,defendant,2203,047012673850,,265,denied
+1519,4231880,property,92,8,1953,plaintiff,Motion to Compel,05102765513,,103,4,defendant,1027,0510110474,,121,denied
+1520,4530657,property,117,16,4554,defendant,Other Motion,1750848359,,123,15,plaintiff,4522,17501736024,,164,denied
+1521,4409982,property,32,7,2200,defendant,Motion for Summary Judgment,19702227324,,58,8,plaintiff,2569,19702527008,,66,granted
+1522,4519351,property,33,22,7495,defendant,Other Motion,11504027196,,40,24,plaintiff,8983,11504063738,,135,denied
+1523,4316805,property,17,15,5687,defendant,Motion to Dismiss,11502808442,,29,8,plaintiff,2551,11502852785,,45,partial
+1524,5294698,property,29,16,3810,defendant,Motion to Dismiss,181018344104,,34,26,plaintiff,7587,181018512661,,77,granted
+1525,4291475,property,282,29,7658,plaintiff,Motion to Compel,09705649161,,285,10,defendant,2753,09705667798,,290,denied
+1526,6881140,property,84,19,6839,defendant,Motion for Protective Order,035016764753,,89,16,plaintiff,5349,035016807331,,111,partial
+1527,6014069,property,46,34,10447,defendant,Motion for Summary Judgment,03708745151,,56,32,plaintiff,10653,03708808575,,63,denied
+1528,4179052,property,42,9,3352,plaintiff,Motion for Judgment on the Pleadings,03509678429,,43,11,defendant,4241,03509726554,,51,denied
+1529,4398946,property,41,15,4311,other,Motion to Dismiss,179016287915,,56,9,plaintiff,2467,179016359716,,70,denied
+1530,4133764,property,88,11,3971,other,Motion for Attorney Fees,025011705664,,89,9,plaintiff,3013,025011762789,,104,denied
+1531,6147475,property,33,32,6592,defendant,Motion to Dismiss,09709757425,,38,43,plaintiff,10688,09709783676,,50,denied
+1532,4504989,property,142,4,493,plaintiff,Motion for Summary Judgment,05504043605,,186,57,defendant,12824,05504125434,,235,denied
+1533,6270538,property,96,11,3207,defendant,Motion to Compel,19708500814,,103,12,plaintiff,4538,19708515506,,118,partial
+1534,4217064,property,26,14,2071,plaintiff,Other Motion,0430603672,,28,7,defendant,1218,0430612294,,,denied
+1535,4506082,property,196,15,4118,plaintiff,Motion to Compel,06301540554,,211,15,defendant,4453,06301551788,,231,partial
+1536,4179760,property,141,23,9415,defendant,Motion for Summary Judgment,035012212668,,145,28,plaintiff,10193,035012311126,,155,granted
+1537,4166779,property,64,5,1458,defendant,Other Motion,03504951116,,66,5,plaintiff,1601,03504959687,,68,granted
+1538,4179276,property,54,4,985,plaintiff,Other Motion,035010227077,,55,6,defendant,2004,035010235668,,56,denied
+1539,4266587,property,245,5,1255,defendant,Other Motion,07304538265,,258,5,plaintiff,1230,07304558933,,261,granted
+1540,4201775,property,407,7,1463,defendant,Motion for Extension of Time,04106247840,,409,8,plaintiff,1287,04106252302,,416,partial
+1541,4231880,property,23,16,4863,defendant,Other Motion,0510110411,,48,6,defendant,1461,0510110416,,68,granted
+1542,6120312,property,34,4,767,defendant,Motion to Dismiss,10504712571,,41,7,plaintiff,1762,10504726246,,43,denied
+1543,4398183,property,53,17,4517,defendant,Motion to Stay,179013691302,,57,10,plaintiff,2834,179013766260,,66,denied
+1544,4178244,property,18,3,941,defendant,Other Motion,03508660475,,27,2,plaintiff,402,03508707534,,56,denied
+1545,4292006,property,35,7,1643,defendant,Other Motion,09706014241,,44,9,plaintiff,2258,09706048326,,53,denied
+1546,4398183,property,162,7,2014,plaintiff,Motion for Extension of Time,179015351703,,171,10,defendant,2732,179015429797,,173,denied
+1547,4192052,property,535,33,8527,defendant,Motion in Limine,03708471033,,595,31,plaintiff,8004,03708514518,,772,partial
+1548,4398946,property,38,11,3434,other,Other Motion,179016285192,,55,8,plaintiff,2031,179016359386,,73,denied
+1549,7027639,property,91,3,1424,plaintiff,Motion to Compel,123016914269,,92,3,defendant,1653,123016926624,,,partial
+1550,4391208,property,237,16,4220,defendant,Motion for Protective Order,17709373542,,245,8,plaintiff,2170,17709392949,,265,partial
+1551,6239751,property,56,33,11532,plaintiff,Other Motion,035017133230,,64,33,defendant,13643,035017160522,,102,denied
+1552,4385029,property,29,13,4236,defendant,Other Motion,17503115430,,51,18,plaintiff,5135,17503171362,,155,denied
+1553,4609586,property,115,19,5652,defendant,Motion to Compel,035015288682,,204,30,plaintiff,12254,035015339018,,425,denied
+1554,4177729,property,142,30,11343,defendant,Motion for Summary Judgment,03509411961,,177,35,plaintiff,14802,03509618836,,197,granted
+1555,4233214,property,36,18,4720,defendant,Motion for Sanctions,05108894338,,37,14,plaintiff,4006,05108961534,,44,denied
+1556,4316345,property,248,21,8808,other,Motion for Attorney Fees,1150634040,,261,20,plaintiff,4402,11501284127,,296,partial
+1557,4391208,property,186,9,2040,plaintiff,Motion to Compel,17709154516,,199,8,defendant,2166,17709201964,,247,granted
+1558,4234153,property,46,8,2163,plaintiff,Motion to Strike,051011123403,,48,3,defendant,755,051011175033,,50,denied
+1559,4292271,property,20,14,4337,plaintiff,Motion to Compel,09706892184,,24,11,defendant,3134,09706899207,,28,partial
+1560,4495025,property,195,14,4817,plaintiff,Motion to Strike,035013450130,,199,23,defendant,8918,035013495666,,271,partial
+1561,4192845,property,186,6,1665,defendant,Motion for Leave to File,037010168117,,189,8,plaintiff,2166,037010180120,,190,partial
+1562,5294698,property,265,13,3744,plaintiff,Motion in Limine,181021867345,,269,13,defendant,3553,181021962602,,280,partial
+1563,4292271,property,26,8,1742,plaintiff,Other Motion,09706900930,,29,15,defendant,4057,09706921234,,35,granted
+1564,6130876,property,524,7,1318,plaintiff,Motion to Compel,1750300023,,537,10,defendant,2890,17502478606,,597,partial
+1565,4179282,property,28,17,6131,plaintiff,Other Motion,03509864499,,30,26,defendant,8845,03509908605,,38,denied
+1566,4384730,property,195,19,5223,defendant,Other Motion,17501261050,,210,12,plaintiff,3566,17501710503,,241,denied
+1567,6217783,property,50,5,1074,defendant,Motion to Strike,17509647988,,53,7,plaintiff,1898,17509667684,,60,denied
+1568,4177729,property,205,22,7888,plaintiff,Motion for Reconsideration,035010016355,,212,25,defendant,9721,035010025685,,246,denied
+1569,4530865,property,42,12,3610,defendant,Motion for Protective Order,17508255620,,48,17,plaintiff,5491,17508293523,,176,denied
+1570,4385877,property,144,26,6286,defendant,Motion for Summary Judgment,17506595558,,147,31,plaintiff,9784,17506609155,,163,denied
+1571,4291049,property,87,7,1564,defendant,Other Motion,0970946581,,92,5,plaintiff,1575,0970909955,,96,granted
+1572,4398946,property,10,6,1923,defendant,Other Motion,179015852224,,11,9,plaintiff,2381,179015953546,,16,denied
+1573,4132155,property,105,5,974,defendant,Motion in Limine,02503426451,,124,3,plaintiff,415,02503451236,,134,denied
+1574,4227052,property,16,26,6251,defendant,Motion to Dismiss,047013529997,,21,24,plaintiff,8031,047013582287,,25,denied
+1575,4537427,property,48,4,903,plaintiff,Other Motion,19707080684,,62,20,defendant,2154,19707124578,,71,granted
+1576,4356209,property,138,4,1996,plaintiff,Motion for Protective Order,127020154264,,139,5,defendant,2083,127020167442,,154,denied
+1577,4234389,property,14,25,8110,defendant,Motion to Dismiss,051011128771,,18,21,plaintiff,6556,051011226880,,21,denied
+1578,4179042,property,104,30,12635,plaintiff,Motion for Summary Judgment,035012464578,,121,33,defendant,14161,035012604967,,171,granted
+1579,4201927,property,230,15,3879,plaintiff,Motion for Attorney Fees,04504688766,,235,11,defendant,3795,04504746177,,238,granted
+1580,4179042,property,160,5,1445,defendant,Motion for Leave to File,035012876736,,161,6,plaintiff,2453,035012894157,,164,denied
+1581,4133764,property,30,10,3586,defendant,Motion to Stay,025010285857,,34,6,plaintiff,1781,025010325256,,36,denied
+1582,4180012,property,9,22,7440,defendant,Motion to Dismiss,035010993110,,10,10,plaintiff,3873,035011044601,,22,partial
+1583,7387468,property,18,11,3446,defendant,Other Motion,179031216804,,31,10,plaintiff,2301,179031334745,,32,partial
+1584,6120312,property,234,3,308,defendant,Other Motion,10505497914,,238,4,plaintiff,658,10505508492,,254,partial
+1585,4124311,property,101,2,330,defendant,Motion to Strike,0170444137,,117,5,plaintiff,934,0170408098,,139,denied
+1586,4178861,property,63,6,2087,plaintiff,Motion for Extension of Time,03509320780,,66,5,defendant,1864,03509326248,,70,granted
+1587,4384838,property,47,21,5982,defendant,Motion to Compel,17502960496,,51,17,plaintiff,5008,17502996895,,61,partial
+1588,4266587,property,143,5,1134,plaintiff,Motion for Protective Order,07304142666,,146,9,defendant,2688,07304153697,,177,granted
+1589,4530701,property,54,7,1766,defendant,Motion to Dismiss,17505168890,,85,13,plaintiff,3427,17505200685,,208,denied
+1590,4195213,property,149,17,4811,plaintiff,Motion to Dismiss,03902770053,,170,16,defendant,5089,03902803278,,230,partial
+1591,4385206,property,48,14,4469,defendant,Motion to Dismiss,17503955824,,75,20,plaintiff,6176,17504017550,,141,denied
+1592,4409967,property,196,7,2082,plaintiff,Motion to Stay,19703699570,,197,6,defendant,1809,19703715630,,199,denied
+1593,4181267,property,4,24,7597,plaintiff,Other Motion,035012299379,,17,31,defendant,11628,035012306353,,24,denied
+1594,4178089,property,3352,9,3405,defendant,Other Motion,035013794622,,3375,7,plaintiff,2764,035013842790,,3430,denied
+1595,4390996,property,15,16,4354,defendant,Other Motion,17707897801,,16,17,plaintiff,4703,17707956913,,22,granted
+1596,6270538,property,71,25,9998,plaintiff,Motion for Summary Judgment,19708415711,,79,22,defendant,7896,19708439828,,167,granted
+1597,4200693,property,188,11,2467,plaintiff,Motion in Limine,0410432806,,208,7,defendant,1485,04101343742,,209,denied
+1598,4398183,property,24,12,3520,defendant,Motion to Stay,179012980072,,27,10,plaintiff,2410,179013116728,,30,denied
+1599,5294698,property,315,9,2180,plaintiff,Motion in Limine,181023974120,,339,10,defendant,2506,181024056489,,347,granted
+1600,4316951,property,76,6,1674,plaintiff,Other Motion,11503476600,,80,7,defendant,2016,11503505076,,83,denied
+1601,4282146,property,19,3,634,plaintiff,Other Motion,0950770077,,27,5,defendant,959,09501970991,,30,denied
+1602,4401127,property,48,39,11935,defendant,Motion to Dismiss,181013625738,,61,36,plaintiff,11085,181013715753,,134,partial
+1603,4398946,property,33,13,3735,other,Other Motion,179016279989,,52,9,plaintiff,2450,179016358473,,68,denied
+1604,4385133,property,27,20,5982,defendant,Other Motion,17503697142,,51,18,plaintiff,4736,17503786478,,120,denied
+1605,4531342,property,98,4,837,plaintiff,Motion to Strike,17509525895,,101,4,defendant,1012,17509535489,,102,denied
+1606,4174305,property,419,11,3569,plaintiff,Motion for Leave to File,03509363467,,432,16,defendant,6234,03509407540,,453,partial
+1607,4397548,property,5,29,9371,defendant,Motion to Strike,179010217690,,8,42,plaintiff,10535,179010338270,,14,denied
+1608,4293572,property,13,7,1658,other,Motion for Leave to File,09903574667,,14,3,plaintiff,754,09903579623,,15,denied
+1609,6161927,property,67,11,4251,plaintiff,Motion for Leave to File,035016641036,,77,10,defendant,4082,035016678443,,85,partial
+1610,4316948,property,181,17,6738,defendant,Motion in Limine,11505002451,,193,17,plaintiff,5934,11505025493,,227,denied
+1611,4216398,property,64,6,1659,defendant,Motion to Compel,0430401337,,81,6,plaintiff,1516,0430414278,,87,denied
+1612,4391208,property,145,7,1649,defendant,Other Motion,17708971590,,161,5,plaintiff,1254,17709023890,,222,partial
+1613,4237421,property,40,33,3699,plaintiff,Other Motion,051016516535,,44,4,defendant,480,051016535839,,49,granted
+1614,4232479,property,61,4,989,defendant,Motion for Leave to File,05108517165,,62,3,plaintiff,759,05108518560,,64,denied
+1615,4182635,property,9,24,8308,defendant,Other Motion,035014182919,,10,9,plaintiff,2990,035014231460,,13,granted
+1616,4179276,property,84,25,8677,defendant,Motion for Attorney Fees,035010616535,,87,15,plaintiff,5904,035010667488,,100,granted
+1617,4221456,property,63,7,1198,plaintiff,Motion for Extension of Time,0430466073,,64,6,defendant,1570,0430139641,,67,granted
+1618,4232679,property,21,9,2559,defendant,Motion to Dismiss,05107322436,,42,17,plaintiff,4785,05107417967,,159,denied
+1619,4132155,property,103,5,934,defendant,Motion in Limine,02503426383,,123,3,plaintiff,542,02503451228,,134,granted
+1620,4398946,property,31,13,4730,other,Motion for Protective Order,179016270401,,50,8,plaintiff,2095,179016358386,,67,denied
+1621,4409982,property,75,7,2366,plaintiff,Motion for Summary Judgment,19702207492,,76,9,defendant,3013,19701160662,,118,denied
+1622,4178105,property,428,12,4241,defendant,Motion to Strike,035011796164,,442,12,plaintiff,3918,035011840779,,544,partial
+1623,4231880,property,65,18,2802,plaintiff,Other Motion,0510110437,,66,14,defendant,1799,0510110438,,70,granted
+1624,4242184,property,60,8,1514,plaintiff,Motion for Protective Order,05506834494,,61,15,defendant,3221,05506840765,,90,partial
+1625,4384803,property,164,14,4027,defendant,Motion for Protective Order,17502942513,,167,12,plaintiff,3616,17502975007,,210,partial
+1626,4385093,property,133,21,5311,defendant,Motion to Compel,17503656827,,136,15,plaintiff,3324,17503682710,,304,granted
+1627,4286279,property,29,7,2038,plaintiff,Motion to Dismiss,09304634648,,30,5,defendant,1411,09304658322,,32,granted
+1628,4180539,property,218,20,7269,defendant,Motion to Stay,035011912404,,224,19,plaintiff,6994,035011963511,,249,denied
+1629,4231828,property,101,3,516,plaintiff,Motion for Extension of Time,05102233249,,103,7,defendant,1970,05104526270,,106,partial
+1630,4234109,property,75,6,1340,plaintiff,Motion to Strike,051011192762,,80,3,defendant,2437,051011241782,,101,granted
