@@ -6,7 +6,9 @@ This page contains document ids and a script to reconstruct the Motion-Outcome-P
 
 Dataset details can be found in the paper: Curran D, Frermann L, Hovy E. _A Dataset of Motion-Response Text Pairs from US District Court Cases for Legal Judgment Prediction_. In: Proceedings of the Natural Legal Language Processing Workshop 2026. Budapest, Hungary: Association for Computational Linguistics; 2026. 
 
-If you use this dataset in your research, please cite our paper as above.
+This page also contains additional data from our subsequent work: Curran D, Frermann L, Hovy E. _A Study of Data Sources, Performance Gaps and Label Leakage in LJP_. Presented at Jurix 2026 - The 39th International Conference on Legal Knowledge and Information Systems, Toulouse, France, 8-10 December, 2026. 
+
+If you use this dataset in your research, please cite our paper/s as above.
 
 ## Files
 
@@ -46,6 +48,12 @@ python download_text.py --assemble  # write MOP2026_dataset.csv
 ```
 
 Progress is printed as it goes, and a summary at the end reports what was retrieved, what failed, and what remains. If the daily cap is reached the script stops and asks you to resume after 24 hours. (Note: At the default download cap rates, reconstruction of the full dataset will exceed 24 hours.)
+
+## Limit download to Jurix cases
+
+A subset of the dataset (N=506) was used in our secondary study of judgment facts, presented at Jurix 2026. These instances are flagged in the 'in_jurix' column. They contain, for each instance, the judgment facts from the ruling.
+
+In order to download _only_ those 506 instance, in `config.ini` change the `jurix_only` flag to `true`.
 
 ## Warnings
 

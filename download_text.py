@@ -69,6 +69,7 @@ def load_config():
         "per_day": cfg.getint("limits", "per_day", fallback=125),
         "batch": cfg.getint("limits", "batch", fallback=15),
         "timeout": cfg.getint("limits", "timeout", fallback=90),
+        "jurix_only": cfg.getboolean("filter", "jurix_only", fallback=False),
     }
 
 
@@ -227,6 +228,9 @@ def run_fetch():
     TEXT_DIR.mkdir(parents=True, exist_ok=True)
 
     _, rows = read_rows()
+    if cfg["jurix_only"]:                       # optional: only rows with in_jurix == "Yes"
+        rows = [r for r in rows if (r.get("in_jurix") or "").strip().lower() == "yes"]
+        print(f"\njurix_only is on -- restricting to {len(rows)} in_jurix rows")
     ids, bad = wanted_ids(rows)
     ledger = read_ledger()
     todo = [i for i in ids if ledger.get(i) not in SETTLED]
